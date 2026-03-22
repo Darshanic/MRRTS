@@ -1,0 +1,733 @@
+	UP TRAINS	Ar	Dep	PF	Distance (km)			DOWN TRAINS						
+20101	Chunchanagiri - Kaveri Mail						20102						RSA	20134, 20133, 20137, 20138
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Chunchanagiri	—	6:00		0				Kaveri	—	15:00		0		
+	Belluru Grama	6:12	6:14		9.9			Shivanasamudra Jn	15:09	15:15		6.4		
+	Nelligere	6:21	6:23		5.6			Malavalli Jn	15:32	15:38		23.6		
+	Mylarapattana	6:32	6:34		16.7			Talagawadi	15:47	15:49		7.5		
+	Nagamangala Jn	6:46	6:51		10			K M Doddi - Bharati Ngr	15:57	15:59		8.6		
+	Karadahalli	7:03	7:05		13.7			Doddarasinakere	16:03	16:06		3.9		
+	Basaralu Jn	7:14	7:19		9			Gutthalu	16:15	16:17		14.1		
+	Baby	7:26	7:28		6.1			Mandya Central	16:22	16:35		3.1		
+	Bilideglu Road	7:38	7:40		8.9			Chamalapura	16:44	16:46		10.6		
+	Keragudu	7:44	7:46		3.7			Keragudu	16:52	16:54		5.8		
+	Chamalapura	7:52	7:54		5.8			Bilideglu Road	16:58	17:00		3.7		
+	Mandya Central	8:02	8:12		10.6			Baby	17:10	17:12		8.9		
+	Gutthalu	8:17	8:19		3.1			Basaralu Jn	17:19	17:24		6.1		
+	Doddarasinakere	8:28	8:30		14.1			Karadahalli	17:33	17:35		9		
+	K M Doddi - Bharati Ngr	8:34	8:36		3.9			Nagamangala Jn	17:47	17:53		13.7		
+	Talagawadi	8:44	8:46		8.6			Mylarapattana	18:05	18:07		10		
+	Malavalli Jn	8:54	8:59		7.5			Nelligere	18:16	18:18		16.7		
+	Shivanasamudra Jn	9:14	9:19		23.6			Belluru Grama	18:24	18:26		5.6		
+	Kaveri	9:28	—		6.4				Chunchanagiri	18:39	—		9.9		
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone			
+	170.3 km	31 km/h	Passenger	Chunchanagiri				170.3 km	29 km/h	Passenger	Chunchanagiri			
+
+
+
+
+
+20103	Chunchanagiri - Chennapattana						20104							
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF			
+	Chunchanagiri	—	11:00		0			Channapattana	—	16:30				
+	Belluru Grama	11:10	11:13		9.9			Shettyhalli	16:39	16:41				
+	Nelligere	11:22	11:25		5.6			Nidaghatta	16:50	16:52				
+	Mylarapattana	11:38	11:40		16.7			Madduru Jn	17:00	17:03				
+	Nagamangala Jn	11:50	11:53		10			Gejjalagere	17:09	17:11				
+	Kardahalli	12:05	12:07		13.7			Hanakere	17:17	17:19				
+	Basaralu Jn	12:17	12:20		9			Boodanuru	17:25	17:27				
+	Baby	12:28	12:30		6.1			Mandya Central	17:36	17:48				
+	Bilideglu Road	12:39	12:41		8.9			Chamalapura	17:56	17:58				
+	Keragudu	12:47	12:49		3.7			Keragudu	18:05	18:07				
+	Chamalapura	12:57	12:59		5.8			Bilideglu Road	18:13	18:15				
+	Mandya Central	13:18	13:28		10.6			Baby	18:23	18:25				
+	Boodanuru	13:35	13:37		7.7			Basaralu Jn	18:31	18:34				
+	Hanakere	13:43	13:45		5.2			Kardahalli	18:45	18:47				
+	Gejjalagere	13:51	13:53		2.7			Nagamangala Jn	18:59	19:03				
+	Madduru Jn	13:59	14:02		5.5			Mylarapattana	19:14	19:16				
+	Nidaghatta	14:10	14:12		6.8			Nelligere	19:26	19:28				
+	Shettyhalli	14:20	14:22		9.8			Belluru Grama	19:34	19:36				
+	Channapattana	14:29	—		9.5			Chunchanagiri	19:45	—				
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone			
+	147.2 km	37.2 km/h	Mail/Express	Hosagavi				147.2 km	33.6 km/h	Mail/Express	Hosagavi			
+
+
+
+20105	Mysuru T - Chunchanagiri						20106							
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Mysuru	—	6:00		0			Chunchanagiri	—	16:00		0		
+	Hinkal Jn	6:11	6:15		7.3			Belluru Grama	16:12	16:14		9.9		
+	Hebbal Jn	6:23	6:27		4.8			Nelligere	16:20	16:22		5.6		
+	Kalasthawadi	6:40	6:42		13.7			Mylarapattana	16:40	16:42		16.7		
+	Shrirangapattana Jn	6:50	6:54		7.5			Nagamangala Jn	16:55	16:59		10		
+	Ganaguru	7:04	7:06		10.5				Karadahalli	17:12	17:14		13.7		
+	Tubinakere Jn	7:13	7:17		5.4			Basaralu Jn	17:23	17:27		9		
+	Yeliyur	7:22	7:24		3.9				Baby	17:34	17:36		6.1		
+	Induvalu Jn	7:29	7:36		3			Bilideglu Road	17:44	17:46		8.9		
+	Mandya Central	7:42	7:47		5.4			Keragudu	17:52	17:54		3.7		
+	Chamalapura	7:59	8:01		10.6			Chamalapura	18:00	18:02		5.8		
+	Keragudu	8:07	8:09		5.8			Mandya Central	18:14	18:19		10.6		
+	Bilideglu Road	8:15	8:17		3.7			Induvalu Jn	18:25	18:32		5.4		
+	Baby	8:25	8:27		8.9				Yeliyur	18:37	18:39		3		
+	Basaralu Jn	8:34	8:38		6.1			Tubinakere Jn	18:45	18:49		3.9		
+	Karadahalli	8:48	8:50		9				Ganaguru	18:58	19:00		5.4		
+	Nagamangala Jn	9:03	9:07		13.7			Shrirangapattana Jn	19:09	19:13		10.5		
+	Mylarapattana	9:19	9:21		10			Kalasthawadi	19:20	19:22		7.5		
+	Nelligere	9:40	9:42		16.7			Hebbal Jn	19:34	19:38		13.7		
+	Belluru Grama	9:48	9:50		5.6			Hinkal Jn	19:44	19:48		4.8		
+	Chunchanagiri	10:00	—		9.9			Mysuru	19:55	—		7.3		
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone			
+	167.5 km	36.8 km/h	Mail/Express	Mysuru				167.5 km	36.8 km/h	Mail/Express	Mysuru			
+
+
+
+20107	Mysuru T - Chennapattana	Mail					20108						RSA	20136, 20135
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Mysuru	—	6:00		0			Channapattana	—	16:00		0		
+	Hinkal Jn	6:11	6:15		7.3			Shettyhalli	16:10	16:12		9.5		
+	Hebbal Jn	6:23	6:27		4.8			Nidaghatta	16:21	16:25		9.8		
+	Kalasthawadi	6:40	6:42		13.7			Madduru Jn	16:33	16:37		6.8		
+	Shrirangapattana Jn	6:52	6:57		7.5			Gejjalagere	16:43	16:45		5.5		
+	Ganaguru	7:09	7:11		10.5				Hanakere	16:50	16:52		2.7		
+	Tubinakere Jn	7:16	7:21		5.4			Boodanuru	16:58	17:00		5.2		
+	Yeliyur	7:26	7:28		3.9				Mandya Central	17:09	17:14		7.7		
+	Induvalu Jn	7:34	7:41		3			Induvalu Jn	17:20	17:27		5.4		
+	Mandya Central	7:47	7:52		5.4				Yeliyur	17:32	17:34		3		
+	Boodanuru	8:01	8:03		7.7			Tubinakere Jn	17:39	17:44		3.9		
+	Hanakere	8:09	8:11		5.2				Ganaguru	17:49	17:51		5.4		
+	Gejjalagere	8:16	8:18		2.7			Shrirangapattana Jn	18:03	18:08		10.5		
+	Madduru Jn	8:24	8:28		5.5			Kalasthawadi	18:18	18:20		7.5		
+	Nidaghatta	8:36	8:40		6.8			Hebbal Jn	18:32	18:36		13.7		
+	Shettyhalli	8:49	8:51		9.8			Hinkal Jn	18:44	18:48		4.8		
+	Channapattana	9:01	—		9.5			Mysuru	18:55	—		7.3		
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone			
+	109.6 km	34.2 km/h	Mail/Express	Mysuru				109.6 km	31.7 km/h	Mail/Express	Mysuru			
+
+
+
+20109	Mandya - Mysuru	Vishweshwaraiah Express					20110	Mysuru - Mandya	Vishweshwaraiah Express					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Mandya	—	7:00		0			Mysuru t	—	17:00		0		
+	Induvalu Jn	7:11	7:17		5.4			Sathagalli Jn	17:09	17:13		6.1		
+	Kothathi	7:27	7:31		7.3				Rammanahalli	17:16	17:18		2.4
+	Kodiyalal	7:37	7:39		4			Mahadevapura	17:26	17:28		12		
+	Arakere Jn	7:45	7:50		6.6			Arakere Jn	17:33	17:37		2.8		
+	Mahadevapura	7:54	7:56		2.8			Kodiyalal	17:43	17:45		6.6		
+	Rammanahalli	8:04	8:06		12				Kothathi	17:51	17:55		4		
+	Sathagalli Jn	8:09	8:13		2.4			Induvalu Jn	18:04	18:10		7.3		
+	Mysuru T	8:22	—		6.1			Mandya	18:21	—		5.4		
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone			
+	46.6 km	26.7 km/h	Mail/Express	Mandya				46.6 km	23.8 km/h	Mail/Express	Mandya			
+
+
+
+20111	Mandya - K R Pete	Melukote Exp					20112	K R Pete - Mandya	Melukote Exp					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Mandya 	""""	8:20		0			K R Pet Jn	""""	10:40		0		
+	Kallahalli	8:24	8:25		2.7			Melukote	11:14	11:16		22.1		
+	Induvalu Jn	8:31	8:36		2.7			Jakkanahalli	11:24	11:25		5.4		
+	Chandagalu	8:46	8:48		6.1			Dudda Jn	11:52	11:55		17.7		
+	Shivalli	9:00	9:02		8.4			Shivalli	12:05	12:06		5.9		
+	Dudda Jn	9:10	9:13		5.9			Chandagalu	12:18	12:20		8.4		
+	Jakkanahalli	9:39	9:40		17.7			Induvalu Jn	12:30	12:35		6.1		
+	Melukote	9:48	9:50		5.4			Kallahalli	12:40	12:41		2.7		
+	K R Pete Jn	10:25	""""		22.1			Mandya	12:48	""""		2.7		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	71 Km	34.1 Km/h	Express	K R Pete	2h 05m	 		71 Km	33.3 Km/h	Express	K R Pete	2h 08m		
+
+
+
+20113	Kaveri - K R Pete	Gokula Exp					20114	K R Pete - Kaveri	Gokula Exp					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Kaveri	""""	9:00		0			K R Pete JN	""""	13:50		0		
+	Shivanasamudra Jn	9:10	9:13		6.4			Chinakuruli	14:23	14:25		19.5		
+	Malavalli Jn	9:48	9:51		23.8			Pandavapura	14:47	14:50		14.2		
+	K M Doddi	10:16	10:18		16.1			Chikkade	14:56	14:57		3.7		
+	Doddarasinakere	10:24	10:25		3.9			Byadarahalli	15:07	15:09		6.6		
+	Guttalu	10:46	10:48		14.1			Tubinakere Jn	15:11	14:14		5.5		
+	Mandya	10:54	11:00		3.1			Yeliyur	15:28	15:29		8.9		
+	Induvalu Jn	11:10	11:15		5.4			Induval Jn	15:34	15:39		3		
+	Yeliyur	11:20	11:21		3			Mandya	15:49	15:55		5.4		
+	Tubinakere Jn	11:35	11:38		8.9			Guttalu	16:01	16:03		3.1		
+	Byadarahalli	11:40	11:42		5.5			Doddarasinakere	16:34	16:25		14.1		
+	Chikkade	11:52	11:53		6.6			K M Doddi	16:31	16:33		3.9		
+	Pandavapura	11:59	12:02		3.7			Malavalli Jn	16:58	17:01		16.1		
+	Chinakuruli	12:24	12:26		14.2			Shivanasamudra Jn	17:36	17:39		23.8		
+	K R Pete Jn	12:59	""""		19.5			Kaveri	17:49	""""		6.4		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	134.2 KM	33.7 Km\h	Express	Kaveri	3h 59m			134.2 KM	33.7 Km\h	Express	Kaveri	4h 0m		
+
+
+20115	Kaveri - K R S	Kaveri Exp					20116	K R S - Kaveri	Kaveri Exp					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Kaveri	""""	10:45		0			K R S	""""	14:55		0		
+	Shivanasamudra Jn	10:55	10:58		6.4			Ranganathittu Station	15:15	15:16		13.5		
+	Malavalli Jn	11:34	11:37		23.8			Srirangapattana Jn	15:27	15:31		7.2		
+	K M Doddi	12:01	12:03		16.1			Ganaguru	15:47	15:48		10.5		
+	Doddarasinakere	12:09	12:10		3.9			Tubinakere Jn	15:56	15:59		5.4		
+	Guttalu	12:31	12:34		14.1				Yeliyur	16:15	16:16		8.9		
+	Mandya	12:39	12:45		3.1			Induvalu Jn	16:21	16:26		3		
+	Induvalu Jn	12:53	12:58		5.4			Mandya	16:34	16:40		5.4		
+	Yeliyur	13:03	13:04		3			Guttalu	16:45	16:48		3.1		
+	Tubinakere Jn	13:17	13:20		8.9			Doddarasinakere	17:09	17:10		14.1		
+	Ganunguru	13:28	13:29		5.4			K M Doddi	17:16	17:18		3.9		
+	Srirangapattana Jn	13:45	13:49		10.5			Malavalli Jn	17:42	17:45		16.1		
+	Ranganathittu Station	14:00	14:01		7.2			Shivanasamudra Jn	18:21	18:24		23.8		
+	K R S	14:21	""""		13.5			Kaveri	18:34	""""		6.4		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	121.3 KM	33.7 Km\h	Express	KRS	3h 36m			121.3 KM	33.7 Km\h	Express	KRS	3h 36m		
+
+
+
+20117	Mandya - K R Pete	KR Pete Express					20118	K R Pete - Mandya	Mandya Express					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Mandya	""""	10:20		0			K R Pete	""""	13:47		0		
+	Kallahalli	10:25	10:26		2.7			Hosaholalu	13:52	13:53		3.2		
+	Induvalu Jn	10:34	10:39		2.7			Ganjigeri	14:17	14:18		15.7		
+	Yeliyur	10:44	10:45		3			K R S	14:55	15:00		25.1		
+	Tubinakere Jn	10:58	11:02		8.9			Ranganathittu Station	15:20	15:21		13.5		
+	Ganaguru	11:10	11:11		5.4				Srirangapattana Jn	15:31	15:35		7.2		
+	Srirangapattana Jn	11:27	11:31		10.5			Ganaguru	15:51	15:52		1.5		
+	Ranganathittu Station	11:42	11:43		7.2			Tubinakere Jn	16:00	16:04		5.4		
+	K R S	12:03	12:08		13.5				Yeliyur	16:17	16:18		8.9		
+	Ganjigeri	12:46	12:47		25.1			Induvalu Jn	16:23	16:28		3		
+	Hosaholalu	13:11	13:12		15.7			Kallahalli	16:36	16:37		2.7		
+	K R Pete	13:17	""""		3.2			Mandya	16:42	""""		2.7		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	101 KM	34.2 Km\h	Express	Mandya	2h 57m			101 KM	34.6 Km\h	Express	Mandya	2h 55m		
+
+
+
+20123	Induvalu - Belagola	Krishna Express					20124	Belagola - Induvalu 	Krishna Express					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Induvalu 	—	11:15		0			Belagola	—	12:54		0		
+	Tubinakere	11:22	11:25		9.6			Balamuri	12:56	12:58		2.8		
+	Baburayanakoppalu	11:35	11:37		14			K R S	13:00	13:05		2.8		
+	Srirangapattana	11:45	11:55		1.9			Ranganathittu Station	13:15	13:17		13.5		
+	Ranganathittu Station	12:01	12:03		7.2			Srirangapattana	13:23	13:33		7.2		
+	K R S	12:13	12:18		13.5			Baburayanakoppalu	13:34	13:36		1.9		
+	Balamuri	12:20	12:22		2.8			Tubinakere	13:47	13:50		14		
+	Belagoala	12:24	—		2.8			Induvalu	14:02	—		9.6		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	52 KM	45 Km\h	Express	Induvalu	1h 9m			52 KM	46 Km\h	Express	Induvalu	1h 8m		
+
+
+
+20121	Mysuru - Kowdle	Express (via: Arakere)					20122	Kowdle - Mysuru	Express (via: Arakere)					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Mysuru		10:45		0			Kowdle		13:57		0		
+	Sathagalli	10:50	10:52		6.1			Hosagavi	14:02	14:05		7.4		
+	Mahadevapura	11:03	11:06		14.4			Koppa	14:15	14:17		5.9		
+	Mandyadakoppalu	11:09	11:11		3.9			Kesthuru	14:20	14:22		13.5		
+	Arakere	11:13	11:16		2.8			Niluvagilu	14:25	14:27		4		
+	Kodiyala	11:21	11:23		6.6			Athaguru	14:30	14:32		4		
+	Kothathi	11:26	11:29		4			Madduru	14:41	14:45		11.3		
+	Induvalu	11:40	11:50		7.3			Hanakere	14:51	14:53		8.2		
+	Mandya 	12:01	12:06		5.4			Boodanuru	14:57	14:59		5.2		
+	Boodanuru	12:12	12:14		7.7			Mandya	15:15	15:20		7.7		
+	Hanakere	12:18	12:20		5.2			Induvalu	15:32	15:37		5.4		
+	Madduru	12:26	12:30		8.2			Kothathi	15:43	15:47		7.3		
+	Athaguru	12:39	12:41		11.3			Kodiyala	15:50	15:52		4		
+	Niluvagilu 	12:44	12:46		4			Arakere	15:57	16:00		6.6		
+	Kesthuru	12:49	12:51		4			Mandyadakoppalu	16:02	16:04		2.8		
+	Koppa	13:01	13:03		13.5			Mahadevapura	16:07	16:10		3.9		
+	Hosagavi	13:08	13:11		5.9			Sathagalli	16:21	16:23		14.4		
+	Kowdle	13:17			7.4			Mysuru	16:37			6.1		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	117.7 km	    46.5 km/h	    Express	Hosagavi	    2h 32m			    114.3 km	    42.9 km/h	    Express	Hosagavi	    2h 40m		
+
+
+
+20119	Kadakola - Kowdle	Varuna Express					20120	Kowdle - Kadakola	Varuna Express					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Kadakola	—	6:55		0			Kowdle	—	11:40		0		
+	Kiralu	7:07	7:09		11.9			Hosagavi	11:43	11:46		2.5		
+	Varuna	7:17	7:19		7.5			Koppa	11:52	11:55		5.9		
+	Bhugatagahalli	7:25	7:27		5.6			Kesthuru	12:09	12:11		13.5		
+	Alanahalli	7:30	7:32		3.2			Athaguru	12:19	12:21		8		
+	Sathagalli	7:37	7:45		5.2			Madduru	12:32	12:35		11.3		
+	Mysuru	7:55	8:05		6.1			Gejjalagere	12:41	12:43		5.5		
+	Hinkal	8:12	8:15		7.3			Hanaker	12:46	12:48		2.7		
+	Hebbal	8:20	8:23		4.8			Mandya	13:08	13:15		12.9		
+	Mysuru Interchange	8:30	8:33		6.6			Induvalu	13:28	13:35		5.4		
+	Kalastavadi	8:40	8:42		7.1				Yeliyur	13:38	13:40		3		
+	Srirangapattana	8:50	8:53		7.5			Tubinakere	13:44	13:47		3.9		
+	Ganaguru	9:04	9:06		10.5				Ganaguru	13:52	13:54		5.4		
+	Tubinakere	9:11	9:14		5.4			Srirangapattana	14:05	14:08		10.5		
+	Yeliyur	9:18	9:20		3.9			Kalastavadi	14:15	14:17		7.5		
+	Induvalu	9:29	9:34		3			Mysuru Interchange	14:24	14:27		7.1		
+	Mandya\	9:48	9:55		5.4			Hebbal	14:34	14:37		6.6		
+	Hanakere	10:08	10:10		12.9			Hinkal	14:41	14:44		4.8		
+	Gejjalagere	10:13	10:15		2.7			Mysuru  	14:51	15:00		7.3		
+	Madduru	10:21	10:24		5.5			Sathagalli	15:05	15:13		6.1		
+	Athaguru	10:35	10:37		11.3			Alanahalli	15:16	15:18		5.2		
+	Kesthuru	10:45	10:47		8			Bhugatagahalli	15:21	15:23		3.2		
+	Koppa	11:01	11:04		13.5			Varuna	15:29	15:31		5.6		
+	Hosagavi	11:10	11:13		5.9			Kiralu	15:39	15:41		7.5		
+	Kowdle	11:16	—		2.5			Kadakola	15:53	—		11.9		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	163.3	37.5	Mail/Express	Mysuru	4:21			163.3	38.7	Mail/Express	Mysuru	4:13		
+
+
+20134	Chunchanagiri - Induvalu	Aditya Express					20133	Induvalu - Chunchanagiri 	Aditya Express				RSA	20101, 20102, 20137, 20138
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Chunchanagiri	—	19:25		0			Induvalu	—	22:00		0		
+	Belluru Grama	19:34	19:36		9.9			Shivalli	22:12	22:14		14.5		
+	Belluru Cross	19:40	19:42		2.8			Dudda	22:20	22:23		5.9		
+	Mylarapattana	19:57	19:59		19.3			Muddaganduru	22:31	22:33		8.7		
+	Nagamangala	20:08	20:11		10			Basaralu	22:42	22:45		10.8		
+	Karadahalli	20:22	20:24		13.7			Karadahalli	22:53	22:55		9		
+	Basaralu	20:32	20:35		9			Nagamangala	23:06	23:09		13.7		
+	Muddaganduru	20:44	20:46		10.8			Mylarapattana	23:18	23:20		10		
+	Dudda	20:54	20:57		8.7			Belluru Cross	23:35	23:37		19.3		
+	Shivalli	21:03	21:05		5.9			Belluru Grama	23:41	23:43		2.8		
+	Induvalu	21:27	—		14.5			Chunchanagiri	23:52	—		9.9		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	104.6	51.6	Mail/Express	Chunchanagiri	2:02			104.6	55.9	Mail/Express	Chunchanagiri	1:52		
+
+
+
+20138	Kaveri - Induvalu 	Navayuga Express						20137	Induvalu - Kaveri	Navayuga Express					RSA	20101, 20102, 20133, 20134
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Kaveri	—	10:00		0				Induvalu	—	12:20		0		
+	Shivanasamudra 	10:05	10:09		4.1			Mandya	12:34	12:39		5.4		
+	Belakawadi	10:13	10:15		2.1			Santhekasalagere	12:46	12:48		6.2		
+	Nanjarayanapura	10:21	10:23		5.4			Chikkamulagudu	13:01	13:03		15.3		
+	Kalkuni	10:42	10:44		24.5			Kirugavalu	13:11	13:13		8.4		
+	Kirugavalu	10:50	10:52		5.3			Kalkuni	13:19	13:21		5.3		
+	Chikkamulagudu	11:00	11:02		8.4			Nanjarayanapura	13:40	13:42		24.5		
+	Santhekasalagere	11:15	11:17		15.3			Belakawadi	13:48	13:50		5.4		
+	Mandya	11:32	11:37		6.2			Shivanasamudra	13:54	13:58		2.1		
+	Induvalu	11:50	—		5.4				Kaveri	14:03	—		4.1		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	76.7	41.9	Mail/Express	Chunchanagiri	1:50			76.7	44.6	Mail/Express	Chunchanagiri	1:43		
+
+
+
+20136	Chennapattana - Induvalu	Kanva Express					20135	Induvalu - Chennapattana	Kanva Express				RSA	20107, 20108
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Chennapattana	—	9:30		0			Induvalu	—	11:20		0		
+	Shettyhalli	9:39	9:41		9.5			Mandya	11:34	11:39		5.4		
+	Madduru	9:55	9:58		16.6			Hanakere	11:50	11:52		12.9		
+	Gejjalagere	10:04	10:06		5.5			Gejjalagere	11:56	11:58		2.7		
+	Hanakere	10:10	10:12		2.7			Madduru	12:04	12:07		5.5		
+	Mandya	10:31	10:36		12.9			Shettyhalli	12:21	12:23		16.6		
+	Induvalu	10:49	—		5.4			Chennapattana	12:32	—		9.5		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	52.6	39.8	Express	Mysuru	1:19			52.6	43.8	Express	Mysuru	1:12		
+
+
+
+22103	Kollegala - Srirangapattana	AC Express					22104	Srirangapattana - Kollegala	AC Express					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)		
+	Kollegala	—	6:00		0			Srirangapattana	—	9:20		0		
+	Uganiya	6:10	6:11		11.6			Baburayanakoppalu	9:26	9:27		1.9		
+	Sathegala Grama	6:14	6:15		3.1			Tubinakere	9:40	9:41		14.0		
+	Shivanasamudra	6:20	6:22		5.7			Induvalu	9:48	9:50		6.9		
+	Devalapura	6:37	6:38		18.5			Mandya	9:56	10:00		5.4		
+	Malavalli	6:43	6:45		5.1			Guttalu	10:04	10:05		3.1		
+	Tagalavadi	6:52	6:53		7.5				Doddarasinakere	10:18	10:19		14.1
+	K M Doddi	7:01	7:02		8.6			K M Doddi	10:23	10:24		3.9		
+	Doddarasinakere	7:06	7:07		3.9				Tagalavadi	10:32	10:33		8.6
+	Guttalu	7:20	7:21		14.1			Malavalli	10:40	10:42		7.5		
+	Mandya	7:25	7:29		3.1			Devalapura	10:47	10:48		5.1		
+	Induvalu	7:35	7:37		5.4			Shivanasamudra	11:03	11:05		18.5		
+	Tubinakere	7:44	7:45		6.9			Sathegala Grama	11:10	11:11		5.7		
+	Baburayanakoppalu	7:58	7:59		14.0			Uganiya	11:14	11:15		3.1		
+	Srirangapattana	8:06	—		1.9			Kollegala	11:26	—		11.6		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time		
+	109.4 KM	52.1 km/h	AC Express	Kaveri	2h 06m			109.4 KM	52.1 km/h	AC Express	Kaveri	2h 06m		
+
+	22103/22104 Intermediate Chainage Reference (Kollegala - Srirangapattana)
+	Station	Distance Spot (km from Kollegala)	Distance from Previous Stop (km)
+	Kollegala	0.0	0.0
+	Siddhainapura	3.1	3.1
+	Saraguru	7.6	4.5
+	Dhanagere	10.1	2.5
+	Uganiya	11.6	1.5
+	Sathegala Grama	14.7	3.1
+	Shivanasamudra	20.4	5.7
+	Manchanahalli	30.9	10.5
+	Devalingapura	38.9	8.0
+	Malavalli	44.0	5.1
+	Tagalavadi	51.5	7.5
+	Manigere	56.7	5.2
+	K M Doddi	60.1	3.4
+	Doddarasinakere	64.0	3.9
+	Madarahalli	69.4	5.4
+	Bhootanahosuru	75.5	6.1
+	Guttalu	78.1	2.6
+	Mandya	81.2	3.1
+	Kallahalli	83.9	2.7
+	Induvalu	86.6	2.7
+	Yeliyur	89.6	3.0
+	Kalenahalli	90.5	0.9
+	Tubinakere	93.5	3.0
+	Ganaguru	98.9	5.4
+	K Shettyhalli	105.5	6.6
+	Baburayanakoppalu	107.5	2.0
+	Srirangapattana	109.4	1.9
+
+
+
+UP TRAINS							DOWN TRAINS					
+22101	Mandya - Mysuru	Maharaja Express					22102	Mysuru - Mandya	Maharaja Express			
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)
+	Mandya	—	7:00		0			Mysuru t	—	18:00		0
+	Induvalu Jn	7:06	7:08		5.4			Srirangapattana Jn	18:18	18:21		33.3
+	Tubinakere Jn	7:12	7:14		6.9			Tubinakere Jn	18:29	18:31		15.9
+	Srirangapattana Jn	7:22	7:25		15.9			Induvalu Jn	18:35	18:37		6.9
+	Mysuru t	7:43	—		33.3			Mandya	18:43	—		5.4
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	
+	61.5	56.5 km/h	Superfast	Mandya				61.5	55.3 km/h	Superfast	Mandya	
+
+
+
+22106	Induvalu - T Narsipura 	Suvarna SF Express					22107					
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)
+	Induvalu	""""	8:00		0			T Narsipura	""""	9:55		0
+	Kothathi	8:13	8:16		7.3			Somanathapura	10:08	10:11		11.8
+	Arakere	8:28	8:31		10.6			Bannuru	10:26	10:29		13.5
+	Turuganuru	8:48	8:49		15.6			Turuganuru	10:39	10:40		9.3
+	Bannuru	8:59	9:02		9.3			Arakere	10:57	11:00		15.6
+	Somanathapura	9:17	9:20		13.5			Kothathi	11:12	11:15		10.6
+	T Narsipura	9:33	""""		11.8			Induvalu	11:28	""""		7.3
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	67.1 KM	45.7 Km\h	Superfast Express	Induvalu	1h 28m			67.1 KM	43.3 Km\h	Superfast Express	Induvalu	1h 33m
+
+
+
+22124	Mandya - Krishnarajasagara	Paschima Express					22125	Krishnarajasagara - Mandya	Paschima Express			
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)
+	Mandya	—	11:15		0			Krishnarajasagara	—	12:45		0
+	Induvalu	11:28	11:35		5.4			Srirangapattana	12:59	13:04		20.7
+	Tubinakere	11:41	11:44		6.9			Tubinakere	13:15	13:18		15.9
+	Srirangapattana	11:55	12:00		15.9			Induvalu	13:31	13:35		6.9
+	Krishnarajasagara	12:14	—		20.7			Mandya	13:46	—		5.4
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	48.9	49.9	Superfast	Mandya	0:59			48.9	48	Superfast	Mandya	1:01
+
+
+
+22126	Mandya - Krishnarajapete	Prerna SF Express					22127	Krishnarajapete - Mandya	Prerna SF Express			
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)
+	Mandya	—	14:00		0			Krishnarajapete	—	16:02		0		
+	Induvalu	14:13	14:18		5.4			Chinakuruli	16:13	16:15		19.5		
+	Tubinakere	14:25	14:27		11.9			Pandavapura	16:23	16:26		14.2		
+	Byadarahalli	14:30	14:32		5.5			Byadarahalli	16:32	16:34		10.3		
+	Pandavapura	14:38	14:41		10.3			Tubinakere	16:37	16:39		5.5		
+	Chinakuruli	14:49	14:51		14.2			Induvalu	16:57	17:02		11.9		
+	Krishnarajapete	15:08	—		19.5			Mandya	17:12	—		5.4		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	66.8 KM	58.9 km/h	Superfast	K R Pete	1h 08m			66.8 KM	57.3 km/h	Superfast	K R Pete	1h 10m
+
+
+
+
+22128	Mandya - Mysuru	Chamundi SF Express					22129	Mysuru - Mandya	Chamundi SF Express			
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)
+	Mandya	—	6:30		0			Mysuru	—	18:00		0		
+	Induvalu	6:35	6:40		5.4			Hinkal	18:04	18:07		7.3		
+	Tubinakere	6:44	6:46		6.9			Hebbal	18:10	18:13		4.8		
+	Srirangapattana	6:58	7:01		15.9			Kalasthavadi	18:21	18:23		13.7		
+	Kalasthavadi	7:06	7:08		7.5			Srirangapattana	18:30	18:33		7.5		
+	Hebbal	7:16	7:19		13.7			Tubinakere	18:42	18:44		15.9		
+	Hinkal	7:22	7:25		4.8			Induvalu	18:52	18:57		6.9		
+	Mysuru	7:33	—		7.3			Mandya	19:05	—		5.4		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	61.5 KM	58.6 km/h	Superfast	Mandya	1h 03m			61.5 KM	56.8 km/h	Superfast	Mandya	1h 05m
+
+
+
+
+22130	Induvalu - Kowdle	Shimsha SF Express					22131	Kowdle - Induvalu	Shimsha SF Express			
+
+	Station	Arrival	Departure	PF	Distance (km)			Station	Arrival	Departure	PF	Distance (km)
+	Induvalu	—	9:00		0			Kowdle	—	10:45		0		
+	Mandya	9:10	9:15		5.4			Hosagavi	10:51	10:54		7.4		
+	Hanakere	9:25	9:27		12.9			Koppa	10:59	11:01		5.9		
+	Madduru	9:37	9:40		8.2			Kesthuru	11:11	11:13		13.5		
+	Kesthuru	9:54	9:56		19.3			Madduru	11:30	11:33		19.3		
+	Koppa	10:06	10:08		13.5			Hanakere	11:40	11:42		8.2		
+	Hosagavi	10:13	10:16		5.9			Mandya	11:57	12:02		12.9		
+	Kowdle	10:25	—		7.4			Induvalu	12:12	—		5.4		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	72.6 KM	51.2 km/h	SF Express	Hosagavi	1h 25m			72.6 KM	50.1 km/h	SF Express	Hosagavi	1h 27m
+
+
+
+
+UP TRAINS							DOWN TRAINS					
+14001	Mandya - Mysuru	Rajdhani Expresss ( Via: S)					14002	Mysuru - Mandya	Rajdhani Expresss ( Via: S)			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Mandya	—	10:00		0			Mysuru t	—	14:30		0
+	Induvalu Jn	10:07	10:09		5.4			Srirangapattana Jn	14:54	14:56		33.3
+	Srirangapattana Jn	10:31	10:33		22.8			Induvalu Jn	15:18	15:20		22.8
+	Mysuru t	11:08	—		33.3			Mandya	15:42	—		5.4
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone	
+	61.5 km	57.0 km/h	Rajdhani	Mandya				61.5 km	56.7 km/h	Rajdhani	Mandya	
+
+
+
+14003	Mandya - Kowdle	Rajdhani Express					14004	Kowdle - Mandya	Rajdhani Express			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Mandya	""""	6:00		0			Kowdle	""""	7:40		0
+	Hanakere	6:10	6:12		12.9			Hosagavi	7:46	7:49		7.4
+	Madduru	6:19	6:23		8.3			Koppa	7:54	7:56		5.9
+	Kesthuru	6:38	6:40		19.3			Kesthuru	8:07	8:09		13.3
+	Koppa	6:51	6:53		13.3			Madduru	8:24	8:28		19.3
+	Hosagavi	6:58	7:01		5.9			Hanakere	8:35	8:37		8.3
+	Kowdle	7:07	""""		7.4			Mandya	8:50			12.9
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	67.1 KM	60 Km\h	Rajdhani 	Hosagavi	1h 7m			67.1 Km	56 Km\h	Rajdhani 	Hosagavi	1h 12m
+
+
+14005	Induvalu - Chunchanagiri	Rajdhani Express					14006	Chunchanagiri - Induvalu	Rajdhani Express			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu	—	6:00		0			Chunchanagiri	—	18:00		0		
+	Keragudu	6:15	6:18		19.1			Belluru	18:08	18:11		9.9		
+	Basaralu	6:32	6:35		18.7			Nagamangala	18:38	18:41		32.3		
+	Nagamangala	6:57	7:00		22.7			Basaralu	18:58	19:01		22.7		
+	Belluru	7:24	7:27		32.3			Keragudu	19:15	19:18		18.7		
+	Chunchanagiri	7:38	—		9.9			Induvalu	19:38	—		19.1		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	102.7 KM	62.9 km/h	Rajdhani Express	Mandya	1h 38m			102.7 KM	62.9 km/h	Rajdhani Express	Mandya	1h 38m
+
+
+
+
+14007	Induvalu - Mysuru	Rajdhani Express (Via:ARA)					14008	Mysuru - Induvalu	Rajdhani Express (Via:ARA)			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu	—	6:00		0			Mysuru	—	18:00		0		
+	Kothathi	6:05	6:08		7.3			Sathagalli	18:04	18:07		6.1		
+	Arakere	6:15	6:18		10.6			Mahadevapura	18:15	18:18		14.4		
+	Mahadevapura	6:20	6:23		2.8			Arakere	18:21	18:24		2.8		
+	Sathagalli	6:31	6:34		14.4			Kothathi	18:31	18:34		10.6		
+	Mysuru	6:42	—		6.1			Induvalu	18:43	—		7.3		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	41.2 KM	58.9 km/h	Rajdhani Express	Induvalu	0:42			41.2 KM	57.5 km/h	Rajdhani Express	Induvalu	0:43
+
+
+
+
+14009	Induvalu - Krishnarajapete	Rajdhani Express (Via: PDW)										
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu	—	8:00		0			Krishnarajapete	—	17:00		0		
+	Tubinakere	8:10	8:11		11.9			Chinakuruli	17:17	17:19		19.5		
+	Pandavapura	8:25	8:27		15.8			Pandavapura	17:32	17:34		14.2		
+	Chinakuruli	8:40	8:42		14.2			Tubinakere	17:48	17:49		15.8		
+	Krishnarajapete	8:59	—		19.5			Induvalu	18:01	—		11.9		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	61.4 KM	62.4 km/h	Rajdhani Express	K R Pete	0h 59m			61.4 KM	60.4 km/h	Rajdhani Express	K R Pete	1h 01m
+
+
+
+
+14011	Induvalu - Belagola	Rajdhani Express										
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu	—	9:00		0			Belagola	—	16:30		0		
+	Tubinakere	9:08	9:10		6.9			Krishnarajasagara	16:37	16:40		5.6		
+	Srirangapattana	9:25	9:28		15.9			Srirangapattana	16:58	17:01		20.7		
+	Krishnarajasagara	9:46	9:49		20.7			Tubinakere	17:16	17:18		15.9		
+	Belagola	9:56	—		5.6			Induvalu	17:28	—		6.9		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	49.1 KM	51.7 km/h	Rajdhani Express	Mysuru	0h 56m			49.1 KM	50.8 km/h	Rajdhani Express	Mysuru	0h 58m
+
+
+
+
+UP TRAINS							DOWN TRAINS					
+12001	Mandya - Kaveri	Shatabdi Express						12002	Kaveri - Mandya 	Shatabdi Express
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Mandya	—	9:55		0				Kaveri	—	16:45		0
+	K M Doddi	10:14	10:16		21.1			Shivanasamudra Jn	16:52	16:54		6.4
+	Malavalli Jn	10:29	10:31		16.1			Malavalli Jn	17:14	17:16		23.6
+	Shivanasamudra Jn	10:51	10:53		23.6			K M Doddi	17:29	17:31		16.1
+	Kaveri	11:00	—		6.4				Mandya	17:50	—		21.1
+
+	Total Distance	Average Speed	Type	Zone				Total Distance	Average Speed	Type	Zone	
+	67.2 km	70.0 km/h	Shatabdi	Kaveri				67.2 km	69.5 km/h	Shatabdi	Kaveri	
+
+
+
+12006	Induvalu - Melukote	Shatabdi Express						12007	Melukote - Induvalu	Shatabdi Express			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu	—	15:00		0			Melukote	—	17:00		0		
+	Hilikere	15:18	15:20		15.7			Jakkanahalli	17:08	17:11		5.4		
+	Sunkathonnuru	15:28	15:30		7.3			Amruthi	17:16	17:17		2.7		
+	Ballale - Seeranahalli	15:42	15:43		11.5			Ballale - Seeranahalli	17:22	17:23		4.6		
+	Amruthi	15:49	15:50		4.6			Sunkathonnuru	17:35	17:37		11.5		
+	Jakkanahalli	15:54	15:57		2.7			Hilikere	17:45	17:47		7.3		
+	Melukote	16:06	—		5.4			Induvalu	18:09	—		15.7		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	47.2 KM	42.9 km/h	Shatabdi Express	Induvalu	1h 06m			47.2 KM	41.0 km/h	Shatabdi Express	Induvalu	1h 09m
+
+
+
+12010	Induvalu - Krishnarajasagara	Shatabdi Express						12011	Krishnarajasagara - Induvalu	Shatabdi Express			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu	—	9:50		0			Krishnarajasagara	—	11:10		0		
+	Tubinakere	9:58	10:00		6.9			Srirangapattana	11:27	11:29		20.7		
+	Srirangapattana	10:13	10:15		15.9			Tubinakere	11:43	11:45		15.9		
+	Krishnarajasagara	10:31	—		20.7			Induvalu	11:54	—		6.9		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	43.5 KM	63.7 km/h	Shatabdi Express	Mysuru	0h 41m			43.5 KM	59.3 km/h	Shatabdi Express	Mysuru	0h 44m
+
+
+
+12014	Nagamangala - Induvalu	Shatabdi Express						12013	Induvalu - Nagamangala	Shatabdi Express			
+
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Nagamangala	—	12:50		0			Induvalu	—	14:40		0		
+	Basaralu	13:16	13:18		22.7			Dudda	15:04	15:06		20.4		
+	Mudhaganduru	13:32	13:33		10.8			Mudhaganduru	15:17	15:18		8.7		
+	Dudda	13:44	13:46		8.7			Basaralu	15:32	15:34		10.8		
+	Induvalu	14:13	—		20.4			Nagamangala	15:58	—		22.7		
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	62.6 KM	45.3 km/h	Shatabdi Express	Induvalu	1h 23m			62.6 KM	48.2 km/h	Shatabdi Express	Nagamangala	1h 18m
+
+
+
+12008	Induvalu - Krishnarajapete	Shatabdi Express					12009	Krishnarajapete - Induvalu	Shatabdi Express			
+	Station	Arrival	Departure	PF	Distance from Previous (km)			Station	Arrival	Departure	PF	Distance from Previous (km)
+	Induvalu 	""""	10:45		0			Krishnarajapete  	""""	12:30		0
+	Tubinakere	10:51	10:53		6.9			Chinakuruli	13:04	13:06		33.7
+	Pandavapura	11:08	11:10		15.8			Pandavapura	13:20	13:22		14.2
+	Chinakuruli	11:23	11:25		14.2			Tubinakere	13:38	13:40		15.8
+	Krishnarajapete	11:56	""""		33.7			Induvalu	13:47	""""		6.9
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	70.6 Km	56 Km\h	Shatabdi Express	Induvalu	1h 15m			70.6 Km	52 Km\h	Shatabdi Express	Induvalu	1h 22m
+
+
+
+UP TRAINS							DOWN TRAINS					
+13001	Kowdle - Belagola T	Garib Rath Express					13002	Belagola T - Kowdle	Garib Rath Express			
+	Station	Arrival	Departure	PF	Distance from previous (KM)			Station	Arrival	Departure	PF	Distance from previous (KM)
+	Kowdle (origin)	--	10:35		0			Belagola T (origin)	--	15:00		0
+	Hosagavi	10:43	10:45		7.4			KRS Jn	15:06	15:08		5.6
+	Koppa	10:50	10:52		5.9			Srirangapattana Jn	15:23	15:29		14.4
+	Kesthur	11:05	11:07		13.5			Tubinakere Jn	15:36	15:38		15.9
+	Maddur Jn (Junction)	11:20	11:26		15.7			Induvalu Jn	15:43	15:45		3.9
+	Hanakere	11:36	11:38		8.2			Mandya Central	15:58	16:10		5.4
+	Mandya Central	11:50	12:02		12.9			Hanakere	16:22	16:24		12.9
+	Induvalu Jn	12:14	12:16		5.4			Maddur Jn (Junction)	16:34	16:40		8.2
+	Tubinakere Jn	12:22	12:24		3.9			Kesthur	16:53	16:55		15.7
+	Srirangapattana Jn	12:36	12:42		15.9			Koppa	17:08	17:10		13.5
+	KRS Jn	13:00	13:02		14.4			Hosagavi	17:15	17:17		5.9
+	Belagola T (terminal)	13:09	--		5.6			Kowdle (terminal)	17:25	--		7.4
+
+	Attribute	Value						Attribute	Value			
+	Total Distance	108.8 KM						Total Distance	108.8 KM			
+	Avg Speed	68 km/h						Avg Speed	67 km/h			
+	Zone	KRS						Zone	KRS			
+	Type	Garib Rath Express						Type	Garib Rath Express			
+
+
+
+UP TRAINS							DOWN TRAINS					
+15005	Kunigal - T Narsipur	Humsafar Express					15006	T Narsipur - Kunigal	Hunsafar Express			
+
+	Station	Arrival	Departure	PF	Distance from previous (KM)			Station	Arrival	Departure	PF	Distance from previous (KM)
+	Kunigal		14:25		0			T Narsipura		10:35		0
+	Santhemavathuru	14:36	14:38		14.6			Gaegeshwari	10:38	10:40		3.5
+	Huliyurudurga	14:48	14:51		15.4			Somanathapura	10:46	10:49		8.3
+	Kowdle	15:09	15:12		23.4			Bannuru	10:59	11:02		13.5
+	Hosagavi	15:18	15:21		7.4			Arakere	11:21	11:24		24.9
+	Koppa	15:25	15:27		5.9			Thadagawadi	11:27	11:29		4.3
+	Kesthuru	15:37	15:39		13.5			Kothathi	11:34	11:37		6.3
+	Madduru	15:53	15:57		19.3			Induvalu	11:49	11:59		7.3
+	Gejjalagere	16:01	16:03		5.5			Mandya	12:16	12:21		5.4
+	Hanakere	16:05	16:07		2.7			Hanakere	12:38	12:40		12.9
+	Mandya	16:24	16:29		12.9			Gejjalagere	12:42	12:46		2.7
+	Induvalu	16:41	16:51		5.4			Madduru	13:00	13:02		5.5
+	Kothathi	16:57	17:01		7.3			Kesthuru	13:14	13:16		19.3
+	Thadagavadi	17:06	17:08		6.3			Koppa	13:28	13:30		13.5
+	Arakere	17:11	17:15		4.3			Hosagavi	13:34	13:37		5.9
+	Bannuru	17:34	17:37		24.9			Kowdle	13:43	13:46		7.4
+	Somanathapura	17:47	17:50		13.5			Huliyurudurga	14:04	14:06		23.4
+	Gargeshwari	17:56	17:58		8.3			Santhemavathuru	14:18	14:20		15.4
+	T Narsipura	18:01			3.5			Kunigal	14:31			14.6
+
+	Attribute	Value						Attribute	Value			
+	Total Distance	200.9 KM						Total Distance	200.9 KM			
+	Avg Speed	55.8 km/h						Avg Speed	55.1 km/h			
+	Zone	T Narsipura						Zone	T Narsipura			
+	Type	Humsafar						Type	Humsafar			
+UP TRAINS							DOWN TRAINS					
+11001	K R Pete - Chennapattana		Duronto				11002	Chennapattana - K R Pete 		Duronto		
+
+	Station	Arrival	Departure	PF	Distance from previous (KM)			Station	Arrival	Departure	PF	Distance from previous (KM)
+	K R Pete	—	9:20		0			Chennapattana	—	11:25		0
+	Melukote	9:32	9:34		22.1			Madduru	11:39	11:42		26.1
+	Jakkanahalli	9:37	9:40		5.4			Hanakere	11:46	11:48		8.2
+	Dudda	9:50	9:53		17.7			Mandya	12:04	12:09		12.9
+	Induvalu	10:08	10:13		20.4			Induvalu	12:18	12:23		5.4
+	Mandya	10:23	10:28		5.4			Dudda	12:34	12:37		20.4
+	Hanakere	10:35	10:37		12.9			Jakkanahalli	12:47	12:50		17.7
+	Madduru	10:41	10:44		8.2			Melukote	12:53	12:55		5.4
+	Chennapattana	10:58	—		26.1			K R Pete	13:07	—		22.1
+
+	Total Distance	Average Speed	Type	Zone	Total Time			Total Distance	Average Speed	Type	Zone	Total Time
+	118.2	72.4	Duronto	Induvalu	1:38			118.2	69.5	Duronto	Induvalu	1:42
+
+

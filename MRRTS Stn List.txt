@@ -1,0 +1,269 @@
+Sl. No.	Station Name	Code	Division	Type
+				
+1	Chunchanagiri	CCH	Chunchanagiri	Terminal
+2	Mudigere	MDG	Chunchanagiri	Halt
+3	Belluru Grama	BLG	Chunchanagiri	Regular
+4	Belluru Cross	BLC	Chunchanagiri	Regular
+5	Nelligere	NLL	Chunchanagiri	Regular
+6	Abbigere	ABG	Chunchanagiri	Regular
+7	Mylarapattana	MYP	Chunchanagiri	Halt
+8	Nagamangala	NGM	Chunchanagiri	Junction
+9	Neralekere	NRK	Chunchanagiri	Regular
+10	Karadahalli	KRD	Chunchanagiri	Regular
+11	Basaralu	BS	Mandya		Junction
+12	Baby		BB	Mandya		Regular
+13	Gudigenahalli	GDG	Mandya		Halt
+14	Bilideglu Road	BLR	Mandya		Regular
+15	Keragudu	KR	Mandya		Regualr
+16	ChikkabanasawadiCBN	Mandya		Regular
+17	Chamalapura	CHM	Mandya		Regular
+18	Hanuganahalli	HNG	Mandya		Halt
+19	Chikkamandya	MYAC	Mandya		Regular - SU
+20	Mandya Central	MYA	Mandya		Central JN
+21	Kallahalli (M)	MYAK	Induvalu	Regular - SU
+22	Induvalu	IND	Induvalu	Junction
+23	Yeliyur	Y	Induvalu	Regular - SU
+24	Kalenahalli (M)	KLL	Induvalu	Regular - SU
+25	Tubinakere	TU	Induvalu	Junction
+26	Ganaguru	GG	K R S		Regular
+27	K Shettyhalli	KSS	K R S		Halt
+28	Baburayanakoppalu	BBS		K R S	Regular
+29	Srirangapattana	S	K R S		Junction
+30	Naguvanahalli	NG	K R S		Regular
+31	Kalasthawadi	KLS	K R S		Regular
+32	Naganahalli	NGN	K R S		Regular
+33	Mysuru Exchange	MYSE	K R S		Regular - SU
+34	Metagalli	MET	K R S		Regular - SU
+35	Hebbalu		HBB	K R S		Regular - SU
+36	Hinkal		HNK	K R S		Junction
+37	Paduvarahalli	PAD	K R S		Regular - SU
+38	Mysuru		MYS	Mysuru		Terminal
+39	Sathagalli	MYSS	Mysuru		Junction
+40	Rammanahalli	RMM	T Narasipura	Regular - SU
+41	Hampapura	HMP	T Narasipura	Halt
+42	Hebbadi		HBX	T Narasipura	Regular
+43	Mahadevapura	MHD	T Narasipura	Regular
+44	Mandyadakoppalu	MYKl	T Narasipura	Regular
+45	Arakere		ARA	Induvalu	Junction
+46	Thadagawadi	TGD	Induvalu	Regular
+47	Kodiyala	KOD	Induvalu	Regular
+48	Kothathi	KTT	Mandya		Junction
+49	Kyatumgere	KYT	Mandya		Regular - SU
+50	Boodanuru	BOD	Mandya		Regular
+51	Hanakere	HAN	Mandya		Regular
+52	Gejjalagere	GJJ	Mandya		Regular
+53	Goravanahalli	GOR	Mandya		Halt
+54	Madduru		MAD	Hosagavi	Junction
+55	Rudrakshipura	RDS	Hosagavi	Regular
+56	Nidaghatta	NDX	Hosagavi	Regular
+57	Belakere	BLE	Hosagavi	Halt
+58	Shettyhalli	SSH	Hosagavi	Regular
+59	Maluru		MLR	Hosagavi	Halt
+60	Chennapattana	CPT	Hosagavi	Terminal
+61	Hemmanahalli	HMM	Hosagavi	Regular
+62	Athaguru	ATG	Hosagavi	Regular
+63	Niluvagilu	NIL	Hosagavi	Regular
+64	Kesthuru	KES	Hosagavi	Regular
+65	Kelaghatta	KLG	Hosagavi	Halt
+66	Koppa		KP	Hosagavi	Regular
+67	Abalawadi	AB	Hosagavi	Regular
+68	Hosagavi	HSG	Hosagavi	Regular
+69	Kowdle		KW	Hosagavi	Regular-Terminal
+70	Yadavanahalli	YDW	Hosagavi	Halt
+71	Yadawani	YXW	Hosagavi	Regular
+72	Kodawatthi	KOW	Hosagavi	Halt
+73	Kamalapura	KML	Hosagavi	Halt
+74	Huliyurudurga	HYD	Hosagavi	Regular
+75	Hasige Hobli	HSH	Hosagavi	Regular
+76	Hosahalli (H)	HOS	Hosagavi	Halt
+77	Doddamavatthuru	DDM	Hosagavi	Regular
+78	Kempanahalli	KMP	Hosagavi	Halt
+79	SanthemavatthuruSMT	Hosagavi	Regular
+80	Tarikere	TRI	Hosagavi	Regular
+81	Yachaghatta	YCH	Hosagavi	Halt
+82	Hanumapura	HNP	Hosagavi	Halt
+83	Kunigal		KUN	Hosagavi	Terminal
+84	Chandagalu	CND	Induvalu	Regular
+85	Gandalu		GD	Induvalu	Halt
+86	Shivalli	SH	Induvalu	Regular
+87	Devarayapattana	DEV	Induvalu	Halt
+88	Dudda		DD	Induvalu	Junction
+89	Soudenahalli	SOD	Induvalu	Halt
+90	Muddaganduru	MUD	Induvalu	Regular
+91	Hodaghatta	HDG	Induvalu	Regular
+92	Thirumalapura	TIR	Induvalu	Halt
+93	Hatna		HT	Induvalu	Regular
+94	Shambhoonahalli	SHM	Induvalu	Halt
+95	Jakkanahalli (P)JKK	Induvalu	Regular
+96	Melukote	MLK	K R Pete	Regular
+97	Singapura	SG	K R Pete	Halt
+98	Kallahalli (P)	PKLL	K R Pete	Halt
+99	Krishnarajapete	KRP	K R Pete	Junction - Terminal
+100	Hirekalale	HIR	K R Pete	Halt
+101	Chikkahalli	CHK	K R Pete	Regular
+102	Doranahalli	DOR	K R Pete	Halt
+103	Kikkeri		KKI	K R Pete	Terminal
+104	Yarahalli	YRH	Induvalu	Halt
+105	Avverahalli	AVV	Induvalu	Regular
+106	MarachakanahalliMCH	Induvalu	Regular
+107	Hulikere	HUL	Induvalu	Regular
+108	Kalenahalli (P) Kanaganamaradi Road	KKR	Induvalu	Regular
+109	Sunkathonnuru	SKT	Induvalu	Regular
+110	Atthiganahalli	ATT	Induvalu	Halt
+111	MahadeshwarapuraMHX	Induvalu	Halt
+112	Neelanahalli	NEE	Induvalu	Regular
+113	Ballale - Seeranahalli	BSE	Induvalu	Regular
+114	M Shettyhalli	MSH	Induvalu	Halt
+115	Amruthi		A	Induvalu	Regular
+116	Nyamanahalli	NY	Induvalu	Halt
+117	Byadarahalli	BYA	K R Pete	Regular
+118	Chikkade	CK	K R Pete	Rgular
+119	Pandavapura	PDW	K R Pete	Regular
+120	Vaddarahalli (P)VDP	K R Pete	Halt
+121	Chinakuruli	CN	K R Pete	Regular
+122	Kannaganahalli	KNZ	K R Pete	Halt
+123	Hadhanuru	HDZ	K R Pete	Regular
+124	Murukanahalli	MRU	K R Pete	Halt
+125	Ranganathittu Station	R	K R Pete	Regular
+126	Ukkada Road	UKR	K R Pete	Halt
+127	Seethapura	SET	K R Pete	Regular
+128	Krishnarajasagara	KRS	K R Pete	Junction
+129	Katteri		KTR	K R Pete	Halt
+130	Bannamgadi	BNG	K R Pete	Halt
+131	Ganjigeri	GNJ	K R Pete	Regular
+132	Sankanahalli	SKL	K R Pete	Halt
+133	Hosaholalu	HHL	K R Pete	Regular
+134	K Kommenahalli	KKM	Chunchanagiri	Regular
+135	Hariharapura	HHP	Chunchanagiri	Halt
+136	Akkihebbalu	AKH	Chunchanagiri	Terminal
+137	Kommenahalli	KMH	Chunchanagiri	Halt
+138	Maragonahalli	MRG	Chunchanagiri	Regular
+139	Sarangi		SARG	Chunchanagiri	Regular
+140	Billenahalli	BILL	Chunchanagiri	Halt
+141	Nayakanahalli	NAY	Chunchanagiri	Regular
+142	SanthebachahalliSBH	Chunchanagiri	Regular
+143	Vaddarahalli (S)VDS	Chunchanagiri	Halt
+144	Honnavara	HNV	Chunchanagiri	Regular
+145	Bhuvanahalli	BZV	Chunchanagiri	Halt
+146	Bindiganavile	BDN	Chunchanagiri	Regular
+147	Pura (B)	PURA	Chunchanagiri	Regular
+148	Kodi Hosuru	KODH	Chunchanagiri	Halt
+149	Naragallu	NRG	Chunchanagiri	Regular
+150	Shivanahalli	SHV	Chunchanagiri	Halt
+151	Thuppadamadu	TP	Chunchanagiri	Regular
+152	Bettada Mallenahalli	BTM	Chunchanagiri	
+153	Balamuri	BAL	K R S	Regular
+154	Belagola	BLGL	K R S	Terminal
+155	Belavattha	BLV	K R S	Regular - SU
+156	Shyadanahalli	SY	K R S	
+157	Kesare		KESM	K R S	Regular - SU
+158	Devanuru	DEVM	K R S	Regular - SU
+159	Veerangere	VEEM	K R S	Regular - SU
+160	Aravattigekkoppalu	AVK	T Narasipura	Halt
+161	Hunasanahalli	HUN	T Narasipura	Regular
+162	Yachenahalli Road	YCR	T Narasipura	Regular
+163	Thuruganuru	TUR	T Narasipura	Regular
+164	Yadahalli	YDZ	T Narasipura	Halt
+165	Bannuru		BNU	T Narasipura	Regular
+166	Rangasamudra	RGS	T Narasipura	Regular
+167	Senapathihalli	SPH	T Narasipura	Halt
+168	Somanathapura	SOM	T Narasipura	Regular
+169	Sosali		SOSL	T Narasipura	Regular
+170	Gargeshwari	GGR	T Narasipura	Regular
+171	Tirumakudalu Narsipura	TNP	T Narasipura	Regular - Terminal
+172	Chowhalli Neelasoge	CNI	T Narasipura	Halt
+173	Hosapura	HPR	T Narasipura	Regular
+174	Madapura	MRP	T Narasipura	Halt
+175	Chandahalli	CDH	T Narasipura	Halt
+176	Vadeyandahalli	VYH	T Narasipura	Regular
+177	Talakadu Grama	TLG	T Narasipura	Regular
+178	Talakadu Temple	TLT	T Narasipura	Terminal
+179	Gutthalu	GTT	Mandya	Regular - SU
+180	Bhootanahosuru	BOTH	Mandya	Regular
+181	Madarahalli	MDL	Mandya	Halt
+182	Doddarasinakere	DDR	Mandya	Regular
+183	K M Doddi - Bharathi Nagar	KMB	Mandya	Regular
+184	Manigere	MNI	Kaveri	Halt
+185	Tagalavadi	TLW	Kaveri	Regular
+186	Malavalli	MLL	Kaveri	Junction
+187	Nidaghatta (M)	NDM	Kaveri	Halt
+188	Gowdagere	GDW	Kaveri	Regular
+189	Megalapura	MGL	Kaveri	Regular
+190	Basavanapura	BSV	Kaveri	Halt
+191	Banasamudra	BNS	Kaveri	Regular
+192	Thoraikadanahalli	TRK	Kaveri	Regular
+193	Chillapura	CZL	Kaveri	Halt
+194	Halaguru	HLG	Kaveri	Terminal
+195	Devalingapura	DVP	Kaveri	Halt
+196	Manchanahalli	MCN	Kaveri	Halt
+197	Shivanasamudra	SM	Kaveri	Junction
+198	Satthegala Road	SRX	Kaveri	Halt
+199	Kaveri Terminal	KVR	Kaveri	Terminal
+200	Belakavadi	BLK	Kaveri	Regular
+201	Nanjarayanapura	NRP	Kaveri	Halt
+202	Saraguru (M)	SRM	Kaveri	Regular
+203	Maliyuru	MLY	Kaveri	Regular
+204	Kalkuni	KLK	Kaveri	Regular
+205	Kirugavalu	KIR	Kaveri	Regular
+206	Chikkamulugudu	CMM	Mandya	Regular - SU
+207	Pura (M)	PURM	Mandya	Regular - SU
+208	Mangala	MNG	Mandya	Regular - SU
+209	Santhe Kasalagere	SKS	Mandya	Regular - SU
+210	Satthegala Grama	SRZ	Kaveri	Halt
+211	Uganiya Road	UGN	Kaveri	Halt
+212	Dhanagere	DHN	Kaveri	Regular
+213	Saraguru (K)	SRQ	Kaveri	Halt
+214	Siddhainapura	SQD	Kaveri	Regular
+215	Kollegala	KOL	Kaveri	Regular
+216	Utthamballi	UTM	Kaveri	Halt
+217	Teeramballi	TEER	Kaveri	Halt
+218	Jayapura	JUR	Kaveri	Regular
+219	Tadimalangi	TDM	Kaveri	Regular
+220	Talakadu Kaveri River	TKK	Kaveri	Terminal
+221	Yaraganahalli	YRM	Mysuru	Regular - SU
+222	Alanahalli	ALM	Mysuru	Regular - SU
+223	Nadanahalli	NDAM	Mysuru	Regular - SU
+224	Bhugatagahalli	BGM	Mysuru	Regular - SU
+225	Choranahalli	CHRM	Mysuru	Regular - SU
+226	Varuna		VR	Mysuru	Regular
+227	Dandikere	DDK	Mysuru	Halt
+228	Mosambaiyanahalli	MOSM	Mysuru	Regular
+229	Kiralu		KLU	Mysuru	Regular
+230	Kumbrahalli	KHI	Mysuru	Halt
+231	Someshwarapura	SMQ	Mysuru	Halt
+232	Kadakola	KDK	Mysuru	Regular (JN)
+233	Dhadadahalli	DDZ	Mysuru	Halt
+234	Goruru	GRR	Mysuru	Regular
+235	Shrirampura Road	SRRO	Mysuru	Regular - SU
+236	Lingambudhi Palya	LIP	Mysuru	Regular - SU
+237	Dattagalli	DTT	Mysuru	Regular - SU
+238	Bogadhi		BOG	Mysuru	Regular - SU
+239	Hootagalli	HOO	Mysuru	Regular - SU
+240	Belavadi Huyilalu Road	BHR	Bherya	Regular - SU
+241	Ilawala		ILW	Bherya	Regular
+242	Karakanahalli	KRKN	Bherya	Halt
+243	Yachegowdanahalli	YCHG	Bherya	Regular
+244	Sagarakatte	SGK	Bherya	Regular
+245	Lalandevanahalli	LLD	Bherya	Halt
+246	Narayanapura	NZP	Bherya	Halt
+247	Moodalakoppalu	MOO	Bherya	Regular
+248	Krishnarajanagara	KRN	Bherya	Regular
+249	Chandagalu (K)	CDK	Bherya	Halt
+250	Hampapura (K)	HMPK	Bherya	Regular
+251	Kaggalibore Kaval	KGGK	Bherya	Halt
+252	Chikkavaddaradoddi	CV	Bherya	Halt
+253	Kakanahalli	KKZ	Bherya	Regular
+254	Hosa Agrahara	HAS	Bherya	Regular
+255	Sagganahalli	SGH	Bherya	Halt
+256	Bherya		BHY	Bherya	Regular
+257	Somanahalli	SMO	Bherya	Halt
+258	Sankarahalli	SNK	Bherya	Halt
+259	Meluru		MER	Bherya	Halt
+260	Alalakuppe	ALL	Bherya	Regular
+261	Moodalabeedu	MOE	Bherya	Regualr
+262	Saligrama	SALI	Bherya	Regular
+263	Yaladahalli	YLH	Bherya	Halt
+264	Honnenahalli	HNHI	Bherya	Halt
+265	Gummanahalli	GML	Bherya	Regular
+266	Pashupathi	PSU	Bherya	Halt
+267	Hanasoge	HANA	Bherya	Terminal

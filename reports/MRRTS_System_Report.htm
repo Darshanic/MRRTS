@@ -1,0 +1,3251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MRRTS System Report</title>
+  <style>
+    :root {
+      --ink: #1b2633;
+      --muted: #4a5b6d;
+      --line: #b5c0cc;
+      --paper: #ffffff;
+      --accent: #1f3b63;
+      --accent-soft: #e8eef6;
+      --panel: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', Times, serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.45;
+      font-size: 12pt;
+    }
+    .page {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 32px 56px;
+    }
+    .cover {
+      min-height: 92vh;
+      display: grid;
+      align-content: center;
+      gap: 18px;
+      border-bottom: 2px solid var(--accent);
+      margin-bottom: 28px;
+    }
+    .kicker {
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      font-family: Cambria, 'Times New Roman', serif;
+    }
+    h1, h2, h3 {
+      margin: 0;
+      font-family: Cambria, 'Times New Roman', serif;
+      font-weight: 700;
+    }
+    h1 {
+      font-size: 42px;
+      line-height: 1.05;
+      max-width: 800px;
+    }
+    .subtitle {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 800px;
+    }
+    .toc, .chapter, .appendix {
+      page-break-before: always;
+    }
+    .page-start {
+      page-break-before: always;
+    }
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+      columns: 2;
+      gap: 36px;
+    }
+    .toc li {
+      padding: 8px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+    .chapter-label {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 6px 10px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 700;
+      font-family: Cambria, 'Times New Roman', serif;
+    }
+    .train-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .train-card, .rsa-block, .group-block {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px 18px;
+      break-inside: avoid;
+    }
+    .train-card {
+      break-inside: auto;
+      page-break-inside: auto;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: baseline;
+      margin-bottom: 14px;
+    }
+    .card-head h3 {
+      font-size: 22px;
+    }
+    .pill {
+      white-space: nowrap;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .facts-list {
+      margin-top: 6px;
+      border-top: 1px solid var(--line);
+    }
+    .fact-row {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 8px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .fact-label {
+      color: var(--muted);
+      font-weight: 700;
+      font-family: Cambria, 'Times New Roman', serif;
+    }
+    .fact-value {
+      color: var(--ink);
+      min-height: 1em;
+      word-break: break-word;
+    }
+    pre {
+      display: block;
+      white-space: pre-wrap;
+      word-break: break-word;
+      background: #f4f6f5;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: 'Cascadia Mono', Consolas, monospace;
+      font-size: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      padding: 8px 10px;
+    }
+    th {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      background: #f7f8f6;
+    }
+    .appendix p {
+      max-width: 880px;
+    }
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 14px;
+      margin-top: 10px;
+      font-size: 13px;
+    }
+    .legend-item {
+      border-top: 1px solid var(--line);
+      padding-top: 8px;
+    }
+    @media print {
+      .page { max-width: none; padding: 12mm 10mm; }
+      .train-card, .rsa-block, .group-block { border-radius: 0; }
+      .train-card { page-break-inside: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="cover">
+      <div class="kicker">MRRTS Operational Reference</div>
+      <h1>MRRTS System Report</h1>
+      <p class="subtitle">A consolidated operational reference covering individual train profiles, type-based classification, division-wise allocation, and rake sharing arrangements across the MRRTS network.</p>
+    </section>
+
+    <section class="toc">
+      <div class="chapter-label">Contents</div>
+      <h2>Chapter Index</h2>
+      <ul>
+        <li>Chapter 1 · Train-wise Reference Catalogue (sorted by Train Number)</li>
+        <li>Chapter 2 · Classification by Train Type</li>
+        <li>Chapter 3 · Classification by Division</li>
+        <li>Chapter 4 · Rake Sharing Arrangements</li>
+      </ul>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-label">Chapter 1</div>
+      <h2>Train-wise Reference Catalogue (sorted by Train Number)</h2>
+      <p>Each train includes only the minimum required fields and a route station list. Train entries flow continuously in Chapter 1 without forcing a fresh page per train.</p>
+      <div class="train-grid">
+    <article class="train-card">
+      <div class="card-head">
+        <h3>11001/02 · Krishnarajapete - Chennapattana Duronto Express</h3>
+        <span class="pill">Duronto</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">11001/02</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Krishnarajapete - Chennapattana Duronto Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Duronto</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chennapattana (CPT)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">118.2 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">72.4 km/h / 69.5 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 38m / 1h 42m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·S·S·B·B·A·HA·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>12001/02 · Mandya - Kaveri Terminal Shatabdi Express (Via: Kirugavalu)</h3>
+        <span class="pill">Shatabdi</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">12001/02</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mandya - Kaveri Terminal Shatabdi Express (Via: Kirugavalu)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Shatabdi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Kaveri</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kaveri Terminal (KVR)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">67.2 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">62.0 km/h / 62.0 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 05m / 1h 05m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>12006/07 · Induvalu - Melukote Shatabdi Express</h3>
+        <span class="pill">Shatabdi</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">12006/07</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Melukote Shatabdi Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Shatabdi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Melukote (MLK)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">47.2 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">42.9 km/h / 41.0 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 06m / 1h 09m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>12008/09 · Induvalu - Krishnarajapete Shatabdi Express</h3>
+        <span class="pill">Shatabdi</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">12008/09</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Krishnarajapete Shatabdi Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Shatabdi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">70.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">59.7 km/h / 55.0 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 11m / 1h 17m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>12010/11 · Induvalu - Krishnarajasagara Shatabdi Express</h3>
+        <span class="pill">Shatabdi</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">12010/11</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Krishnarajasagara Shatabdi Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Shatabdi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mysuru</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajasagara (KRS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">43.5 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">63.7 km/h / 59.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">0h 41m / 0h 44m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>12013/14 · Induvalu - Nagamangala Shatabdi Express</h3>
+        <span class="pill">Shatabdi</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">12013/14</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Nagamangala Shatabdi Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Shatabdi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Nagamangala (NGM)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">62.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">48.2 km/h / 45.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 18m / 1h 23m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>13001/02 · Kowdle - Belagola Garib Rath Express</h3>
+        <span class="pill">Garib Rath</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">13001/02</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Kowdle - Belagola Garib Rath Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Garib Rath</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">KRS</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kowdle (KW)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Belagola (BLGL)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">108.8 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">66.6 km/h / 64.0 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 38m / 1h 42m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·B·B·B·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>14001/02 · Mandya - Mysuru Rajdhani Express (Via: Srirangapattana)</h3>
+        <span class="pill">Rajdhani</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">14001/02</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mandya - Mysuru Rajdhani Express (Via: Srirangapattana)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Rajdhani</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">61.5 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">54.3 km/h / 51.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 08m / 1h 12m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·HA·A·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>14003/04 · Mandya - Kowdle Rajdhani Express</h3>
+        <span class="pill">Rajdhani</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">14003/04</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mandya - Kowdle Rajdhani Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Rajdhani</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Hosagavi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kowdle (KW)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">67.1 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">60.1 km/h / 57.5 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 07m / 1h 10m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·HA·A·B·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>14005/06 · Induvalu - Chunchanagiri Rajdhani Express (Via: Mandya Bypass)</h3>
+        <span class="pill">Rajdhani</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">14005/06</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Chunchanagiri Rajdhani Express (Via: Mandya Bypass)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Rajdhani</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chunchanagiri (CCH)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">102.7 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">62.9 km/h / 62.9 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 38m / 1h 38m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·H·HA·A·B·B·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>14007/08 · Induvalu - Mysuru Rajdhani Express (Via: Arakere)</h3>
+        <span class="pill">Rajdhani</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">14007/08</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Mysuru Rajdhani Express (Via: Arakere)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Rajdhani</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">41.2 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">58.9 km/h / 57.5 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">0h 42m / 0h 43m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·HA·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>14009/10 · Induvalu - Krishnarajapete Rajdhani Express (Via: Pandavapura)</h3>
+        <span class="pill">Rajdhani</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">14009/10</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Krishnarajapete Rajdhani Express (Via: Pandavapura)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Rajdhani</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">K R Pete</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">61.4 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">62.4 km/h / 60.4 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">0h 59m / 1h 01m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·H·HA·A·A·B·B·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>14011/12 · Induvalu - Belagola Rajdhani Express</h3>
+        <span class="pill">Rajdhani</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">14011/12</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Induvalu - Belagola Rajdhani Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Rajdhani</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mysuru</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Belagola (BLGL)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">49.1 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">52.6 km/h / 50.8 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">0h 56m / 0h 58m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·HA·A·A·B·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>15005/06 · Kunigal - Tirumakudalu Narsipura Humsafar Express</h3>
+        <span class="pill">Humsafar</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">15005/06</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Kunigal - Tirumakudalu Narsipura Humsafar Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Humsafar</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">T Narsipura</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kunigal (KUN)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Tirumakudalu Narsipura (TNP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">200.9 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">123.0 km/h / 118.2 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 38m / 1h 42m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMB·B·B·B·B·B·B·B·B·LOMB</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20101/02 · Chunchanagiri - Kaveri Terminal Mail</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20101/02</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Chunchanagiri - Kaveri Terminal Mail</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Chunchanagiri</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Chunchanagiri (CCH)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kaveri Terminal (KVR)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">170.3 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">49.1 km/h / 46.7 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">3h 28m / 3h 39m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20103/04 · Chunchanagiri - Chennapattana Mail</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20103/04</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Chunchanagiri - Chennapattana Mail</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Hosagavi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Chunchanagiri (CCH)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chennapattana (CPT)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">147.2 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">42.3 km/h / 45.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">3h 29m / 3h 15m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20105/06 · Mysuru - Chunchanagiri Mail</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20105/06</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mysuru - Chunchanagiri Mail</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mysuru</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chunchanagiri (CCH)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">167.5 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">41.9 km/h / 42.8 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">4h 00m / 3h 55m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20107/08 · Mysuru - Chennapattana Mail</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20107/08</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mysuru - Chennapattana Mail</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mysuru</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chennapattana (CPT)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">109.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">36.3 km/h / 37.6 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">3h 01m / 2h 55m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20109/10 · Vishweshwaraiah Exp</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20109/10</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Vishweshwaraiah Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">46.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">34.1 km/h / 34.5 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 22m / 1h 21m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·C·D·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20111/12 · Melukote Exp</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20111/12</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Melukote Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">K R Pete</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">71.0 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">34.1 km/h / 33.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">2h 05m / 2h 08m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·B·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20113/14 · Gokula Exp</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20113/14</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Gokula Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Kaveri</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kaveri Terminal (KVR)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">134.2 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">33.7 km/h / 33.7 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">3h 59m / 3h 59m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20115/16 · Kaveri Exp</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20115/16</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Kaveri Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">KRS</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kaveri Terminal (KVR)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajasagara (KRS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">121.3 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">33.7 km/h / 33.2 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">3h 36m / 3h 39m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20117/18 · Mandya - Krishnarajapete Express</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20117/18</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mandya - Krishnarajapete Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">101.0 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">34.2 km/h / 34.6 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">2h 57m / 2h 55m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20119/20 · Varuna Exp</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20119/20</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Varuna Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mysuru</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kadakola (KDK)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kowdle (KW)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">163.3 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">37.5 km/h / 38.7 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">4h 21m / 4h 13m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20121/22 · Mysuru - Kowdle Express (Via: Arakere)</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20121/22</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Mysuru - Kowdle Express (Via: Arakere)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Hosagavi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kowdle (KW)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">117.7 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">46.5 km/h / 44.1 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">2h 32m / 2h 40m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20123/24 · Krishna Exp</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20123/24</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Krishna Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Belagola (BLGL)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">52.0 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">45.2 km/h / 45.9 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 09m / 1h 08m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·B·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20133/34 · Aditya Exp</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20133/34</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Aditya Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Chunchanagiri</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chunchanagiri (CCH)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">104.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">56.0 km/h / 51.4 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 52m / 2h 02m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20135/36 · Kanva Exp</h3>
+        <span class="pill">Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20135/36</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Kanva Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mysuru</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chennapattana (CPT)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">52.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">43.8 km/h / 39.9 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 12m / 1h 19m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·B·S·S·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>20137/38 · Navayuga Exp</h3>
+        <span class="pill">Mail/Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">20137/38</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Navayuga Exp</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Mail/Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Chunchanagiri</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kaveri Terminal (KVR)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">76.7 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">44.7 km/h / 41.8 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 43m / 1h 50m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·B·S·S·GS·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22101/02 · Maharaja SF Express</h3>
+        <span class="pill">Superfast</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22101/02</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Maharaja SF Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Superfast</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">61.5 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">85.8 km/h / 85.8 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">0h 43m / 0h 43m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22103/04 · Kollegala - Srirangapattana AC Express</h3>
+        <span class="pill">AC Express</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22103/04</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Kollegala - Srirangapattana AC Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">AC Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Kaveri</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kollegala (KOL)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Srirangapattana (S)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value"></span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">109.4 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">63.7 km/h / 182.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 43m / 0h 36m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·C·C·S·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22106/07 · Suvarna SF Express</h3>
+        <span class="pill">Superfast</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22106/07</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Suvarna SF Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Superfast</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Induvalu</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Tirumakudalu Narsipura (TNP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">67.1 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">43.3 km/h / 43.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 33m / 1h 33m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22124/25 · Paschima SF Express</h3>
+        <span class="pill">Superfast</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22124/25</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Paschima SF Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Superfast</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajasagara (KRS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">48.9 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">49.7 km/h / 48.1 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">0h 59m / 1h 01m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·C·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22126/27 · Prerna SF Express</h3>
+        <span class="pill">Superfast</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22126/27</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Prerna SF Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Superfast</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">K R Pete</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Krishnarajapete (KRP)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">66.8 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">58.9 km/h / 57.3 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 08m / 1h 10m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·E·C·C·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22128/29 · Chamundi SF Express</h3>
+        <span class="pill">Superfast</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22128/29</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Chamundi SF Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Superfast</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Mandya Central (MYA)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Mysuru (MYS)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">61.5 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">58.6 km/h / 56.8 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 03m / 1h 05m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMC·E·C·C·C·C·LOMC</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>22130/31 · Shimsha SF Express</h3>
+        <span class="pill">Superfast</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">22130/31</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Shimsha SF Express</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Superfast</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Hosagavi</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Induvalu (IND)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Kowdle (KW)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">72.6 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value">51.2 km/h / 50.1 km/h</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value">1h 25m / 1h 27m</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·E·C·C·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>90551–68 · Local</h3>
+        <span class="pill">Local</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">90551–68</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Local</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Local</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Tubinakere (TU)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Hanakere (HAN)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">~21 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value"></span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value"></span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·GS·GS·LOMG</span>
+        </div></div>
+    </article>
+    <article class="train-card">
+      <div class="card-head">
+        <h3>90651–64 · Local</h3>
+        <span class="pill">Local</span>
+      </div>
+
+      <div class="facts-list">
+        <div class="fact-row">
+          <span class="fact-label">Train Number</span>
+          <span class="fact-value">90651–64</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Name</span>
+          <span class="fact-value">Local</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Train Type</span>
+          <span class="fact-value">Local</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Railway Zone</span>
+          <span class="fact-value">Mandya</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Source</span>
+          <span class="fact-value">Kodiyala (KOD)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Destination</span>
+          <span class="fact-value">Chamalapura (CHM)</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Running Days</span>
+          <span class="fact-value">Daily</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Distance</span>
+          <span class="fact-value">~21 km</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Average Speed (Down / Up)</span>
+          <span class="fact-value"></span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Total Travel Time (Down / Up)</span>
+          <span class="fact-value"></span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Coach Composition</span>
+          <span class="fact-value">LOMG·GS·GS·GS·LOMG</span>
+        </div></div>
+    </article></div>
+    </section>
+
+    
+    <section class="chapter">
+      <div class="chapter-label">Chapter 2 · Classification by Train Type</div>
+      
+        <section class="group-block page-start">
+          <h3>AC Express</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>22103/04</td>
+            <td>Kollegala - Srirangapattana AC Express</td>
+            <td>Kollegala (KOL) ↔ Srirangapattana (S)</td>
+            <td>109.4</td>
+            <td>8</td>
+            <td>LOMC·C·C·S·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Duronto</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>11001/02</td>
+            <td>Krishnarajapete - Chennapattana Duronto Express</td>
+            <td>Krishnarajapete (KRP) ↔ Chennapattana (CPT)</td>
+            <td>118.2</td>
+            <td>8</td>
+            <td>LOMC·S·S·B·B·A·HA·LOMC</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Express</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20111/12</td>
+            <td>Melukote Exp</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajapete (KRP)</td>
+            <td>71.0</td>
+            <td>5</td>
+            <td>LOMG·B·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20113/14</td>
+            <td>Gokula Exp</td>
+            <td>Kaveri Terminal (KVR) ↔ Krishnarajapete (KRP)</td>
+            <td>134.2</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20115/16</td>
+            <td>Kaveri Exp</td>
+            <td>Kaveri Terminal (KVR) ↔ Krishnarajasagara (KRS)</td>
+            <td>121.3</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20117/18</td>
+            <td>Mandya - Krishnarajapete Express</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajapete (KRP)</td>
+            <td>101.0</td>
+            <td>6</td>
+            <td>LOMG·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20121/22</td>
+            <td>Mysuru - Kowdle Express (Via: Arakere)</td>
+            <td>Mysuru (MYS) ↔ Kowdle (KW)</td>
+            <td>117.7</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20123/24</td>
+            <td>Krishna Exp</td>
+            <td>Induvalu (IND) ↔ Belagola (BLGL)</td>
+            <td>52.0</td>
+            <td>5</td>
+            <td>LOMG·B·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20135/36</td>
+            <td>Kanva Exp</td>
+            <td>Induvalu (IND) ↔ Chennapattana (CPT)</td>
+            <td>52.6</td>
+            <td>6</td>
+            <td>LOMG·B·S·S·GS·LOMG</td>
+            <td>Group B</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Garib Rath</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>13001/02</td>
+            <td>Kowdle - Belagola Garib Rath Express</td>
+            <td>Kowdle (KW) ↔ Belagola (BLGL)</td>
+            <td>108.8</td>
+            <td>7</td>
+            <td>LOMB·B·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Humsafar</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>15005/06</td>
+            <td>Kunigal - Tirumakudalu Narsipura Humsafar Express</td>
+            <td>Kunigal (KUN) ↔ Tirumakudalu Narsipura (TNP)</td>
+            <td>200.9</td>
+            <td>10</td>
+            <td>LOMB·B·B·B·B·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Local</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>90551–68</td>
+            <td>Local</td>
+            <td>Tubinakere ↔ Hanakere</td>
+            <td>~21</td>
+            <td>5</td>
+            <td>LOMG·GS·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>90651–64</td>
+            <td>Local</td>
+            <td>Kodiyala ↔ Chamalapura</td>
+            <td>~21</td>
+            <td>5</td>
+            <td>LOMG·GS·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Mail/Express</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20101/02</td>
+            <td>Chunchanagiri - Kaveri Terminal Mail</td>
+            <td>Chunchanagiri (CCH) ↔ Kaveri Terminal (KVR)</td>
+            <td>170.3</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·GS·GS·LOMG</td>
+            <td>Group A</td>
+          </tr>
+          <tr>
+            <td>20103/04</td>
+            <td>Chunchanagiri - Chennapattana Mail</td>
+            <td>Chunchanagiri (CCH) ↔ Chennapattana (CPT)</td>
+            <td>147.2</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20105/06</td>
+            <td>Mysuru - Chunchanagiri Mail</td>
+            <td>Mysuru (MYS) ↔ Chunchanagiri (CCH)</td>
+            <td>167.5</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20107/08</td>
+            <td>Mysuru - Chennapattana Mail</td>
+            <td>Mysuru (MYS) ↔ Chennapattana (CPT)</td>
+            <td>109.6</td>
+            <td>6</td>
+            <td>LOMG·B·S·S·GS·LOMG</td>
+            <td>Group B</td>
+          </tr>
+          <tr>
+            <td>20109/10</td>
+            <td>Vishweshwaraiah Exp</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (via ARA)</td>
+            <td>46.6</td>
+            <td>6</td>
+            <td>LOMG·GS·C·D·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20119/20</td>
+            <td>Varuna Exp</td>
+            <td>Kadakola (KDK) ↔ Kowdle (KW)</td>
+            <td>163.3</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20133/34</td>
+            <td>Aditya Exp</td>
+            <td>Induvalu (IND) ↔ Chunchanagiri (CCH)</td>
+            <td>104.6</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20137/38</td>
+            <td>Navayuga Exp</td>
+            <td>Induvalu (IND) ↔ Kaveri Terminal (KVR)</td>
+            <td>76.7</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Rajdhani</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>14001/02</td>
+            <td>Mandya - Mysuru Rajdhani Express (Via: Srirangapattana)</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (MYS)</td>
+            <td>61.5</td>
+            <td>6</td>
+            <td>LOMB·HA·A·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14003/04</td>
+            <td>Mandya - Kowdle Rajdhani Express</td>
+            <td>Mandya Central (MYA) ↔ Kowdle (KW)</td>
+            <td>67.1</td>
+            <td>7</td>
+            <td>LOMB·HA·A·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14005/06</td>
+            <td>Induvalu - Chunchanagiri Rajdhani Express (Via: Mandya Bypass)</td>
+            <td>Induvalu (IND) ↔ Chunchanagiri (CCH)</td>
+            <td>102.7</td>
+            <td>9</td>
+            <td>LOMB·H·HA·A·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14007/08</td>
+            <td>Induvalu - Mysuru Rajdhani Express (Via: Arakere)</td>
+            <td>Induvalu (IND) ↔ Mysuru (MYS)</td>
+            <td>41.2</td>
+            <td>5</td>
+            <td>LOMB·HA·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14009/10</td>
+            <td>Induvalu - Krishnarajapete Rajdhani Express (Via: Pandavapura)</td>
+            <td>Induvalu (IND) ↔ Krishnarajapete (KRP)</td>
+            <td>61.4</td>
+            <td>10</td>
+            <td>LOMB·H·HA·A·A·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14011/12</td>
+            <td>Induvalu - Belagola Rajdhani Express</td>
+            <td>Induvalu (IND) ↔ Belagola (BLGL)</td>
+            <td>49.1</td>
+            <td>8</td>
+            <td>LOMB·HA·A·A·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Shatabdi</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>12001/02</td>
+            <td>Mandya - Kaveri Terminal Shatabdi Express (Via: Kirugavalu)</td>
+            <td>Mandya Central (MYA) ↔ Kaveri Terminal (KVR)</td>
+            <td>67.2</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12006/07</td>
+            <td>Induvalu - Melukote Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Melukote (MLK)</td>
+            <td>47.2</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12008/09</td>
+            <td>Induvalu - Krishnarajapete Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Krishnarajapete (KRP)</td>
+            <td>70.6</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12010/11</td>
+            <td>Induvalu - Krishnarajasagara Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Krishnarajasagara (KRS)</td>
+            <td>43.5</td>
+            <td>5</td>
+            <td>LOMC·E·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12013/14</td>
+            <td>Induvalu - Nagamangala Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Nagamangala (NGM)</td>
+            <td>62.6</td>
+            <td>9</td>
+            <td>LOMC·E·C·C·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Superfast</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>22101/02</td>
+            <td>Maharaja SF Express</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (MYS)</td>
+            <td>61.5</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22106/07</td>
+            <td>Suvarna SF Express</td>
+            <td>Induvalu (IND) ↔ Tirumakudalu Narsipura (TNP)</td>
+            <td>67.1</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22124/25</td>
+            <td>Paschima SF Express</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajasagara (KRS)</td>
+            <td>48.9</td>
+            <td>5</td>
+            <td>LOMG·GS·C·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22126/27</td>
+            <td>Prerna SF Express</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajapete (KRP)</td>
+            <td>66.8</td>
+            <td>7</td>
+            <td>LOMG·GS·E·C·C·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22128/29</td>
+            <td>Chamundi SF Express</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (MYS)</td>
+            <td>61.5</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22130/31</td>
+            <td>Shimsha SF Express</td>
+            <td>Induvalu (IND) ↔ Kowdle (KW)</td>
+            <td>72.6</td>
+            <td>7</td>
+            <td>LOMG·GS·E·C·C·GS·LOMG</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+    </section>
+    
+    <section class="chapter">
+      <div class="chapter-label">Chapter 3 · Classification by Division</div>
+      
+        <section class="group-block page-start">
+          <h3>Chunchanagiri</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20101/02</td>
+            <td>Chunchanagiri - Kaveri Terminal Mail</td>
+            <td>Chunchanagiri (CCH) ↔ Kaveri Terminal (KVR)</td>
+            <td>170.3</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·GS·GS·LOMG</td>
+            <td>Group A</td>
+          </tr>
+          <tr>
+            <td>20133/34</td>
+            <td>Aditya Exp</td>
+            <td>Induvalu (IND) ↔ Chunchanagiri (CCH)</td>
+            <td>104.6</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20137/38</td>
+            <td>Navayuga Exp</td>
+            <td>Induvalu (IND) ↔ Kaveri Terminal (KVR)</td>
+            <td>76.7</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Hosagavi</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20103/04</td>
+            <td>Chunchanagiri - Chennapattana Mail</td>
+            <td>Chunchanagiri (CCH) ↔ Chennapattana (CPT)</td>
+            <td>147.2</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20121/22</td>
+            <td>Mysuru - Kowdle Express (Via: Arakere)</td>
+            <td>Mysuru (MYS) ↔ Kowdle (KW)</td>
+            <td>117.7</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22130/31</td>
+            <td>Shimsha SF Express</td>
+            <td>Induvalu (IND) ↔ Kowdle (KW)</td>
+            <td>72.6</td>
+            <td>7</td>
+            <td>LOMG·GS·E·C·C·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14003/04</td>
+            <td>Mandya - Kowdle Rajdhani Express</td>
+            <td>Mandya Central (MYA) ↔ Kowdle (KW)</td>
+            <td>67.1</td>
+            <td>7</td>
+            <td>LOMB·HA·A·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Induvalu</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20123/24</td>
+            <td>Krishna Exp</td>
+            <td>Induvalu (IND) ↔ Belagola (BLGL)</td>
+            <td>52.0</td>
+            <td>5</td>
+            <td>LOMG·B·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22106/07</td>
+            <td>Suvarna SF Express</td>
+            <td>Induvalu (IND) ↔ Tirumakudalu Narsipura (TNP)</td>
+            <td>67.1</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14007/08</td>
+            <td>Induvalu - Mysuru Rajdhani Express (Via: Arakere)</td>
+            <td>Induvalu (IND) ↔ Mysuru (MYS)</td>
+            <td>41.2</td>
+            <td>5</td>
+            <td>LOMB·HA·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12006/07</td>
+            <td>Induvalu - Melukote Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Melukote (MLK)</td>
+            <td>47.2</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12008/09</td>
+            <td>Induvalu - Krishnarajapete Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Krishnarajapete (KRP)</td>
+            <td>70.6</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12013/14</td>
+            <td>Induvalu - Nagamangala Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Nagamangala (NGM)</td>
+            <td>62.6</td>
+            <td>9</td>
+            <td>LOMC·E·C·C·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>11001/02</td>
+            <td>Krishnarajapete - Chennapattana Duronto Express</td>
+            <td>Krishnarajapete (KRP) ↔ Chennapattana (CPT)</td>
+            <td>118.2</td>
+            <td>8</td>
+            <td>LOMC·S·S·B·B·A·HA·LOMC</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>K R Pete</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20111/12</td>
+            <td>Melukote Exp</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajapete (KRP)</td>
+            <td>71.0</td>
+            <td>5</td>
+            <td>LOMG·B·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22126/27</td>
+            <td>Prerna SF Express</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajapete (KRP)</td>
+            <td>66.8</td>
+            <td>7</td>
+            <td>LOMG·GS·E·C·C·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14009/10</td>
+            <td>Induvalu - Krishnarajapete Rajdhani Express (Via: Pandavapura)</td>
+            <td>Induvalu (IND) ↔ Krishnarajapete (KRP)</td>
+            <td>61.4</td>
+            <td>10</td>
+            <td>LOMB·H·HA·A·A·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Kaveri</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20113/14</td>
+            <td>Gokula Exp</td>
+            <td>Kaveri Terminal (KVR) ↔ Krishnarajapete (KRP)</td>
+            <td>134.2</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22103/04</td>
+            <td>Kollegala - Srirangapattana AC Express</td>
+            <td>Kollegala (KOL) ↔ Srirangapattana (S)</td>
+            <td>109.4</td>
+            <td>8</td>
+            <td>LOMC·C·C·S·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12001/02</td>
+            <td>Mandya - Kaveri Terminal Shatabdi Express (Via: Kirugavalu)</td>
+            <td>Mandya Central (MYA) ↔ Kaveri Terminal (KVR)</td>
+            <td>67.2</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>KRS</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20115/16</td>
+            <td>Kaveri Exp</td>
+            <td>Kaveri Terminal (KVR) ↔ Krishnarajasagara (KRS)</td>
+            <td>121.3</td>
+            <td>7</td>
+            <td>LOMG·GS·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>13001/02</td>
+            <td>Kowdle - Belagola Garib Rath Express</td>
+            <td>Kowdle (KW) ↔ Belagola (BLGL)</td>
+            <td>108.8</td>
+            <td>7</td>
+            <td>LOMB·B·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Mandya</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20109/10</td>
+            <td>Vishweshwaraiah Exp</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (via ARA)</td>
+            <td>46.6</td>
+            <td>6</td>
+            <td>LOMG·GS·C·D·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20117/18</td>
+            <td>Mandya - Krishnarajapete Express</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajapete (KRP)</td>
+            <td>101.0</td>
+            <td>6</td>
+            <td>LOMG·B·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22101/02</td>
+            <td>Maharaja SF Express</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (MYS)</td>
+            <td>61.5</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22124/25</td>
+            <td>Paschima SF Express</td>
+            <td>Mandya Central (MYA) ↔ Krishnarajasagara (KRS)</td>
+            <td>48.9</td>
+            <td>5</td>
+            <td>LOMG·GS·C·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>22128/29</td>
+            <td>Chamundi SF Express</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (MYS)</td>
+            <td>61.5</td>
+            <td>7</td>
+            <td>LOMC·E·C·C·C·C·LOMC</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14001/02</td>
+            <td>Mandya - Mysuru Rajdhani Express (Via: Srirangapattana)</td>
+            <td>Mandya Central (MYA) ↔ Mysuru (MYS)</td>
+            <td>61.5</td>
+            <td>6</td>
+            <td>LOMB·HA·A·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>14005/06</td>
+            <td>Induvalu - Chunchanagiri Rajdhani Express (Via: Mandya Bypass)</td>
+            <td>Induvalu (IND) ↔ Chunchanagiri (CCH)</td>
+            <td>102.7</td>
+            <td>9</td>
+            <td>LOMB·H·HA·A·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>90551–68</td>
+            <td>Local</td>
+            <td>Tubinakere ↔ Hanakere</td>
+            <td>~21</td>
+            <td>5</td>
+            <td>LOMG·GS·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>90651–64</td>
+            <td>Local</td>
+            <td>Kodiyala ↔ Chamalapura</td>
+            <td>~21</td>
+            <td>5</td>
+            <td>LOMG·GS·GS·GS·LOMG</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>Mysuru</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>20105/06</td>
+            <td>Mysuru - Chunchanagiri Mail</td>
+            <td>Mysuru (MYS) ↔ Chunchanagiri (CCH)</td>
+            <td>167.5</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20107/08</td>
+            <td>Mysuru - Chennapattana Mail</td>
+            <td>Mysuru (MYS) ↔ Chennapattana (CPT)</td>
+            <td>109.6</td>
+            <td>6</td>
+            <td>LOMG·B·S·S·GS·LOMG</td>
+            <td>Group B</td>
+          </tr>
+          <tr>
+            <td>20119/20</td>
+            <td>Varuna Exp</td>
+            <td>Kadakola (KDK) ↔ Kowdle (KW)</td>
+            <td>163.3</td>
+            <td>8</td>
+            <td>LOMG·GS·B·S·S·S·GS·LOMG</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>20135/36</td>
+            <td>Kanva Exp</td>
+            <td>Induvalu (IND) ↔ Chennapattana (CPT)</td>
+            <td>52.6</td>
+            <td>6</td>
+            <td>LOMG·B·S·S·GS·LOMG</td>
+            <td>Group B</td>
+          </tr>
+          <tr>
+            <td>14011/12</td>
+            <td>Induvalu - Belagola Rajdhani Express</td>
+            <td>Induvalu (IND) ↔ Belagola (BLGL)</td>
+            <td>49.1</td>
+            <td>8</td>
+            <td>LOMB·HA·A·A·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr>
+          <tr>
+            <td>12010/11</td>
+            <td>Induvalu - Krishnarajasagara Shatabdi Express</td>
+            <td>Induvalu (IND) ↔ Krishnarajasagara (KRS)</td>
+            <td>43.5</td>
+            <td>5</td>
+            <td>LOMC·E·C·C·LOMC</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+        <section class="group-block page-start">
+          <h3>T Narsipura</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Train No</th>
+                <th>Name</th>
+                <th>Route</th>
+                <th>Distance</th>
+                <th>Coaches</th>
+                <th>Formation</th>
+                <th>RSA</th>
+              </tr>
+            </thead>
+            <tbody>
+          <tr>
+            <td>15005/06</td>
+            <td>Kunigal - Tirumakudalu Narsipura Humsafar Express</td>
+            <td>Kunigal (KUN) ↔ Tirumakudalu Narsipura (TNP)</td>
+            <td>200.9</td>
+            <td>10</td>
+            <td>LOMB·B·B·B·B·B·B·B·B·LOMB</td>
+            <td>None</td>
+          </tr></tbody>
+          </table>
+        </section>
+    </section>
+
+    <section class="chapter">
+      <div class="chapter-label">Chapter 4</div>
+      <h2>Rake Sharing Arrangements</h2>
+      <p>This chapter lists the currently active rake sharing groups and their shared working cycles.</p>
+      
+    <section class="rsa-block">
+      <h3>RSA Group A — Chunchanagiri Long-Haul Pair</h3>
+      <p><strong>Trains:</strong> 20101 / 20102</p>
+      <p><strong>Rakes Allocated:</strong> 1</p>
+      <pre>20101  Chunchanagiri → Kaveri        06:00 — 09:28
+20102  Kaveri         → Chunchanagiri 15:00 — 18:39</pre>
+      <p>This pair now runs with a long-haul mixed comfort rake (includes 3-tier AC + Sleeper), so it is separated from the former six-service shared pool.</p>
+    </section>
+    <section class="rsa-block">
+      <h3>RSA Group B — Hosagavi Division</h3>
+      <p><strong>Trains:</strong> 20107 / 20108 / 20135 / 20136</p>
+      <p><strong>Rakes Allocated:</strong> 1</p>
+      <pre>20107  Mysuru         → Channapattana  06:00 — 09:01
+20136  Channapattana  → Induvalu       09:30 — 10:49
+20135  Induvalu       → Channapattana  11:20 — 12:32
+20108  Channapattana  → Mysuru         16:30 — 18:55</pre>
+      <p>One rake covers all four services. Rests at Channapattana from 12:32 to 16:30 (3h 58m).</p>
+    </section>
+    </section>
+
+    <section class="appendix">
+      <div class="chapter-label">Appendix</div>
+      <h2>Notes</h2>
+      <p>All data in this report is derived from the maintained rake register in the workspace. RSA-linked trains are composition-locked and must retain identical rake makeup except for reversal in the opposite direction.</p>
+    </section>
+  </main>
+</body>
+</html>

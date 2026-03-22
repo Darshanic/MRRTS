@@ -1,0 +1,372 @@
+﻿# MRRTS Station Connection Pairs
+# Format: Station A -> Station B
+# Each line is a direct track segment.
+# Derived from MRRTS Line.txt route tables (sequential station order).
+# Use this file to draw connecting lines in Google My Maps or any GIS tool:
+#   - Upload to My Maps as a Directions/Route layer
+#   - Or use a script to match each name to a point in Labelled places.json
+#     and draw a LineString between the two matched coordinates.
+# Note: Names use the exact spelling from MRRTS Line.txt.
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 1 / MAIN LINE : Chennapattana â†’ Mysuru
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Chennapattana MRRTS -> Maluru MRRTS
+Maluru MRRTS -> Shettyhalli MRRTS
+Shettyhalli MRRTS -> Belakere MRRTS
+Belakere MRRTS -> Nidghatta MRRTS
+Nidghatta MRRTS -> Rudrakshipura MRRTS
+Rudrakshipura MRRTS -> Madduru MRRTS
+Madduru MRRTS -> Gejjalagere MRRTS
+Gejjalagere MRRTS -> Hanakere MRRTS
+Hanakere MRRTS -> Boodanuru MRRTS
+Boodanuru MRRTS -> Mandya MRRTS
+Mandya MRRTS -> Kallahalli MRRTS
+Kallahalli MRRTS -> Induvalu MRRTS
+Induvalu MRRTS -> Yeliyur MRRTS
+Yeliyur MRRTS -> Kalenahalli MRRTS
+Kalenahalli MRRTS -> Tubinakere MRRTS
+Tubinakere MRRTS -> Ganaguru MRRTS
+Ganaguru MRRTS -> K.Shettyhalli MRRTS
+K.Shettyhalli MRRTS -> Baburayanakoppalu MRRTS
+Baburayanakoppalu MRRTS -> Shrirangapattana MRRTS
+Shrirangapattana MRRTS -> Naguvanahalli MRRTS
+Naguvanahalli MRRTS -> Kalasthawadi MRRTS
+Kalasthawadi MRRTS -> Naganahalli MRRTS
+Naganahalli MRRTS -> Mysuru Exchange MRRTS
+Mysuru Exchange MRRTS -> Metagalli MRRTS
+Metagalli MRRTS -> Hebbal MRRTS
+Hebbal MRRTS -> Hinkal MRRTS
+Hinkal MRRTS -> Paduvarahalli MRRTS
+Paduvarahalli MRRTS -> Mysuru MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 2 : Nagamangala â†’ Akkihebbalu (via KR Pete)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Nagamangala MRRTS -> Bettada Mallenahalli MRRTS
+Bettada Mallenahalli MRRTS -> Padavalapattana MRRTS
+Padavalapattana MRRTS -> Shivanahalli MRRTS
+Shivanahalli MRRTS -> Naragallu MRRTS
+Naragallu MRRTS -> Kodi Hosur MRRTS
+Kodi Hosur MRRTS -> Pura (B) MRRTS
+Pura (B) MRRTS -> Bindiganavile MRRTS
+Bindiganavile MRRTS -> Bhuvanahalli MRRTS
+Bhuvanahalli MRRTS -> Honnavara MRRTS
+Honnavara MRRTS -> Vaaddarahalli (S) MRRTS
+Vaaddarahalli (S) MRRTS -> Santhebachahalli MRRTS
+Santhebachahalli MRRTS -> Nayakanahalli MRRTS
+Nayakanahalli MRRTS -> Ballenahalli MRRTS
+Ballenahalli MRRTS -> Sarangi MRRTS
+Sarangi MRRTS -> Maragonahalli MRRTS
+Maragonahalli MRRTS -> Kammanahalli MRRTS
+Kammanahalli MRRTS -> Krishnarajapete MRRTS
+Krishnarajapete MRRTS -> Hosaholalu MRRTS
+Hosaholalu MRRTS -> K.Kommenahalli MRRTS
+K.Kommenahalli MRRTS -> Hariharapura MRRTS
+Hariharapura MRRTS -> Akkihebbalu MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 3 : Srirangapattana â†’ Belagola (KRS Branch)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Srirangapattana MRRTS -> Ranganathittu Station MRRTS
+Ranganathittu Station MRRTS -> Ukkada Road MRRTS
+Ukkada Road MRRTS -> Sithapura MRRTS
+Sithapura MRRTS -> Krishna Raja Sagara MRRTS
+Krishna Raja Sagara MRRTS -> Balamuri MRRTS
+Balamuri MRRTS -> Belagola MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 4 : Mysuru â†’ Krishnarajapete (via KRS & Hosaholalu)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Mysuru MRRTS -> Eranagere MRRTS
+Eranagere MRRTS -> Devanuru MRRTS
+Devanuru MRRTS -> Kesare MRRTS
+Kesare MRRTS -> Belavatta MRRTS
+Belavatta MRRTS -> Mysuru Exchange MRRTS
+Mysuru Exchange MRRTS -> Balamuri MRRTS
+Balamuri MRRTS -> Krishna Raja Sagara MRRTS
+Krishna Raja Sagara MRRTS -> Katteri MRRTS
+Katteri MRRTS -> Bannamgadi MRRTS
+Bannamgadi MRRTS -> Ganjigere MRRTS
+Ganjigere MRRTS -> Shankanahalli MRRTS
+Shankanahalli MRRTS -> Hosaholalu MRRTS
+Hosaholalu MRRTS -> Krishnarajapete MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 5 : Kaveri â†’ Talakadu Kaveri River (via Kollegala)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Kaveri MRRTS -> Satthegala Road MRRTS
+Satthegala Road MRRTS -> Shivanasamudra MRRTS
+Shivanasamudra MRRTS -> Satthegala Grama MRRTS
+Satthegala Grama MRRTS -> Uganiya Road MRRTS
+Uganiya Road MRRTS -> Dhanagere MRRTS
+Dhanagere MRRTS -> Saraguru MRRTS
+Saraguru MRRTS -> Siddhainapura MRRTS
+Siddhainapura MRRTS -> Kollegala MRRTS
+Kollegala MRRTS -> Utthamballi MRRTS
+Utthamballi MRRTS -> Teeramballi MRRTS
+Teeramballi MRRTS -> Kanthooru MRRTS
+Kanthooru MRRTS -> Tadimalangi MRRTS
+Tadimalangi MRRTS -> Talakadu Kaveri River MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 6 : Mandya â†’ Chunchanagiri (via Basaralu & Nagamangala)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Mandya MRRTS -> Chikkamandya MRRTS
+Chikkamandya MRRTS -> Honaganahalli MRRTS
+Honaganahalli MRRTS -> Chamalapura MRRTS
+Chamalapura MRRTS -> Chikkabanasawadi MRRTS
+Chikkabanasawadi MRRTS -> Keragudu MRRTS
+Keragudu MRRTS -> Bilideglu Road MRRTS
+Bilideglu Road MRRTS -> Gudigenahalli MRRTS
+Gudigenahalli MRRTS -> Baby MRRTS
+Baby MRRTS -> Basaralu MRRTS
+Basaralu MRRTS -> Karadahalli MRRTS
+Karadahalli MRRTS -> Neralekere MRRTS
+Neralekere MRRTS -> Nagamangala MRRTS
+Nagamangala MRRTS -> Mylarapattana MRRTS
+Mylarapattana MRRTS -> Abbigere MRRTS
+Abbigere MRRTS -> Nelligere MRRTS
+Nelligere MRRTS -> Belluru Cross MRRTS
+Belluru Cross MRRTS -> Belluru Grama MRRTS
+Belluru Grama MRRTS -> Mudigere MRRTS
+Mudigere MRRTS -> Chunchanagiri MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 7 : Induvalu â†’ Kikkeri (via Melukote & KR Pete)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Induvalu MRRTS -> Chandagalu MRRTS
+Chandagalu MRRTS -> Gandalu MRRTS
+Gandalu MRRTS -> Shivalli MRRTS
+Shivalli MRRTS -> Devarayapattana MRRTS
+Devarayapattana MRRTS -> Dudda MRRTS
+Dudda MRRTS -> Hatna MRRTS
+Hatna MRRTS -> Shamboonahalli MRRTS
+Shamboonahalli MRRTS -> Jakkanahalli MRRTS
+Jakkanahalli MRRTS -> Melukote MRRTS
+Melukote MRRTS -> Singapura MRRTS
+Singapura MRRTS -> Kallahalli MRRTS
+Kallahalli MRRTS -> Krishnarajapete MRRTS
+Krishnarajapete MRRTS -> Haralekere MRRTS
+Haralekere MRRTS -> Chikkanahalli MRRTS
+Chikkanahalli MRRTS -> Kodimaranahalli MRRTS
+Kodimaranahalli MRRTS -> Kikkeri MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 8 : Induvalu Bypass (MYA) â†’ Honaganahalli
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Induvalu MRRTS -> MYA Bypass MRRTS
+MYA Bypass MRRTS -> Honaganahalli MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 9 : Induvalu â†’ Kothathi (IND-KTT)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Induvalu MRRTS -> Bevinahalli MRRTS
+Bevinahalli MRRTS -> Kothathi MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 10 : Mandya â†’ Krishnarajapete (via Pandavapura)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Mandya MRRTS -> Kallahalli MRRTS
+Kallahalli MRRTS -> Induvalu MRRTS
+Induvalu MRRTS -> Yeliyur MRRTS
+Yeliyur MRRTS -> Kalenahalli MRRTS
+Kalenahalli MRRTS -> Tubinakere MRRTS
+Tubinakere MRRTS -> Byadarahalli MRRTS
+Byadarahalli MRRTS -> Chikkade MRRTS
+Chikkade MRRTS -> Pandavapura MRRTS
+Pandavapura MRRTS -> Vaddarahalli (P) MRRTS
+Vaddarahalli (P) MRRTS -> Chinakuruli MRRTS
+Chinakuruli MRRTS -> Kannaganahalli MRRTS
+Kannaganahalli MRRTS -> Hadanuru MRRTS
+Hadanuru MRRTS -> Murukanahalli MRRTS
+Murukanahalli MRRTS -> Krishnarajapete MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 11 : Mandya â†’ Kaveri (via K M Doddi & Malavalli)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Mandya MRRTS -> Gutthalu MRRTS
+Gutthalu MRRTS -> Bhootanahosuru MRRTS
+Bhootanahosuru MRRTS -> Madrahalli MRRTS
+Madrahalli MRRTS -> Doddarasinakere MRRTS
+Doddarasinakere MRRTS -> K M Doddi MRRTS
+K M Doddi MRRTS -> Manigere MRRTS
+Manigere MRRTS -> Talagavadi MRRTS
+Talagavadi MRRTS -> Malavalli MRRTS
+Malavalli MRRTS -> Devalingapura MRRTS
+Devalingapura MRRTS -> Manchanahalli MRRTS
+Manchanahalli MRRTS -> Shivanasamudra MRRTS
+Shivanasamudra MRRTS -> Sathegala Road MRRTS
+Sathegala Road MRRTS -> Kaveri MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 12 : Mandya â†’ Kaveri (via Kirugavalu & Saraguru)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Mandya MRRTS -> Santhekasalagere MRRTS
+Santhekasalagere MRRTS -> Mangala MRRTS
+Mangala MRRTS -> Pura MRRTS
+Pura MRRTS -> Chikkamulagudu MRRTS
+Chikkamulagudu MRRTS -> Kirugavalu MRRTS
+Kirugavalu MRRTS -> Kalkuni MRRTS
+Kalkuni MRRTS -> Maliyuru MRRTS
+Maliyuru MRRTS -> Saraguru MRRTS
+Saraguru MRRTS -> Nanjarayanapura MRRTS
+Nanjarayanapura MRRTS -> Belakavadi MRRTS
+Belakavadi MRRTS -> Shivanasamudra MRRTS
+Shivanasamudra MRRTS -> Sathegala Road MRRTS
+Sathegala Road MRRTS -> Kaveri MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 13 : Mandya â†’ Mysuru (via Arakere & Sathagalli)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Mandya MRRTS -> Kyathumgere MRRTS
+Kyathumgere MRRTS -> Kothathi MRRTS
+Kothathi MRRTS -> Kodiyala MRRTS
+Kodiyala MRRTS -> Tadagavadi MRRTS
+Tadagavadi MRRTS -> Arakere MRRTS
+Arakere MRRTS -> Mandyadakoppalu MRRTS
+Mandyadakoppalu MRRTS -> Mahadevapura MRRTS
+Mahadevapura MRRTS -> Hebbadi MRRTS
+Hebbadi MRRTS -> Hampapura MRRTS
+Hampapura MRRTS -> Rammanahalli MRRTS
+Rammanahalli MRRTS -> Sathagalli MRRTS
+Sathagalli MRRTS -> Mysuru MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 14 : Arakere â†’ Talakadu Devasthana (via T Narasipura)
+# (Route starts at ~18 km from Mandya, first listed stop: Aravattigekoppalu)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Arakere MRRTS -> Aravattigekoppalu MRRTS
+Aravattigekoppalu MRRTS -> Hunasanahalli MRRTS
+Hunasanahalli MRRTS -> Yachenahalli Road MRRTS
+Yachenahalli Road MRRTS -> Thuruganuru MRRTS
+Thuruganuru MRRTS -> Yadahalli MRRTS
+Yadahalli MRRTS -> Bannuru MRRTS
+Bannuru MRRTS -> Rangasamudra MRRTS
+Rangasamudra MRRTS -> Senapathihalli MRRTS
+Senapathihalli MRRTS -> Somanathapura MRRTS
+Somanathapura MRRTS -> Sosali MRRTS
+Sosali MRRTS -> Gargeshwari MRRTS
+Gargeshwari MRRTS -> Tirumakudalu Narsipura MRRTS
+Tirumakudalu Narsipura MRRTS -> Chowhalli - Nilasoge MRRTS
+Chowhalli - Nilasoge MRRTS -> Hosapura MRRTS
+Hosapura MRRTS -> Maradahalli MRRTS
+Maradahalli MRRTS -> Chandahalli MRRTS
+Chandahalli MRRTS -> Vadeyandahalli MRRTS
+Vadeyandahalli MRRTS -> Talakadu Grama MRRTS
+Talakadu Grama MRRTS -> Talakadu Devasthana MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 15 : Induvalu â†’ Basaralu (alternate via Dudda)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Induvalu MRRTS -> Chandagalu MRRTS
+Chandagalu MRRTS -> Gandalu MRRTS
+Gandalu MRRTS -> Shivalli MRRTS
+Shivalli MRRTS -> Devarayanapura MRRTS
+Devarayanapura MRRTS -> Dudda MRRTS
+Dudda MRRTS -> Sowdenahalli MRRTS
+Sowdenahalli MRRTS -> Mudaganduru MRRTS
+Mudaganduru MRRTS -> Hodaghatta MRRTS
+Hodaghatta MRRTS -> Hanuganahalli MRRTS
+Hanuganahalli MRRTS -> Tirumalapura MRRTS
+Tirumalapura MRRTS -> Basaralu MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 16 : Induvalu â†’ Jakkanahalli (via Hulikere)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Induvalu MRRTS -> Yarahalli MRRTS
+Yarahalli MRRTS -> Avverahalli MRRTS
+Avverahalli MRRTS -> Marachankanahalli MRRTS
+Marachankanahalli MRRTS -> Hulikere MRRTS
+Hulikere MRRTS -> Kalenahalli MRRTS
+Kalenahalli MRRTS -> Sunkathonnuru MRRTS
+Sunkathonnuru MRRTS -> Atthiganahalli MRRTS
+Atthiganahalli MRRTS -> Mahadevapura (P) MRRTS
+Mahadevapura (P) MRRTS -> Nilanahalli MRRTS
+Nilanahalli MRRTS -> Ballale MRRTS
+Ballale MRRTS -> M Shettyhalli MRRTS
+M Shettyhalli MRRTS -> Amruthi MRRTS
+Amruthi MRRTS -> Nyamanahalli MRRTS
+Nyamanahalli MRRTS -> Jakkanahalli MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 17 : Sathagalli â†’ Hinkal (via Kadakola)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Sathagalli MRRTS -> Yaraganahalli MRRTS
+Yaraganahalli MRRTS -> Alanahalli MRRTS
+Alanahalli MRRTS -> Nadanahalli MRRTS
+Nadanahalli MRRTS -> Bhugathagahalli MRRTS
+Bhugathagahalli MRRTS -> Choranahalli MRRTS
+Choranahalli MRRTS -> Varuna MRRTS
+Varuna MRRTS -> Dandikere MRRTS
+Dandikere MRRTS -> Mosambaiyanahalli MRRTS
+Mosambaiyanahalli MRRTS -> Kiralu MRRTS
+Kiralu MRRTS -> Kumbrahalli MRRTS
+Kumbrahalli MRRTS -> Someshwarapura MRRTS
+Someshwarapura MRRTS -> Kadakola MRRTS
+Kadakola MRRTS -> Dadadahalli MRRTS
+Dadadahalli MRRTS -> Goruru MRRTS
+Goruru MRRTS -> Shrirampura Road MRRTS
+Shrirampura Road MRRTS -> Lingambudhipalya MRRTS
+Lingambudhipalya MRRTS -> Dattagalli MRRTS
+Dattagalli MRRTS -> Bogadhi MRRTS
+Bogadhi MRRTS -> Hinkal MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 18 : Hebbalu â†’ Hanasoge (K R Nagar Branch)
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Hebbalu MRRTS -> Hootagalli MRRTS
+Hootagalli MRRTS -> Belawadi-Huyilalu MRRTS
+Belawadi-Huyilalu MRRTS -> Ilawala MRRTS
+Ilawala MRRTS -> Karakanahalli MRRTS
+Karakanahalli MRRTS -> Yachegowdanhalli MRRTS
+Yachegowdanhalli MRRTS -> Sagarakatte MRRTS
+Sagarakatte MRRTS -> Lalandevanahalli MRRTS
+Lalandevanahalli MRRTS -> Narayanapura MRRTS
+Narayanapura MRRTS -> Moodalakoppalu MRRTS
+Moodalakoppalu MRRTS -> Krishnarajanagara MRRTS
+Krishnarajanagara MRRTS -> Chandaglau (K) MRRTS
+Chandaglau (K) MRRTS -> Hampapura (K) MRRTS
+Hampapura (K) MRRTS -> Kaggalibore Kaval MRRTS
+Kaggalibore Kaval MRRTS -> Chikkavaddaragudi MRRTS
+Chikkavaddaragudi MRRTS -> Kanakanahalli MRRTS
+Kanakanahalli MRRTS -> Hosa Agrahara MRRTS
+Hosa Agrahara MRRTS -> Sagganahalli MRRTS
+Sagganahalli MRRTS -> Bherya MRRTS
+Bherya MRRTS -> Somanahalli MRRTS
+Somanahalli MRRTS -> Meluru MRRTS
+Meluru MRRTS -> Alalakuppe MRRTS
+Alalakuppe MRRTS -> Moodalabeedu MRRTS
+Moodalabeedu MRRTS -> Saligrama MRRTS
+Saligrama MRRTS -> Yaladahalli MRRTS
+Yaladahalli MRRTS -> Honnenahalli MRRTS
+Honnenahalli MRRTS -> Gummanahalli MRRTS
+Gummanahalli MRRTS -> Pashupathi MRRTS
+Pashupathi MRRTS -> Hanasoge MRRTS
+
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+# ROUTE 19 : Madduru â†’ Kunigal
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+Madduru MRRTS -> Hemmanahalli MRRTS
+Hemmanahalli MRRTS -> Athaguru MRRTS
+Athaguru MRRTS -> Niluvagilu MRRTS
+Niluvagilu MRRTS -> Kesthuru MRRTS
+Kesthuru MRRTS -> Kilaghatta MRRTS
+Kilaghatta MRRTS -> Koppa MRRTS
+Koppa MRRTS -> Abalavadi MRRTS
+Abalavadi MRRTS -> Hosagavi MRRTS
+Hosagavi MRRTS -> Kowdle MRRTS
+Kowdle MRRTS -> Yadavanahalli MRRTS
+Yadavanahalli MRRTS -> Yadawani MRRTS
+Yadawani MRRTS -> Kodavatti MRRTS
+Kodavatti MRRTS -> Kamalapura MRRTS
+Kamalapura MRRTS -> Huliyurudurga MRRTS
+Huliyurudurga MRRTS -> Hasige Hobli MRRTS
+Hasige Hobli MRRTS -> Hosahalli (H) MRRTS
+Hosahalli (H) MRRTS -> Doddamavatthuru MRRTS
+Doddamavatthuru MRRTS -> Kempanahalli MRRTS
+Kempanahalli MRRTS -> Santhemavatthuru MRRTS
+Santhemavatthuru MRRTS -> Tarikere MRRTS
+Tarikere MRRTS -> Yachaghatta MRRTS
+Yachaghatta MRRTS -> Hanumapura MRRTS
+Hanumapura MRRTS -> Kunigal MRRTS

@@ -1,0 +1,158 @@
+	Train No	Origin	Via	Destination	Name	Arrival	Departure	Days	PF						
+	90551	Tubinakere	Mandya	Hanakere	Local	6:27	6:30	Daily			TO	Induvalu	Induvalu		
+	22128	Mandya	Srirangapattana	Mysuru	Chamundi SF Express	""""	6:30	Daily							
+	22101	Mandya	Srirangapattana	Mysuru	Maharaja Express	""""	7:00	Daily	2			Kothathi	Santhe kasalgere	Hanakere	Hanakere
+	20109	Mandya	Arakere	Mysuru	Vishweshwaraiah Express	""""	7:00	Daily	1			Guthalu	Guthalu		Chunchanagiri
+	90552	Hanakere	Mandya	Tubinakere	Local	7:20	7:23	Daily							
+	20105	Mysuru	Srirangapattana	Chunchanagiri	Mysuru - Chunchanagiri Mail	7:42	7:47	Daily	4						
+	90651	Kodiyala	Mandya	Chamalapura	Local	7:46	7:49	Daily							
+	20107	Mysuru	Srirangapattana	Chennapattana	Mysuru - Chennapattana Main	7:47	7:52	Daily	3						
+	20101	Chunchanagiri 	Malavalli	Kaveri	Chunchanagiri - Kaveri Mail	8:02	8:12	Daily	1						
+	20111	Mandya	Melukote	Krishnarajapete	Melukote Express	""""	8:20	Daily							
+	90553	Tubinakere	Mandya	Hanakere	Local	8:22	8:25	Daily							
+	90652	Chamalapura	Mandya	Kodiyala	Local	9:02	9:05	Daily							
+	22130	Induvalu	Mandya	Kowdle	Shimsha SF Express	9:10	9:15	Daily							
+	90554	Hanakere	Mandya	Tubinakere	Local	9:20	9:23	Daily							
+	20119	Kadakola	Madduru	Kowdle	Varuna Express	9:48	9:55	Daily							
+	12001	Mandya	Malavalli	Kaveri	Shatabdi Express	""""	9:55	Daily	1						
+	14001	Mandya	Srirangapattana	Mysuru	Rajdhani Express	""""	10:00	Daily	2						
+	20117	Mandya	Krishnarajasagara	Krishnarajapete	Krishnarajapete Express	""""	10:20	Daily							
+	11001	Krishnarajapete	Madduru	Chennapattana	Duronto Express	10:23	10:28	Daily							
+	90653	Kodiyala	Mandya	Chamalapura	Local	10:34	10:37	Daily							
+	20136	Chennapattana	Madduru	Induvalu	Kanva Express	10:31	10:36	Daily							
+	90555	Tubinakere	Mandya	Hanakere	Local	10:52	10:55	Daily							
+	20113	Kaveri	Melukote	Krishnarajapete	Gokula Express	10:54	11:00	Daily							
+	22124	Mandya	Srirangapattana	Krishnarajasagara	Paschima Express	""""	11:15	Daily							
+	90556	Hanakere	Mandya	Tubinakere	Local	11:30	11:33	Daily							
+	20138	Kaveri	Kirugavalu	Induvalu	Navayuga Express	11:32	11:37	Daily							
+	20135	Induvalu	Madduru	Chennapattana	Kanva Express	11:34	11:39	Daily							
+	90654	Chamalapura	Mandya	Kodiyala	Local	11:43	11:46	Daily							
+	13001	Kowdle	Srirangapattana	Belagola T	Garib Rath Express	11:50	12:02	Daily	3						
+	22131	Kowdle	Mandya	Induvalu	Shimsha SF Express	11:57	12:02	Daily							
+	20121	Mysuru	Maddur	Kowdle	MYS - KW Express (Via: Arakere)	12:01	12:06	Daily							
+	11002	Chennapattana	Melukote	Krishnarajapete	Duronto Express	12:04	12:09	Daily							
+	20112	Krishnarajapete	Melukote	Mandya	Melukote Express	12:28	""""	Daily							
+	20137	Induvalu	Kirugavalu	Kaveri	Navayuga Express	12:34	12:39	Daily							
+	20115	Kaveri	Srirangapattana	Krishnarajasagara	Kaveri Express	12:39	12:45	Daily							
+	90557	Tubinakere	Mandya	Hanakere	Local	12:52	12:55	Daily							
+	20120	Kowdle	Srirangapattana	Kadakola	Varuna Express	13:08	13:15	Daily							
+	20103	Chunchanagiri 	Maddur	Chennapattana	Chunchanagiri - Chennapattana Mail	13:18	13:28	Daily	4						
+	90655	Kodiyala	Mandya	Chamalapura	Local	13:19	13:22	Daily							
+	90558	Hanakere	Mandya	Tubinakere	Local	13:30	13:33	Daily							
+	22125	Krishnarajasagara	Srirangapattana	Mandya	Paschima Express	13:46		Daily							
+	22126	Mandya	Induvalu	Krishnarajapete	Prerna SF Express	""""	14:00	Daily							
+	90656	Chamalapura	Mandya	Kodiyala	Local	14:30	14:33	Daily							
+	90559	Tubinakere	Mandya	Hanakere	Local	14:32	14:35	Daily							
+	90560	Hanakere	Mandya	Tubinakere	Local	15:10	15:13	Daily							
+	20122	Kowdle	Arakere	Mysuru	KW - MYS Express (Via: Arakere)	15:15	15:20	Daily							
+	14002	Mysuru	Srirangapattana	Mandya	Rajdhani Express	15:42	""""	Daily	3						
+	90657	Kodiyala	Mandya	Chamalapura	Local	15:49	15:52	Daily							
+	20114	Krishnarajapete	Malavalli	Kaveri	Gokula Express	15:49	15:55	Daily							
+	13002	Belagola T	Madduru	Kowdle	Garib Rath Express	15:58	16:10	Daily	4						
+	90651	Tubinakere	Mandya	Hanakere	Local	16:22	16:25	Daily							
+	20102	Kaveri	Malavalli	Chunchanagiri	Kaveri - Chunchanagiri Mail	16:22	16:35	Daily	4						
+	20116	Krishnarajasagara	Malavalli	Kaveri	Kaveri Express	16:34	16:40	Daily							
+	20118	Krishnarajapete	Krishnarajasagara	Mandya	Mandya Express	16:42	""""	Daily							
+	90562	Hanakere	Mandya	Tubinakere	Local	17:00	17:03	Daily							
+	90658	Chamalapura	Mandya	Kodiyala	Local	17:00	17:03	Daily							
+	90659	Kodiyala	Mandya	Chamalapura	Local	17:04	17:07	Daily							
+	20108	Chennapattana	Maddur	Mysuru	Chennapattana - Mysuru Mail	17:09	17:14	Daily	1						
+	22127	Krishnarajapete	Induvalu	Mandya	Prerna SF Express	17:12	""""	Daily							
+	20104	Chennapattana	Maddur	Chunchanagiri	Chennapattana - Chunchanagiri Mail	17:36	17:48	Daily	3						
+	12002	Kaveri	Malavalli	Mandya	Shatabdi Express	17:50	""""	Daily	2						
+	20106	Chunchanagiri 	Srirangapattana	Mysuru	Chunchanagiri - Mysuru Mail	18:14	18:19	Daily	1						
+	90660	Chamalapura	Mandya	Kodiyala	Local	18:15	18:18	Daily							
+	20110	Mysuru	Arakere	Mandya	Vishweshwaraiah Express	18:21	""""	Daily	4						
+	90563	Tubinakere	Mandya	Hanakere	Local	18:37	18:40	Daily							
+	20101	Mysuru	Srirangapattana	Mandya	Maharaja Express	18:43	""""	Daily	1						
+	22129	Mysuru	Srirangapattana	Mandya	Chamundi SF Express	19:05	""""	Daily							
+	90564	Hanakere	Mandya	Tubinakere	Local	19:15	19:18	Daily							
+	90661	Kodiyala	Mandya	Chamalapura	Local	19:34	19:37	Daily							
+	90662	Chamalapura	Mandya	Kodiyala	Local	20:43	20:46	Daily							
+	90565	Tubinakere	Mandya	Hanakere	Local	20:52	20:55	Daily							
+	90566	Hanakere	Mandya	Tubinakere	Local	21:30	21:33	Daily							
+	90663	Kodiyala	Mandya	Chamalapura	Local	21:34	21:37	Daily							
+	90567	Tubinakere	Mandya	Hanakere	Local	22:32	22:35	Daily							
+	90664	Chamalapura	Mandya	Kodiyala	Local	22:43	22:46	Daily							
+	90568	Hanakere	Mandya	Tubinakere	Local	23:10	23:13	Daily							
+	Train No	Origin	Via	Destination	Name	Arrival	Departure	Days	PF		PF	1	2	3	4
+	90551	Tuninakere	Mandya	Hanakere	Local	6:20	6:21	Daily			TP	Tubinakere	Tubinakere	Hulikere	Dudda
+	14007	Induvalu	Arakere	Mysuru	Rajdhani Express (Via:ARA)	""""	6:00	Daily							
+	14005	Induvalu	Nagamangala	Chunchanagiri	Rajdhani Express	""""	6:00	Daily							
+	22128	Mandya	Srirangapattana	Mysuru	Chamundi SF Express	6:35	6:40	Daily							
+	22101	Mandya	Srirangapattana	Mysuru	Maharaja Express	7:06	7:08	Daily	2			Kothathi	Mandya	Mandya	Mandya
+	20109	Mandya	Arakere	Mysuru	Vishweshwaraiah Express	7:11	7:17	Daily	1						
+	20105	Mysuru	Srirangapattana	Chunchanagiri	Mysuru - Chunchanagiri Mail	7:29	7:36	Daily	2						
+	90552	Hanakere	Mandya	Tubinakere	Local	7:30	7:31	Daily							
+	22106	Induvalu	Bannuru	T Narsipura	Suvarna SF Express	""""	8:00	Daily							
+	90553	Tuninakere	Mandya	Hanakere	Local	8:12	8:13	Daily							
+	20111	Mandya	Melukote	Krishnarajapete	Melukote Express	8:31	8:36	Daily							
+	20107	Mysuru	Srirangapattana	Chennapattana	Mysuru - Chennapattana Main	7:34	7:41	Daily	3						
+	22130	Induvalu	Mandya	Kowdle	Shimsha SF Express	""""	9:00	Daily							
+	90554	Hanakere	Mandya	Tubinakere	Local	9:24	9:25	Daily							
+	20119	Kadakola	Maddur	Kowdle	Varuna Express	9:29	9:34	Daily							
+	90556	Hanakere	Mandya	Tubinakere	Local	9:30	9:31	Daily							
+	14001	Mandya	Srirangapattana	Mysuru	Rajdhani Express	10:07	10:09	Daily	2						
+	11001	Krishnarajapete	Maddur	Chennapattana	Duronto Express	10:08	10:13	Daily							
+	20117	Mandya	Krishnarajasagara	Krishnarajapete	Krishnarajapete Express	10:34	10:39	Daily							
+	90555	Tuninakere	Mandya	Hanakere	Local	10:42	10:43	Daily							
+	20136	Chennapattana	Maddur	Induvalu	Kanva Express	10:49	""""	Daily							
+	20113	Kaveri	Pandavapura	Krishnarajapete	Gokula Express	11:10	11:15	Daily							
+	20123	Induvalu	Krishnarajasagara	Belagola T	Krishna Express	""""	11:15	Daily							
+	20135	Induvalu	Maddur	Chennapattana	Kanva Express	""""	11:20	Daily							
+	22124	Mandya	Srirangapattana	Krishnarajasagara	Paschima Express	11:28	11:35	Daily							
+	22107	T Narsipura	Bannuru	Induvalu	Suvarna SF Express	11:28	""""	Daily							
+	20121	Mysuru	Maddur	Kowdle	MYS - KW Express (Via: Arakere)	11:40	11:50	Daily							
+	90556	Hanakere	Mandya	Tubinakere	Local	11:40	11:41	Daily							
+	20138	Kaveri	Kirugavalu	Induvalu	Navayuga Express	11:50	""""	Daily							
+	13001	Kowdle	Srirangapattana	Belagola T	Garib Rath Express	12:14	12:16	Daily	1						
+	22131	Kowdle	Mandya	Induvalu	Shimsha SF Express	12:12	""""	Daily							
+	11002	Chennapattana	Melukote	Krishnarajapete	Duronto Express	12:18	12:23	Daily							
+	20137	Induvalu	Kirugavalu	Kaveri	Navayuga Express	""""	12:20	Daily							
+	20112	Krishnarajapete	Melukote	Mandya	Melukote Express	12:30	12:35	Daily							
+	90557	Tuninakere	Mandya	Hanakere	Local	12:42	12:43	Daily							
+	20115	Kaveri	Srirangapattana	Krishnarajasagara	Kaveri Express	12:53	12:58	Daily							
+	20120	Kowdle	Srirangapattana	Kadakola	Varuna Express	13:28	13:35	Daily							
+	22125	Krishnarajasagara	Srirangapattana	Mandya	Paschima Express	13:31	13:35	Daily							
+	90558	Hanakere	Mandya	Tubinakere	Local	13:45	13:46	Daily							
+	20124	Belagola T	Krishnarajasagara	Induvalu	Krishna Express	14:00	""""	Daily							
+	22126	Mandya	Induvalu	Krishnarajapete	Prerna SF Express	14:13	14:18	Daily							
+	90559	Tuninakere	Mandya	Hanakere	Local	14:22	14:23	Daily							
+	14002	Mysuru	Srirangapattana	Mandya	Rajdhani Express	15:18	15:20	Daily	3						
+	90560	Hanakere	Mandya	Tubinakere	Local	15:22	15:23	Daily							
+	20122	Kowdle	Arakere	Mysuru	KW - MYS Express (Via: Arakere)	15:32	15:37	Daily							
+	20114	Krishnarajapete	Malavalli	Kaveri	Gokula Express	15:34	15:39	Daily							
+	13002	Belagola T	Maddur	Kowdle	Garib Rath Express	15:43	15:45	Daily	3						
+	90561	Tuninakere	Mandya	Hanakere	Local	16:12	16:13	Daily							
+	20116	Krishnarajasagara	Srirangapattana	Kaveri	Kaveri Express	16:21	16:26	Daily							
+	20118	Krishnarajapete	Krishnarajasagara	Mandya	Mandya Express	16:23	16:28	Daily							
+	22127	Krishnarajapete	Induvalu	Mandya	Prerna SF Express	16:57	17:02	Daily							
+	90562	Hanakere	Mandya	Tubinakere	Local	17:12	17:13	Daily							
+	20108	Chennapattana	Maddur	Mysuru	Chennapattana - Mysuru Mail	17:20	17:27	Daily	2						
+	20110	Mysuru	Arakere	Mandya	Vishweshwaraiah Express	18:04	18:10	Daily	1						
+	20106	Chunchanagiri 	Srirangapattana	Mysuru	Chunchanagiri - Mysuru Mail	18:25	18:32	Daily	2						
+	90563	Tuninakere	Mandya	Hanakere	Local	18:32	18:33	Daily							
+	22102	Mysuru	Srirangapattana	Mandya	Maharaja Express	18:35	18:37	Daily	3						
+	14008	Mysuru	Arakere	Induvalu	Rajdhani Express (Via:ARA)	18:43	""""	Daily							
+	22129	Mysuru	Srirangapattana	Mandya	Chamundi SF Express	18:52	18:57	Daily							
+	14006	Chunchanagiri	Nagamangala	Induvalu	Rajdhani Express	19:38	""""	Daily							
+	90564	Hanakere	Mandya	Tubinakere	Local	19:30	19:31	Daily							
+	90565	Tuninakere	Mandya	Hanakere	Local	20:42	20:43	Daily							
+	20134	Chunchanagiri 	Dudda	Induvalu	Aditya Express	21:27	""""	Daily							
+	90566	Hanakere	Mandya	Tubinakere	Local	21:42	21:43	Daily							
+	20133	Induvalu	Dudda	Chunchanagiri	Aditya Express	""""	22:00	Daily							
+	90657	Tuninakere	Mandya	Hanakere	Local	22:22	22:23	Daily							
+	90568	Hanakere	Mandya	Tubinakere	Local	23:22	23:33	Daily							
+
+	# Newly planned train inserts (2026-03-14)
+	Train No	Origin	Via	Destination	Name	Arrival	Departure	Days
+	14009	Induvalu	Tubinakere | Pandavapura	Krishnarajapete	Rajdhani Express (Via: PDW)	—	8:00	Daily
+	14010	Krishnarajapete	Chinakuruli | Pandavapura	Induvalu	Rajdhani Express (Via: PDW)	—	17:00	Daily
+	14011	Induvalu	Tubinakere | Srirangapattana	Belagola	Rajdhani Express	—	9:00	Daily
+	14012	Belagola	Krishnarajasagara | Srirangapattana	Induvalu	Rajdhani Express	—	16:30	Daily
+	12006	Induvalu	Hilikere | Sunkathonnuru | Jakkanahalli	Melukote	Shatabdi Express	—	15:00	Daily
+	12007	Melukote	Jakkanahalli | Sunkathonnuru | Hilikere	Induvalu	Shatabdi Express	—	17:00	Daily
+	12010	Induvalu	Tubinakere | Srirangapattana	Krishnarajasagara	Shatabdi Express	—	9:50	Daily
+	12011	Krishnarajasagara	Srirangapattana | Tubinakere	Induvalu	Shatabdi Express	—	11:10	Daily
+	12014	Nagamangala	Basaralu | Dudda	Induvalu	Shatabdi Express	—	12:50	Daily
+	12013	Induvalu	Dudda | Basaralu	Nagamangala	Shatabdi Express	—	14:40	Daily

@@ -1,0 +1,681 @@
+	Railway Safety and Security Council				
+
+	Station Name	Code	Distance Mark	Distance	
+	Chennapattana		0	0	
+		3.6			
+	Maluru		3.6	3.6	
+		5.9			
+	Shettyhalli		9.5	5.9	
+		3.6			
+	Belakere		13.1	3.6	
+		6.2			
+	Nidghatta		19.3	6.2	
+		1.8			
+	Rudrakshipura		21.1	1.8	
+		5			
+	Madduru		26.1	5	
+		5.5			
+	Gejjalagere		31.6	5.5	
+		2.7			
+	Hanakere		34.3	2.7	
+		5.2			
+	Boodanuru		39.5	5.2	
+		7.7			
+	Mandya		47.2	7.7	
+		2.7			
+	Kallahalli		49.9	2.7	
+		2.7			
+	Induvalu		52.6	2.7	
+		3			
+	Yeliyur		55.6	3	
+		0.9			
+	Kalenahalli		56.5	0.9	
+		3			
+	Tubinakere		59.5	3	
+		5.4			
+	Ganaguru		64.9	5.4	
+		6.6			
+	K.Shettyhalli		71.5	6.6	
+		2			
+	Baburayanakoppalu		73.5	2	
+		1.9			
+	Shrirangapattana		75.4	1.9	
+		4.8			
+	Naguvanahalli		80.2	4.8	
+		2.7			
+	Kalasthawadi		82.9	2.7	
+		3.4			
+	Naganahalli		86.3	3.4	
+		3.7			
+	Mysuru Exchange		90	3.7	
+		2.5			
+	Metagalli		92.5	2.5	
+		4.1			
+	Hebbal		96.6	4.1	
+		4.8			
+	Hinkal		101.4	4.8	
+		3.6			
+	Paduvarahalli		105	3.6	
+		3.7			
+	Mysuru  		108.7	3.7	
+	Total Distance			108.7	
+	Column1	Column2	Column3	Column4	
+	Station Name	Code	Distance Mark	Distance	
+
+	Nagamangala	NMG	0	0	
+		4.9			
+	Bettada Mallenahalli		4.9	4.9	
+		3.3			
+	Padavalapattana		8.2	3.3	
+		6.9			
+	Shivanahalli		15.1	6.9	
+		3.2			
+	Naragallu		18.3	3.2	
+		4.6			
+	Kodi Hosur		22.9	4.6	
+		1.2			
+	Pura (B)		24.1	1.2	
+		2.1			
+	Bindiganavile		26.2	2.1	
+		4			
+	Bhuvanahalli		30.2	4	
+		2.5			
+	Honnavara		32.7	2.5	
+		7.8			
+	Vaaddarahalli (S)		40.5	7.8	
+		5			
+	Santhebachahalli		45.5	5	
+		3.4			
+	Nayakanahalli		48.9	3.4	
+		5.9			
+	Ballenahalli		54.8	5.9	
+		7.8			
+	Sarangi		62.6	7.8	
+		4.9			
+	Maragonahalli		67.5	4.9	
+		5			
+	Kammanahalli		72.5	5	
+		4.4			
+	Krishnarajapete		76.9	4.4	
+		3.2			
+	Hosaholalu		80.1	3.2	
+		3.1			
+	K.Kommenahalli		83.2	3.1	
+		3.8			
+	Hariharapura		87	3.8	
+		5			
+	Akkihebbalu	AKH	92	5	
+				92	
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Srirangapattana		0	0
+		7.2		
+	Ranganathittu Station		7.2	7.2
+		3.8		
+	Ukkada Road		11	3.8
+		3.4		
+	Sithapura		14.4	3.4
+		6.3		
+	Krishna Raja Sagara		20.7	6.3
+		2.8		
+	Balamuri		23.5	2.8
+		2.8		
+	Belagola		26.3	2.8
+				26.3
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Mysuru		0	0
+		2.5		
+	Eranagere		2.5	2.5
+		1.8		
+	Devanuru		4.3	1.8
+		2.2		
+	Kesare		6.5	2.2
+		2.5		
+	Belavatta		9	2.5
+		3.3		
+	Mysuru Exchange		12.3	3.3
+		7.1		
+	Balamuri		19.4	7.1
+		2.8		
+	Krishna Raja Sagara		22.2	2.8
+		4.7		
+	Katteri		26.9	4.7
+		6.1		
+	Bannamgadi		33	6.1
+		14.3		
+	Ganjigere		47.3	14.3
+		3.8		
+	Shankanahalli		51.1	3.8
+		11.9		
+	Hosaholalu		63	11.9
+		3.2		
+	Krishnarajapete		66.2	3.2
+	Total			66.2
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Kaveri		0	0
+		4.1		
+	Satthegala Road		4.1	4.1
+		2.3		
+	Shivanasamudra		6.4	2.3
+		5.7		
+	Satthegala Grama		12.1	5.7
+		3.1		
+	Uganiya Road		15.2	3.1
+		1.5		
+	Dhanagere		16.7	1.5
+		2.5		
+	Saraguru		19.2	2.5
+		4.5		
+	Siddhainapura		23.7	4.5
+		3.1		
+	Kollegala		26.8	3.1
+		3.6		
+	Utthamballi		30.4	3.6
+		2.1		
+	Teeramballi		32.5	2.1
+		4.4		
+	Kanthooru		36.9	4.4
+		2.7		
+	Tadimalangi		39.6	2.7
+		0.8		
+	TalakadU Kaveri River		40.4	0.8
+				40.4
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Mandya 		0	0
+		2.5		
+	Chikkamandya		2.5	2.5
+		4		
+	Honaganahalli		6.5	4
+		4.1		
+	Chamalapura		10.6	4.1
+		2.6		
+	Chikkabanasawadi		13.2	2.6
+		3.2		
+	Keragudu		16.4	3.2
+		3.7		
+	Bilideglu Road		20.1	3.7
+		3.6		
+	Gudigenahalli		23.7	3.6
+		5.3		
+	Baby		29	5.3
+		6.1		
+	Basaralu		35.1	6.1
+		9		
+	Karadahalli		44.1	9
+		6.1		
+	Neralekere		50.2	6.1
+		7.6		
+	Nagamangala		57.8	7.6
+		10		
+	Mylarapattana		67.8	10
+		6.2		
+	Abbigere		74	6.2
+		10.5		
+	Nelligere		84.5	10.5
+		2.8		
+	Belluru Cross		87.3	2.8
+		2.8		
+	Belluru Grama		90.1	2.8
+		5.4		
+	Mudigere		95.5	5.4
+		4.5		
+	Chunchangiri		100	4.5
+				100
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Induvalu		0	0
+		6.1		
+	Chandagalu		6.1	6.1
+		4.7		
+	Gandalu		10.8	4.7
+		3.7		
+	Shivalli		14.5	3.7
+		3.5		
+	Devarayapattana		18	3.5
+		2.4		
+	Dudda		20.4	2.4
+		4.6		
+	Hatna		25	4.6
+		9.1		
+	Shamboonahalli		34.1	9.1
+		4		
+	Jakkanahalli		38.1	4
+		5.4		
+	Melukote		43.5	5.4
+		5.5		
+	Singapura		49	5.5
+		10.6		
+	Kallahalli		59.6	10.6
+		6		
+	Krishnarajapete		65.6	6
+		7.1		
+	Haralekere		72.7	7.1
+		2.2		
+	Chikkanahalli		74.9	2.2
+		2.9		
+	Kodimaranahalli		77.8	2.9
+		2.7		
+	Kikkeri		80.5	2.7
+				80.5
+	Column1	Column2	Column3	Column4
+	IND HXNI			
+
+	Induvalu		0	0
+		8.1		
+	(MYA Bypass)		8.1	8.1
+		3.3		
+	Honaganahalli		11.4	3.3
+				11.4
+	Column1	Column2	Column3	Column4
+	IND - KTT			
+
+	Induvalu		0	0
+		4.5		
+	Bevinahalli		4.5	4.5
+		2.8		
+	Kothathi		7.3	2.8
+				7.3
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Mandya		0	0
+		2.7.		
+	Kallahalli		2.7	2.7
+		2.7		
+	Induvalu		5.4	2.7
+		3		
+	Yeliyur		8.4	3
+		0.9		
+	Kalenahalli		9.3	0.9
+		8		
+	Tubinakere		17.3	8
+		5.5		
+	Byadarahalli		22.8	5.5
+		6.6		
+	Chikkade		29.4	6.6
+		3.7		
+	Pandavapura		33.1	3.7
+		8.3		
+	Vaddarahalli (P)		41.4	8.3
+		5.9		
+	Chinakuruli		47.3	5.9
+		2.7		
+	Kannaganahalli		50	2.7
+		7.3		
+	Hadanuru		57.3	7.3
+		5		
+	Murukanahalli		62.3	5
+		4.5		
+	Krishnarajapete		66.8	4.5
+				66.8
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Mandya		0	0
+		3.1		
+	Gutthalu		3.1	3.1
+		2.6		
+	Bhootanahosuru		5.7	2.6
+		6.1		
+	Madrahalli		11.8	6.1
+		5.4		
+	Doddarasinakere		17.2	5.4
+		3.9		
+	K M Doddi		21.1	3.9
+		3.4		
+	Manigere		24.5	3.4
+		5.2		
+	Talagavadi		29.7	5.2
+		7.5		
+	Malavalli		37.2	7.5
+		5.1		
+	Devalingapura		42.3	5.1
+		8		
+	Manchanahalli		50.3	8
+		10.5		
+	Shivanasamudra		60.8	10.5
+		2.3		
+	Sathegala Road		63.1	2.3
+		4.1		
+	Kaveri		67.2	4.1
+				67.2
+	Column1	Column2	Column3	Column4
+		3.2		
+	Nidhaghatta (M)		40.4	3.2
+		4.5		
+	Gowdagere		44.9	4.5
+		5		
+	Megalapura		49.9	5
+		3.8		
+	Basavanapura		53.7	3.8
+		6.8		
+	Banasamudra		60.5	6.8
+		3.4		
+	Thoraikadanahalli		63.9	3.4
+		2.5		
+	Chillapura		66.4	2.5
+		1.2		
+	Halaguru		67.6	1.2
+				67.6
+	Station Name	Code	Distance Mark	Distance
+
+	Mandya		0	0
+		6.2		
+	Santhekasalagere		6.2	6.2
+		3.1		
+	Mangala		9.3	3.1
+		4.5		
+	Pura		13.8	4.5
+		7.7		
+	Chikkamulagudu		21.5	7.7
+		8.4		
+	Kirugavalu		29.9	8.4
+		5.3		
+	Kalkuni		35.2	5.3
+		10.9		
+	Maliyuru		46..1	10.9
+		8.1		
+	Saraguru		54.2	8.1
+		5.5		
+	Nanjarayanapura		59.7	5.5
+		5.4		
+	Belakavadi		65.1	5.4
+		6.3		
+	Shivanasamudra		71.4	6.3
+		2.1		
+	Sathegala Road		73.5	2.1
+		4.1		
+	Kaveri		77.6	4.1
+				77.6
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Mandya		0	0
+		3.2		
+	Kyathumgere		3.2	3.2
+		4.2		
+	Kothathi		7.4	4.2
+		4		
+	Kodiyala		11.4	4
+		2.3		
+	Tadagavadi		13.7	2.3
+		4.3		
+	Arakere		18	4.3
+		2.8		
+	Mandyadakoppalu		20.8	2.8
+		3.9		
+	Mahadevapura		24.7	3.9
+		6.3		
+	Hebbadi		31	6.3
+		3.4		
+	Hampapura		34.4	3.4
+		2.3		
+	Rammanahalli		36.7	2.3
+		2.4		
+	Sathagalli		39.1	2.4
+		6.1		
+	Mysuru		45.2	6.1
+				45.2
+	Column1	Column2	Column3	Column4
+		5.1		
+	Aravattigekoppalu		23.1	5.1
+		5.7		
+	Hunasanahalli		28.8	5.7
+		2.6		
+	Yachenahalli Road		31.4	2.6
+		2.2		
+	Thuruganuru		33.6	2.2
+		4.1		
+	Yadahalli		37.7	4.1
+		5.2		
+	Bannuru		42.9	5.2
+		2.1		
+	Rangasamudra		45	2.1
+		4.1		
+	Senapathihalli		49.1	4.1
+		7.3		
+	Somanathapura		56.4	7.3
+		6.2		
+	Sosali		62.6	6.2
+		2.1		
+	Gargeshwari		64.7	2.1
+		3.5		
+	Tirumakudalu Narsipura		68.2	3.5
+		2.9		
+	Chowhalli - Nilasoge		71.1	2.9
+		3.1		
+	Hosapura		74.2	3.1
+		3.7		
+	Maradahalli		77.9	3.7
+		1.8		
+	Chandahalli		79.7	1.8
+		6		
+	Vadeyandahalli		85.7	6
+		1.8		
+	Talakadu Grama		87.5	1.8
+		1.4		
+	Talakadu Devasthana		88.9	1.4
+				88.9
+Column1	Column2	Column3	Column4
+Station Name	Code	Distance Mark	Distance
+
+Induvalu		0	0
+	6.2		
+Chandagalu		6.2	6.2
+	4.6		
+Gandalu		10.8	4.6
+	3.7		
+Shivalli		14.5	3.7
+	3.5		
+Devarayanapura		18	3.5
+	2.4		
+Dudda		20.4	2.4
+	5.3		
+Sowdenahalli		25.7	5.3
+	3.4		
+Mudaganduru		29.1	3.4
+	3.8		
+Hodaghatta		32.9	3.8
+	2		
+Hanuganahalli		34.9	2
+	3.4		
+Tirumalapura		38.3	3.4
+	1.6		
+Basaralu		39.9	1.6
+			39.9
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Induvalu		0	0
+		4.7		
+	Yarahalli		4.7	4.7
+		1.9		
+	Avverahalli		6.6	1.9
+		4.4		
+	Marachankanahalli		11	4.4
+		4.7		
+	Hulikere		15.7	4.7
+		3.2		
+	Kalenahalli		18.9	3.2
+		4.1		
+	Sunkathonnuru		23	4.1
+		3.2		
+	Atthiganahalli		26.2	3.2
+		4.6		
+	Mahadevapura (P)		30.8	4.6
+		2		
+	Nilanahalli		32.8	2
+		1.7		
+	Ballale		34.5	1.7
+		1		
+	M Shettyhalli		35.5	1
+		3.6		
+	Amruthi		39.1	3.6
+		1.6		
+	Nyamanahalli		40.7	1.6
+		1.1		
+	Jakkanahalli		41.8	1.1
+				41.8
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Sathagalli		0	0
+		2.5		
+	Yaraganahalli		2.5	2.5
+		2.7		
+	Alanahalli		5.2	2.7
+		1.6		
+	Nadanahalli		6.8	1.6
+		1.6		
+	Bhugathagahalli		8.4	1.6
+		3.2		
+	Choranahalli		11.6	3.2
+		2.4		
+	Varuna		14	2.4
+		2.5		
+	Dandikere		16.5	2.5
+		3.9		
+	Mosambaiyanahalli		20.4	3.9
+		1.1		
+	Kiralu		21.5	1.1
+		4.9		
+	Kumbrahalli		26.4	4.9
+		2		
+	Someshwarapura		28.4	2
+		5		
+	Kadakola		33.4	5
+		4.4		
+	Dadadahalli		37.8	4.4
+		4.9		
+	Goruru		42.7	4.9
+		2.7		
+	Shrirampura Road		45.4	2.7
+		2.4		
+	Lingambudhipalya		47.8	2.4
+		2		
+	Dattagalli		49.8	2
+		2.8		
+	Bogadhi		52.6	2.8
+		3.1		
+	Hinkal		55.7	3.1
+				55.7
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Hebbalu		0	0
+		4		
+	Hootagalli		4	4
+		1.8		
+	Belawadi-Huyilalu		5.8	1.8
+		4.9		
+	Ilawala		10.7	4.9
+		2.1		
+	Karakanahalli		12.8	2.1
+		7		
+	Yachegowdanhalli		19.8	7
+		3.4		
+	Sagarakatte		23.2	3.4
+		9		
+	Lalandevanahalli		32.2	9
+		4		
+	Narayanapura		36.2	4
+		1.8		
+	Moodalakoppalu		38	1.8
+		2.6		
+	Krishnarajanagara		40.6	2.6
+		5.2		
+	Chandaglau (K)		45.8	5.2
+		7.8		
+	Hampapura(K)		53.6	7.8
+		5.2		
+	Kaggalibore Kaval		58.8	5.2
+		1.7		
+	Chikkavaddaragudi		60.5	1.7
+		0.8		
+	Kanakanahalli		61.3	0.8
+		1.5		
+	Hosa Agrahara		62.8	1.5
+		2.3		
+	Sagganahalli		65.1	2.3
+		1.5		
+	Bherya		66.6	1.5
+		3.5		
+	Somanahalli		70.1	3.5
+		5.8		
+	Meluru		75.9	5.8
+		1.3		
+	Alalakuppe		77.2	1.3
+		3		
+	Moodalabeedu		80.2	3
+		2.4		
+	Saligrama		82.6	2.4
+		2.5		
+	Yaladahalli		85.1	2.5
+		2.2		
+	Honnenahalli		87.3	2.2
+		2.8		
+	Gummanahalli		90.1	2.8
+		4		
+	Pashupathi		94.1	4
+		2..8		
+	Hanasoge		96.9	2.8
+				96.9
+	Column1	Column2	Column3	Column4
+	Station Name	Code	Distance Mark	Distance
+
+	Madduru		0	0
+		7.2		
+	Hemmanahalli		7.2	7.2
+		4.1		
+	Athaguru		11.3	4.1
+		4		
+	Niluvagilu		15.3	4
+		4		
+	Kesthuru		19.3	4
+		7.4		
+	Kilaghatta		26.7	7.4
+		6.1		
+	Koppa		32.8	6.1
+		2.9		
+	Abalavadi		35.7	2.9
+		3		
+	Hosagavi		38.7	3
+		7.4		
+	Kowdle		46.1	7.4
+		2.5		
+	Yadavanahalli		48.6	2.5
+		4.4		
+	Yadawani		53	4.4
+		7.8		
+	Kodavatti		60.8	7.8
+		7.5		
+	Kamalapura		68.3	7.5
+		1.2		
+	Huliyurudurga		69.5	1.2
+		5.1		
+	Hasige Hobli		74.6	5.1
+		2.8		
+	Hosahalli (H)		77.4	2.8
+		3.1		
+	Doddamavatthuru		80.5	3.1
+		3.2		
+	Kempanahalli		83.7	3.2
+		1.2		
+	Santhemavatthuru		84.9	1.2
+		3.1		
+	Tarikere		88	3.1
+		3.8		
+	Yachaghatta		91.8	3.8
+		4.6		
+	Hanumapura		96.4	4.6
+		3.1		
+	Kunigal		99.5	3.1
+				99.5

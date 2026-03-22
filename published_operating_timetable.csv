@@ -1,0 +1,1081 @@
+﻿Train No,Origin,Via,Destination,Name,Arrival,Departure,Days
+Station: Alanahalli [ALM],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,07:30,07:32,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,15:16,15:18,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Arakere [ARA],,,,,,,
+14007,Induvalu,Kothathi | Arakere,Mysuru,Rajdhani Express (Via:ARA),06:15,06:18,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,07:45,07:50,Daily
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,08:28,08:31,Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,10:57,11:00,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),11:13,11:16,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),15:57,16:00,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,17:33,17:37,Daily
+14008,Mysuru,Sathagalli | Mahadevapura,Induvalu,Rajdhani Express (Via:ARA),18:21,18:24,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Athaguru [ATG],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,10:35,10:37,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,12:19,12:21,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:39,12:41,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:30,14:32,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Baburayanakoppalu [BBS],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:58,07:59,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,09:26,09:27,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,11:35,11:37,Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,13:34,13:36,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Baby [BB],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,07:26,07:28,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,08:25,08:27,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,12:28,12:30,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,17:10,17:12,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,17:34,17:36,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,18:23,18:25,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Balamuri [BAL],,,,,,,
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,12:20,12:22,Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,12:56,12:58,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Bannuru [BNU],,,,,,,
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,08:59,09:02,Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,10:26,10:29,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Basaralu [BS],,,,,,,
+14005,Induvalu,Keragudu | Basaralu,Chunchanagiri,Rajdhani Express,06:32,06:35,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,07:14,07:19,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,08:34,08:38,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,12:17,12:20,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,17:19,17:24,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,17:23,17:27,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,18:31,18:34,Daily
+14006,Chunchanagiri,Belluru | Nagamangala,Induvalu,Rajdhani Express,18:58,19:01,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,20:32,20:35,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,22:42,22:45,Daily
+12013,Induvalu,Dudda | Mudhaganduru,Nagamangala,Shatabdi Express,15:32,15:34,Daily
+12014,Nagamangala,Mudhaganduru | Dudda,Induvalu,Shatabdi Express,13:16,13:18,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Belagola [BLGL],,,,,,,
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,â€”,12:54,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,12:24,â€”,Daily
+14011,Induvalu,Tubinakere | Srirangapattana,Belagola,Rajdhani Express,09:56,—,Daily
+14012,Belagola,Krishnarajasagara | Srirangapattana,Induvalu,Rajdhani Express,—,16:30,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Belakawadi [BLK],,,,,,,
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,10:13,10:15,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,13:48,13:50,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Belluru Grama [BLG],,,,,,,
+14005,Induvalu,Keragudu | Basaralu,Chunchanagiri,Rajdhani Express,07:24,07:27,Daily
+14006,Chunchanagiri,Belluru | Nagamangala,Induvalu,Rajdhani Express,18:08,18:11,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,06:12,06:14,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,09:48,09:50,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,11:10,11:13,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,16:12,16:14,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,18:24,18:26,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,19:34,19:36,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,19:34,19:36,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,23:41,23:43,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Belluru Cross [BLC],,,,,,,
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,19:40,19:42,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,23:35,23:37,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Bhugatagahalli [BGM],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,07:25,07:27,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,15:21,15:23,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Bilideglu Road [BLR],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,07:38,07:40,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,08:15,08:17,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,12:39,12:41,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,16:58,17:00,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,17:44,17:46,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,18:13,18:15,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Boodanuru [BOD],,,,,,,
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,08:01,08:03,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:12,12:14,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,13:35,13:37,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:57,14:59,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,16:58,17:00,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,17:25,17:27,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Byadarahalli [BYA],,,,,,,
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,11:40,11:42,Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,14:30,14:32,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,15:07,15:09,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,16:32,16:34,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chamalapura [CHM],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,07:52,07:54,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,07:59,08:01,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,12:57,12:59,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,16:44,16:46,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,17:56,17:58,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,18:00,18:02,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chandagalu [CND],,,,,,,
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,08:46,08:48,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,12:18,12:20,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chennapattana [CPT],,,,,,,
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,09:01,â€”,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,14:29,â€”,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,â€”,16:30,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,â€”,16:00,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,10:58,â€”,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,10:58,â€”,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,10:58,â€”,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,12:32,â€”,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,â€”,11:25,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,â€”,11:25,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,â€”,11:25,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,â€”,09:30,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chikkade [CK],,,,,,,
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,11:52,11:53,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,14:56,14:57,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chikkamulagudu [CMM],,,,,,,
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,11:00,11:02,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,13:01,13:03,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chinakuruli [CN],,,,,,,
+12008,Induvalu,Pandavapura,Krishnarajapete,Shatabdi Express,11:23,11:25,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,12:24,12:26,Daily
+12009,Krishnarajapete,Pandavapura,Induvalu,Krishnarajapete - Induvalu,13:04,13:06,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,14:23,14:25,Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,14:49,14:51,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,16:13,16:15,Daily
+14009,Induvalu,Tubinakere | Pandavapura,Krishnarajapete,Rajdhani Express (Via: PDW),08:40,08:42,Daily
+14010,Krishnarajapete,Pandavapura | Tubinakere,Induvalu,Rajdhani Express (Via: PDW),17:17,17:19,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Chunchanagiri [CCH],,,,,,,
+14005,Induvalu,Keragudu | Basaralu,Chunchanagiri,Rajdhani Express,07:38,â€”,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,10:00,â€”,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,18:39,â€”,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,19:45,â€”,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,23:52,â€”,Daily
+14006,Chunchanagiri,Belluru | Nagamangala,Induvalu,Rajdhani Express,â€”,18:00,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,â€”,06:00,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,â€”,11:00,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,â€”,16:00,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,â€”,19:25,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Devalapura [DVP],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,06:37,06:38,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,10:47,10:48,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Doddarasinakere [DDR],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:06,07:07,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,08:28,08:30,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,10:18,10:19,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,10:24,10:25,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,12:09,12:10,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,16:03,16:06,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,16:34,16:25,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,17:09,17:10,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Dudda [DD],,,,,,,
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,09:10,09:13,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,09:50,09:53,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,09:50,09:53,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,09:50,09:53,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,11:52,11:55,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,12:34,12:37,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,12:34,12:37,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,12:34,12:37,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,20:54,20:57,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,22:20,22:23,Daily
+12013,Induvalu,Mudhaganduru | Basaralu,Nagamangala,Shatabdi Express,15:04,15:06,Daily
+12014,Nagamangala,Mudhaganduru | Basaralu,Induvalu,Shatabdi Express,13:44,13:46,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Ganaguru [GG],,,,,,,
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,15:47,15:48,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,15:51,15:52,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,07:04,07:06,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,07:09,07:11,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,09:04,09:06,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,11:10,11:11,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,13:52,13:54,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,17:49,17:51,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,18:58,19:00,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,13:28,13:29,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Ganjigeri [GNJ],,,,,,,
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,12:46,12:47,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,14:17,14:18,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Gejjalagere [GJJ],,,,,,,
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,08:16,08:18,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,10:04,10:06,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,10:13,10:15,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,11:56,11:58,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,12:41,12:43,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,13:51,13:53,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,16:43,16:45,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,17:09,17:11,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Gutthalu [GTT],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:20,07:21,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,10:04,10:05,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,10:46,10:48,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,12:31,12:34,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,16:01,16:03,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,16:45,16:48,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,08:17,08:19,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,16:15,16:17,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Hanakere [HAN],,,,,,,
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,12:46,12:48,Daily
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,06:10,06:12,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,08:09,08:11,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,08:35,08:37,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,09:25,09:27,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,10:08,10:10,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,10:10,10:12,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,10:35,10:37,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,10:35,10:37,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,10:35,10:37,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,11:40,11:42,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,11:46,11:48,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,11:46,11:48,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,11:46,11:48,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,11:50,11:52,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:18,12:20,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,13:43,13:45,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:51,14:53,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,16:50,16:52,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,17:17,17:19,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Hebbal [HBB],,,,,,,
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,06:23,06:27,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,06:23,06:27,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,07:16,07:19,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,08:20,08:23,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,14:34,14:37,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,18:10,18:13,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,18:32,18:36,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,19:34,19:38,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Hinkal [HNK],,,,,,,
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,06:11,06:15,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,06:11,06:15,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,07:22,07:25,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,08:12,08:15,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,14:41,14:44,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,18:04,18:07,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,18:44,18:48,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,19:44,19:48,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Hosagavi [HSG],,,,,,,
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,06:58,07:01,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,07:46,07:49,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,10:13,10:16,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,10:51,10:54,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,11:10,11:13,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,11:43,11:46,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),13:08,13:11,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:02,14:05,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Hosaholalu [HHL],,,,,,,
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,13:11,13:12,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,13:52,13:53,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Induvalu [IND],,,,,,,
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,15:34,15:39,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,06:35,06:40,Daily
+22101,Mandya,Induvalu | Srirangapattana,Mysuru,Maharaja Express,07:06,07:08,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,07:11,07:17,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,07:29,07:36,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,07:34,07:41,Daily
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:35,07:37,Daily
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,08:31,08:36,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,09:29,09:34,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,09:48,09:50,Daily
+14001,Mandya,Induvalu | Srirangapattana,Mysuru,Rajdhani Express,10:07,10:09,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,10:08,10:13,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,10:08,10:13,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,10:08,10:13,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,10:34,10:39,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,10:49,â€”,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,11:10,11:15,Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,11:28,"""""""""",Daily
+22124,Mandya,Induvalu | Tubinakere,Krishnarajasagara,Paschima Express,11:28,11:35,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),11:40,11:50,Daily
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,11:50,â€”,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,12:12,â€”,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,12:18,12:23,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,12:18,12:23,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,12:18,12:23,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,12:30,12:35,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,12:53,12:58,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,13:28,13:35,Daily
+22125,Krishnarajasagara,Srirangapattana | Tubinakere,Mandya,Paschima Express,13:31,13:35,Daily
+12009,Krishnarajapete,Pandavapura,Induvalu,Krishnarajapete - Induvalu,13:47,"""""""""",Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,14:02,â€”,Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,14:13,14:18,Daily
+14002,Mysuru,Srirangapattana | Induvalu,Mandya,Rajdhani Express,15:18,15:20,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),15:32,15:37,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,16:21,16:26,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,16:23,16:28,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,16:57,17:02,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,17:20,17:27,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,18:04,18:10,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,18:25,18:32,Daily
+22102,Mysuru,Srirangapattana | Induvalu,Mandya,Maharaja Express,18:35,18:37,Daily
+14008,Mysuru,Sathagalli | Mahadevapura,Induvalu,Rajdhani Express (Via:ARA),18:43,â€”,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,18:52,18:57,Daily
+14006,Chunchanagiri,Belluru | Nagamangala,Induvalu,Rajdhani Express,19:38,â€”,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,21:27,â€”,Daily
+12008,Induvalu,Pandavapura,Krishnarajapete,Shatabdi Express,"""""""""",10:45,Daily
+14005,Induvalu,Keragudu | Basaralu,Chunchanagiri,Rajdhani Express,â€”,06:00,Daily
+14007,Induvalu,Kothathi | Arakere,Mysuru,Rajdhani Express (Via:ARA),â€”,06:00,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,â€”,11:15,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,â€”,22:00,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,â€”,11:20,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,â€”,12:20,Daily
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,"""""""""",08:00,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,â€”,09:00,Daily
+14009,Induvalu,Tubinakere | Pandavapura,Krishnarajapete,Rajdhani Express (Via: PDW),—,08:00,Daily
+14010,Krishnarajapete,Chinakuruli | Pandavapura,Induvalu,Rajdhani Express (Via: PDW),18:01,—,Daily
+14011,Induvalu,Tubinakere | Srirangapattana,Belagola,Rajdhani Express,—,09:00,Daily
+14012,Belagola,Krishnarajasagara | Srirangapattana,Induvalu,Rajdhani Express,17:28,—,Daily
+12006,Induvalu,Hilikere | Sunkathonnuru | Jakkanahalli,Melukote,Shatabdi Express,—,15:00,Daily
+12007,Melukote,Jakkanahalli | Sunkathonnuru | Hilikere,Induvalu,Shatabdi Express,18:09,—,Daily
+12010,Induvalu,Tubinakere | Srirangapattana,Krishnarajasagara,Shatabdi Express,—,09:50,Daily
+12011,Krishnarajasagara,Srirangapattana | Tubinakere,Induvalu,Shatabdi Express,11:54,—,Daily
+12013,Induvalu,Dudda | Basaralu,Nagamangala,Shatabdi Express,—,14:40,Daily
+12014,Nagamangala,Basaralu | Dudda,Induvalu,Shatabdi Express,14:13,—,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Jakkanahalli [JKK],,,,,,,
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,09:37,09:40,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,09:37,09:40,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,09:37,09:40,Daily
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,09:39,09:40,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,11:24,11:25,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,12:47,12:50,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,12:47,12:50,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,12:47,12:50,Daily
+12006,Induvalu,Amruthi,Melukote,Shatabdi Express,15:54,15:57,Daily
+12007,Melukote,Amruthi,Induvalu,Shatabdi Express,17:08,17:11,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: K M Doddi - Bharathi Nagar [KMB],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:01,07:02,Daily
+12001,Mandya,Malavalli,Kaveri T,Shatabdi Express,10:14,10:16,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,10:16,10:18,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,10:23,10:24,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,12:01,12:03,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,16:31,16:33,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,17:16,17:18,Daily
+12002,Kaveri T,Malavalli,Mandya,Shatabdi Express,17:29,17:31,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,08:34,08:36,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,15:57,15:59,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kadakola [KDK],,,,,,,
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,15:53,â€”,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,â€”,06:55,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kalasthawadi [KLS],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,08:40,08:42,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,14:15,14:17,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,07:06,07:08,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,18:21,18:23,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,06:40,06:42,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,06:40,06:42,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,18:18,18:20,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,19:20,19:22,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kalkuni [KLK],,,,,,,
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,10:42,10:44,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,13:19,13:21,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kallahalli [MYAK],,,,,,,
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,08:24,08:25,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,10:25,10:26,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,12:40,12:41,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,16:36,16:37,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Karadahalli [KRD],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,07:03,07:05,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,08:48,08:50,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,17:12,17:14,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,17:33,17:35,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,20:22,20:24,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,22:53,22:55,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,12:05,12:07,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,18:45,18:47,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kaveri T [KVR],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,09:28,â€”,Daily
+12001,Mandya,Malavalli,Kaveri T,Shatabdi Express,11:00,â€”,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,14:03,â€”,Daily
+12002,Kaveri T,Malavalli,Mandya,Shatabdi Express,â€”,16:45,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,â€”,15:00,Daily
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,â€”,10:00,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,17:49,"""""""""",Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,18:34,"""""""""",Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,"""""""""",09:00,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,"""""""""",10:45,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Keragudu [KR],,,,,,,
+14005,Induvalu,Keragudu | Basaralu,Chunchanagiri,Rajdhani Express,06:15,06:18,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,07:44,07:46,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,08:07,08:09,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,12:47,12:49,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,16:52,16:54,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,17:52,17:54,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,18:05,18:07,Daily
+14006,Chunchanagiri,Belluru | Nagamangala,Induvalu,Rajdhani Express,19:15,19:18,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kesthuru [KES],,,,,,,
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,06:38,06:40,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,08:07,08:09,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,09:54,09:56,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,10:45,10:47,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,11:11,11:13,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,12:09,12:11,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:49,12:51,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:20,14:22,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kiralu [KLU],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,07:07,07:09,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,15:39,15:41,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kirugavalu [KIR],,,,,,,
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,10:50,10:52,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,13:11,13:13,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kothathi [KTT],,,,,,,
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,07:27,07:31,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,17:51,17:55,Daily
+14007,Induvalu,Kothathi | Arakere,Mysuru,Rajdhani Express (Via:ARA),06:05,06:08,Daily
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,08:13,08:16,Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,11:12,11:15,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),11:26,11:29,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),15:43,15:47,Daily
+14008,Mysuru,Sathagalli | Mahadevapura,Induvalu,Rajdhani Express (Via:ARA),18:31,18:34,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kodiyala [KOD],,,,,,,
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),11:21,11:23,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),15:50,15:52,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,07:37,07:39,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,17:43,17:45,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kollegala [KOL],,,,,,,
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,11:26,â€”,Daily
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,â€”,06:00,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Koppa [KP],,,,,,,
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,06:51,06:53,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,07:54,07:56,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,10:06,10:08,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,10:59,11:01,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,11:01,11:04,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,11:52,11:55,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),13:01,13:03,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:15,14:17,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Kowdle [KW],,,,,,,
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,07:07,"""""""""",Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,10:25,â€”,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,11:16,â€”,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),13:17,,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,"""""""""",07:40,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,â€”,11:40,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),,13:57,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,â€”,10:45,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Krishnarajapete [KRP],,,,,,,
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,10:25,"""""""""",Daily
+12008,Induvalu,Pandavapura,Krishnarajapete,Shatabdi Express,11:56,"""""""""",Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,12:59,"""""""""",Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,13:07,â€”,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,13:07,â€”,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,13:07,â€”,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,13:17,"""""""""",Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,15:08,â€”,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,â€”,09:20,Daily
+12009,Krishnarajapete,Pandavapura,Induvalu,Krishnarajapete - Induvalu,"""""""""",12:30,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,â€”,09:20,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,â€”,09:20,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,"""""""""",10:40,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,"""""""""",13:50,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,"""""""""",13:47,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,â€”,16:02,Daily
+14009,Induvalu,Tubinakere | Pandavapura,Krishnarajapete,Rajdhani Express (Via: PDW),08:59,—,Daily
+14010,Krishnarajapete,Chinakuruli | Pandavapura,Induvalu,Rajdhani Express (Via: PDW),—,17:00,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Krishnarajasagara [KRS],,,,,,,
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,12:03,12:08,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,12:13,12:18,Daily
+22124,Mandya,Induvalu | Tubinakere,Krishnarajasagara,Paschima Express,12:14,â€”,Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,13:00,13:05,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,14:21,"""""""""",Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,14:55,15:00,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,"""""""""",14:55,Daily
+22125,Krishnarajasagara,Srirangapattana | Tubinakere,Mandya,Paschima Express,â€”,12:45,Daily
+14011,Induvalu,Srirangapattana,Belagola,Rajdhani Express,09:46,09:49,Daily
+14012,Belagola,Srirangapattana,Induvalu,Rajdhani Express,16:37,16:40,Daily
+12010,Induvalu,Tubinakere | Srirangapattana,Krishnarajasagara,Shatabdi Express,10:31,—,Daily
+12011,Krishnarajasagara,Srirangapattana | Tubinakere,Induvalu,Shatabdi Express,—,11:10,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Madduru [MAD],,,,,,,
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,06:19,06:23,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,08:24,08:28,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,08:24,08:28,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,09:37,09:40,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,09:55,09:58,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,10:21,10:24,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,10:41,10:44,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,10:41,10:44,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,10:41,10:44,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,11:30,11:33,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,11:39,11:42,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,11:39,11:42,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,11:39,11:42,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,12:04,12:07,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:26,12:30,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,12:32,12:35,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,13:59,14:02,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:41,14:45,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,16:33,16:37,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,17:00,17:03,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Mahadevapura [MHD],,,,,,,
+14007,Induvalu,Kothathi | Arakere,Mysuru,Rajdhani Express (Via:ARA),06:20,06:23,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,07:54,07:56,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),11:03,11:06,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),16:07,16:10,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,17:26,17:28,Daily
+14008,Mysuru,Sathagalli | Mahadevapura,Induvalu,Rajdhani Express (Via:ARA),18:15,18:18,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Malavalli [MLL],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,06:43,06:45,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,08:54,08:59,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,09:48,09:51,Daily
+12001,Mandya,Malavalli,Kaveri T,Shatabdi Express,10:29,10:31,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,10:40,10:42,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,11:34,11:37,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,15:32,15:38,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,16:58,17:01,Daily
+12002,Kaveri T,Malavalli,Mandya,Shatabdi Express,17:14,17:16,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,17:42,17:45,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Mandya [MYA],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:25,07:29,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,07:42,07:47,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,07:47,07:52,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,08:02,08:12,Daily
+14004,Kowdle,Hosagavi | Madduru,Mandya,Kowdle - Mandya,08:50,,Daily
+22130,Induvalu,Mandya | Madduru,Kowdle,Shimsha SF Express,09:10,09:15,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,09:56,10:00,Daily
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,10:23,10:28,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,10:23,10:28,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,10:23,10:28,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,10:31,10:36,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,10:54,11:00,Daily
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,11:32,11:37,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,11:34,11:39,Daily
+22131,Kowdle,Hosagavi | Madduru,Induvalu,Shimsha SF Express,11:57,12:02,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:01,12:06,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,12:04,12:09,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,12:04,12:09,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,12:04,12:09,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,12:34,12:39,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,12:39,12:45,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,12:48,"""""""""",Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,13:08,13:15,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,13:18,13:28,Daily
+22125,Krishnarajasagara,Srirangapattana | Tubinakere,Mandya,Paschima Express,13:46,â€”,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),15:15,15:20,Daily
+14002,Mysuru,Srirangapattana | Induvalu,Mandya,Rajdhani Express,15:42,â€”,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,15:49,15:55,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,16:22,16:35,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,16:34,16:40,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,16:42,"""""""""",Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,17:09,17:14,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,17:12,â€”,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,17:36,17:48,Daily
+12002,Kaveri T,Malavalli,Mandya,Shatabdi Express,17:50,â€”,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,18:14,18:19,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,18:21,â€”,Daily
+22102,Mysuru,Srirangapattana | Induvalu,Mandya,Maharaja Express,18:43,â€”,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,19:05,â€”,Daily
+12001,Mandya,Malavalli,Kaveri T,Shatabdi Express,â€”,09:55,Daily
+14001,Mandya,Induvalu | Srirangapattana,Mysuru,Rajdhani Express,â€”,10:00,Daily
+14003,Mandya,Madduru | Hosagavi,Kowdle,Rajdhani Express,"""""""""",06:00,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,â€”,07:00,Daily
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,"""""""""",08:20,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,"""""""""",10:20,Daily
+22101,Mandya,Induvalu | Srirangapattana,Mysuru,Maharaja Express,â€”,07:00,Daily
+22124,Mandya,Induvalu | Tubinakere,Krishnarajasagara,Paschima Express,â€”,11:15,Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,â€”,14:00,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,â€”,06:30,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,09:48,09:55,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Mandyadakoppalu [MYKl],,,,,,,
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),11:09,11:11,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),16:02,16:04,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Melukote [MLK],,,,,,,
+11001,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Duronto Express,09:32,09:34,Daily
+13001,Kowdle,Melukote | Jakkanahalli,Belagola T,Garib Rath Express,09:32,09:34,Daily
+15005,Krishnarajapete,Melukote | Jakkanahalli,Chennapattana,Humsafar Express,09:32,09:34,Daily
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,09:48,09:50,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,11:14,11:16,Daily
+11002,Chennapattana,Madduru | Mandya,Krishnarajapete,Duronto Express,12:53,12:55,Daily
+13002,Belagola T,Madduru | Mandya,Kowdle,Garib Rath Express,12:53,12:55,Daily
+15006,Chennapattana,Madduru | Mandya,Krishnarajapete,T Narsipur - Kunigal,12:53,12:55,Daily
+12006,Induvalu,Hilikere | Jakkanahalli,Melukote,Shatabdi Express,16:06,—,Daily
+12007,Melukote,Jakkanahalli | Hilikere,Induvalu,Shatabdi Express,—,17:00,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Muddaganduru [MUD],,,,,,,
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,20:44,20:46,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,22:31,22:33,Daily
+12013,Induvalu,Dudda | Basaralu,Nagamangala,Shatabdi Express,15:17,15:18,Daily
+12014,Nagamangala,Basaralu | Dudda,Induvalu,Shatabdi Express,13:32,13:33,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Mylarapattana [MYP],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,06:32,06:34,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,09:19,09:21,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,11:38,11:40,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,16:40,16:42,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,18:05,18:07,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,19:14,19:16,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,19:57,19:59,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,23:18,23:20,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Mysuru [MYS],,,,,,,
+14007,Induvalu,Kothathi | Arakere,Mysuru,Rajdhani Express (Via:ARA),06:42,â€”,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,07:33,â€”,Daily
+22101,Mandya,Induvalu | Srirangapattana,Mysuru,Maharaja Express,07:43,â€”,Daily
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:43,â€”,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,07:55,08:05,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,08:22,â€”,Daily
+14001,Mandya,Induvalu | Srirangapattana,Mysuru,Rajdhani Express,11:08,â€”,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,14:51,15:00,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),16:37,,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,18:55,â€”,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,19:55,â€”,Daily
+14002,Mysuru,Srirangapattana | Induvalu,Mandya,Rajdhani Express,â€”,14:30,Daily
+14008,Mysuru,Sathagalli | Mahadevapura,Induvalu,Rajdhani Express (Via:ARA),â€”,18:00,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,â€”,06:00,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,â€”,06:00,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,â€”,17:00,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),,10:45,Daily
+22102,Mysuru,Srirangapattana | Induvalu,Mandya,Maharaja Express,â€”,18:00,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,â€”,18:00,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,â€”,18:00,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Mysuru Interchange [MYSE],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,08:30,08:33,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,14:24,14:27,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Nagamangala [NGM],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,06:46,06:51,Daily
+14005,Induvalu,Keragudu | Basaralu,Chunchanagiri,Rajdhani Express,06:57,07:00,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,09:03,09:07,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,11:50,11:53,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,16:55,16:59,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,17:47,17:53,Daily
+14006,Chunchanagiri,Belluru | Nagamangala,Induvalu,Rajdhani Express,18:38,18:41,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,18:59,19:03,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,20:08,20:11,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,23:06,23:09,Daily
+12013,Induvalu,Dudda | Basaralu,Nagamangala,Shatabdi Express,15:58,—,Daily
+12014,Nagamangala,Basaralu | Dudda,Induvalu,Shatabdi Express,—,12:50,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Nanjarayanapura [NRP],,,,,,,
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,10:21,10:23,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,13:40,13:42,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Nelligere [NLL],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,06:21,06:23,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,09:40,09:42,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,11:22,11:25,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,16:20,16:22,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,18:16,18:18,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,19:26,19:28,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Nidaghatta [NDX],,,,,,,
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,08:36,08:40,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,14:10,14:12,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,16:21,16:25,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,16:50,16:52,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Niluvagilu [NIL],,,,,,,
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),12:44,12:46,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),14:25,14:27,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Pandavapura [PDW],,,,,,,
+12008,Induvalu,Pandavapura,Krishnarajapete,Shatabdi Express,11:08,11:10,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,11:59,12:02,Daily
+12009,Krishnarajapete,Pandavapura,Induvalu,Krishnarajapete - Induvalu,13:20,13:22,Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,14:38,14:41,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,14:47,14:50,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,16:23,16:26,Daily
+14009,Induvalu,Tubinakere | Chinakuruli,Krishnarajapete,Rajdhani Express (Via: PDW),08:25,08:27,Daily
+14010,Krishnarajapete,Chinakuruli | Tubinakere,Induvalu,Rajdhani Express (Via: PDW),17:32,17:34,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Rammanahalli [RMM],,,,,,,
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,08:04,08:06,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,17:16,17:18,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Ranganathittu Station [R],,,,,,,
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,11:42,11:43,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,12:01,12:03,Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,13:15,13:17,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,14:00,14:01,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,15:15,15:16,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,15:20,15:21,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Santhekasalagere [SKS],,,,,,,
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,11:15,11:17,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,12:46,12:48,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Sathagalli [MYSS],,,,,,,
+14007,Induvalu,Kothathi | Arakere,Mysuru,Rajdhani Express (Via:ARA),06:31,06:34,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,07:37,07:45,Daily
+20109,Mandya,Induvalu | Kithathi,Mysuru,Vishweshwaraiah Express,08:09,08:13,Daily
+20121,Mysuru,Mahadevapura | Arakere,Kowdle,MYS - KW Express (Via: Arakere),10:50,10:52,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,15:05,15:13,Daily
+20122,Kowdle,Hosagavi | Madduru,Mysuru,KW - MYS Express (Via: Arakere),16:21,16:23,Daily
+20110,Mysuru,Sathagalli | Arakere,Mandya,Vishweshwaraiah Express,17:09,17:13,Daily
+14008,Mysuru,Sathagalli | Mahadevapura,Induvalu,Rajdhani Express (Via:ARA),18:04,18:07,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Sathegala Grama [SRZ],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,06:14,06:15,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,11:10,11:11,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Shettyhalli [SSH],,,,,,,
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,08:49,08:51,Daily
+20136,Chennapattana,Madduru | Mandya,Induvalu,Kanva Express,09:39,09:41,Daily
+20135,Induvalu,Mandya | Madduru,Chennapattana,Kanva Express,12:21,12:23,Daily
+20103,Chunchanagiri,Belluru Grama | Nelligere,Chennapattana,Chunchanagiri - Chennapattana Mail,14:20,14:22,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,16:10,16:12,Daily
+20104,Chennapattana,Madduru | Mandya,Chunchanagiri,Chennapattana - Chunchanagiri Mail,16:39,16:41,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Shivalli [SH],,,,,,,
+20111,Mandya,Induvalu | Dudda,Krishnarajapete,Melukote Express,09:00,09:02,Daily
+20112,Krishnarajapete,Melukote | Dudda,Mandya,Melukote Express,12:05,12:06,Daily
+20134,Chunchanagiri,Nagamangala | Basaralu,Induvalu,Aditya Express,21:03,21:05,Daily
+20133,Induvalu,Dudda | Basaralu,Chunchanagiri,Aditya Express,22:12,22:14,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Shivanasamudra [SM],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,06:20,06:22,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,09:10,09:13,Daily
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,09:14,09:19,Daily
+20138,Kaveri T,Shivanasamudra | Mandya,Induvalu,Navayuga Express,10:05,10:09,Daily
+12001,Mandya,Malavalli,Kaveri T,Shatabdi Express,10:51,10:53,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,10:55,10:58,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,11:03,11:05,Daily
+20137,Induvalu,Mandya | Shivanasamudra,Kaveri T,Navayuga Express,13:54,13:58,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,15:09,15:15,Daily
+12002,Kaveri T,Malavalli,Mandya,Shatabdi Express,16:52,16:54,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,17:36,17:39,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,18:21,18:24,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Somanathapura [SOM],,,,,,,
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,09:17,09:20,Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,10:08,10:11,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Srirangapattana [S],,,,,,,
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,06:50,06:54,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,06:52,06:57,Daily
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,06:58,07:01,Daily
+22101,Mandya,Induvalu | Srirangapattana,Mysuru,Maharaja Express,07:22,07:25,Daily
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,08:06,â€”,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,08:50,08:53,Daily
+14001,Mandya,Induvalu | Srirangapattana,Mysuru,Rajdhani Express,10:31,10:33,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,11:27,11:31,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,11:45,11:55,Daily
+22124,Mandya,Induvalu | Tubinakere,Krishnarajasagara,Paschima Express,11:55,12:00,Daily
+22125,Krishnarajasagara,Srirangapattana | Tubinakere,Mandya,Paschima Express,12:59,13:04,Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,13:23,13:33,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,13:45,13:49,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,14:05,14:08,Daily
+14002,Mysuru,Srirangapattana | Induvalu,Mandya,Rajdhani Express,14:54,14:56,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,15:27,15:31,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,15:31,15:35,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,18:03,18:08,Daily
+22102,Mysuru,Srirangapattana | Induvalu,Mandya,Maharaja Express,18:18,18:21,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,18:30,18:33,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,19:09,19:13,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,â€”,09:20,Daily
+14011,Induvalu,Tubinakere | Krishnarajasagara,Belagola,Rajdhani Express,09:25,09:28,Daily
+14012,Belagola,Krishnarajasagara | Tubinakere,Induvalu,Rajdhani Express,16:58,17:01,Daily
+12010,Induvalu,Tubinakere,Krishnarajasagara,Shatabdi Express,10:13,10:15,Daily
+12011,Krishnarajasagara,Tubinakere,Induvalu,Shatabdi Express,11:27,11:29,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: T Narsipura [TNP],,,,,,,
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,09:33,"""""""""",Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,"""""""""",09:55,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Tagalavadi [TLW],,,,,,,
+20101,Chunchanagiri,Nagamangala | Basaralu,Kaveri T,Chunchanagiri - Kaveri T Mail,08:44,08:46,Daily
+20102,Kaveri T,Shivanasamudra | Malavalli,Chunchanagiri,Kaveri - Chunchanagiri Mail,15:47,15:49,Daily
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,06:52,06:53,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,10:32,10:33,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Tubinakere [TU],,,,,,,
+22128,Mandya,Induvalu | Srirangapattana,Mysuru,Chamundi SF Express,06:44,06:46,Daily
+22101,Mandya,Induvalu | Srirangapattana,Mysuru,Maharaja Express,07:12,07:14,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,07:13,07:17,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,07:16,07:21,Daily
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,07:44,07:45,Daily
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,09:11,09:14,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,09:40,09:41,Daily
+12008,Induvalu,Pandavapura,Krishnarajapete,Shatabdi Express,10:51,10:53,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,10:58,11:02,Daily
+20123,Induvalu,Tubinakere | Srirangapattana,Belagola T,Krishna Express,11:22,11:25,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,11:35,11:38,Daily
+22124,Mandya,Induvalu | Tubinakere,Krishnarajasagara,Paschima Express,11:41,11:44,Daily
+22125,Krishnarajasagara,Srirangapattana | Tubinakere,Mandya,Paschima Express,13:15,13:18,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,13:17,13:20,Daily
+12009,Krishnarajapete,Pandavapura,Induvalu,Krishnarajapete - Induvalu,13:38,13:40,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,13:44,13:47,Daily
+20124,Belagola T,Krishnarajasagara | Srirangapattana,Induvalu,Krishna Express,13:47,13:50,Daily
+22126,Mandya,Induvalu | Pandavapura,Krishnarajapete,Prerna SF Express,14:25,14:27,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,15:11,14:14,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,15:56,15:59,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,16:00,16:04,Daily
+22127,Krishnarajapete,Pandavapura | Induvalu,Mandya,Prerna SF Express,16:37,16:39,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,17:39,17:44,Daily
+22102,Mysuru,Srirangapattana | Induvalu,Mandya,Maharaja Express,18:29,18:31,Daily
+22129,Mysuru,Hinkal | Hebbal,Mandya,Chamundi SF Express,18:42,18:44,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,18:45,18:49,Daily
+14009,Induvalu,Pandavapura | Chinakuruli,Krishnarajapete,Rajdhani Express (Via: PDW),08:10,08:11,Daily
+14010,Krishnarajapete,Pandavapura | Chinakuruli,Induvalu,Rajdhani Express (Via: PDW),17:48,17:49,Daily
+14011,Induvalu,Srirangapattana | Krishnarajasagara,Belagola,Rajdhani Express,09:08,09:10,Daily
+14012,Belagola,Krishnarajasagara | Srirangapattana,Induvalu,Rajdhani Express,17:16,17:18,Daily
+12010,Induvalu,Srirangapattana,Krishnarajasagara,Shatabdi Express,09:58,10:00,Daily
+12011,Krishnarajasagara,Srirangapattana,Induvalu,Shatabdi Express,11:43,11:45,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Turuganuru [TUR],,,,,,,
+22106,Induvalu,Kothathi | Arakere,T Narsipura,Suvarna SF Express,08:48,08:49,Daily
+22107,T Narsipura,Somanathapura | Bannuru,Induvalu,Suvarna SF Express,10:39,10:40,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Uganiya [UGN],,,,,,,
+22103,Kollegala,Malavalli | Mandya,Mysuru,AC Express,06:10,06:11,Daily
+22104,Srirangapattana,Induvalu | Mandya,Mandya,Srirangapattana - Kollegala,11:14,11:15,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Varuna [VR],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,07:17,07:19,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,15:29,15:31,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Yeliyur [Y],,,,,,,
+20119,Kadakola,Sathagalli | Mysuru,Kowdle,Varuna Express,09:18,09:20,Daily
+20117,Mandya,Induvalu | Tubinakere,Krishnarajapete,Krishnarajapete Express,10:44,10:45,Daily
+20113,Kaveri T,Shivanasamudra | Malavalli,Krishnarajapete,Gokula Express,11:20,11:21,Daily
+20115,Kaveri T,Shivanasamudra | Malavalli,Krishnarajasagara,Kaveri Express,13:03,13:04,Daily
+20114,Krishnarajapete,Pandavapura | Tubinakere,Kaveri T,Gokula Express,15:28,15:29,Daily
+20105,Mysuru,Hinkal | Hebbal,Chunchanagiri,Mysuru - Chunchanagiri Mail,07:22,07:24,Daily
+20107,Mysuru,Hinkal | Hebbal,Chennapattana,Mysuru - Chennapattana Main,07:26,07:28,Daily
+20120,Kowdle,Hosagavi | Koppa,Kadakola,Varuna Express,13:38,13:40,Daily
+20116,Krishnarajasagara,Srirangapattana | Tubinakere,Kaveri T,Kaveri Express,16:15,16:16,Daily
+20118,Krishnarajapete,Krishnarajasagara | Srirangapattana,Mandya,Mandya Express,16:17,16:18,Daily
+20108,Chennapattana,Nidaghatta | Madduru,Mysuru,Chennapattana - Mysuru Mail,17:32,17:34,Daily
+20106,Chunchanagiri,Nagamangala | Basaralu,Mysuru,Chunchanagiri - Mysuru Mail,18:37,18:39,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Hilikere [HUL],,,,,,,
+12006,Induvalu,Sunkathonnuru | Jakkanahalli,Melukote,Shatabdi Express,15:18,15:20,Daily
+12007,Melukote,Jakkanahalli | Sunkathonnuru,Induvalu,Shatabdi Express,17:45,17:47,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Sunkathonnuru [SKT],,,,,,,
+12006,Induvalu,Hilikere | Ballale - Seeranahalli,Melukote,Shatabdi Express,15:28,15:30,Daily
+12007,Melukote,Ballale - Seeranahalli | Hilikere,Induvalu,Shatabdi Express,17:35,17:37,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Ballale - Seeranahalli [BSE],,,,,,,
+12006,Induvalu,Sunkathonnuru | Amruthi,Melukote,Shatabdi Express,15:42,15:43,Daily
+12007,Melukote,Amruthi | Sunkathonnuru,Induvalu,Shatabdi Express,17:22,17:23,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Station: Amruthi [A],,,,,,,
+12006,Induvalu,Ballale - Seeranahalli | Jakkanahalli,Melukote,Shatabdi Express,15:49,15:50,Daily
+12007,Melukote,Jakkanahalli | Ballale - Seeranahalli,Induvalu,Shatabdi Express,17:16,17:17,Daily
+,,,,,,,
+,,,,,,,
+,,,,,,,

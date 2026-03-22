@@ -1,0 +1,22 @@
+Column1	Stations Name	Change here for	Column2	Column3	Column4	Column5	Column6	Column7
+
+1	Nagamangala	Santhebachahalli	Chunchanagiri	Basaralu				
+2	Madduru	Mandya	Chennapattana	Kowdle				
+3	Basaralu	Mandya	Nagamangala	Dudda	Induvalu (Mandya Bypass)			
+4	Dudda	Induvalu	Basaralu	Jakkanahalli				
+5	Mandya	Madduru	Basaralu	Induvalu	Kothathi	Kirugavalu	K M Doddi, Malavalli	
+6	Induvalu	Mandya	Kothathi	Tubinakere	Hulikere	Dudda	Basaralu (Mandya Bypass)	
+7	Tubinakere	Induvalu	Srirangapattana	Pandavapura				
+8	Srirangapattana	K R S 	Tubinakere	Mysuru				
+9	Arakere	Mandya	Bannuru	Mysuru				
+10	K R S	Srirangapattana	Mysuru	K R Pete				
+11	Mysuru	K R S 	Sathagalli	Hinkal, Hebbal				
+12	Hebbal	Srirangapattana	K R Nagar	Hinkal, Mysuru				
+13	Hinkal	Kadakola	Hebbal, S R P	Mysuru				
+14	Sathagalli	Arakere	Mysuru	Kadakola				
+15	Jakkanahalli	K R Pete	Dudda	Induvalu, Hulikere				
+16	Malavalli	Shivanasamudra	Halaguru	K M Doddi, Mandya				
+17	Shivanasamudra	Kaveri	Kollegala	Kirugavalu, Mandya				
+18	K R Pete	Akkihebbalu	Santhebachahalli	Melukote	Pandavapura	Hosaholalu		
+19	Hosaholalu	K R Pete	Akkihebbalu	K R S				
+20	Kadakola	Sathagalli	Nanjanagudu	Hinkal, Mysuru				

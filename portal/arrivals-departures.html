@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <script>
+    (function() {
+      const theme = localStorage.getItem('mrrts-theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('themeToggle');
+        if (toggle) {
+          toggle.textContent = theme === 'light' ? '🌙' : '☀️';
+          toggle.addEventListener('click', () => {
+            setTimeout(() => {
+              const nextTheme = document.documentElement.getAttribute('data-bs-theme') || 'light';
+              localStorage.setItem('mrrts-theme', nextTheme);
+              toggle.textContent = nextTheme === 'light' ? '🌙' : '☀️';
+            }, 50);
+          });
+        }
+      });
+    })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Live arrivals and departures board showing train numbers, platform updates, delays, and statuses." />
+  <meta name="theme-color" content="#1241ad" />
+  <title>MRRTS Rail Information Portal - Arrivals & Departures Board</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="search.css" />
+  <style>
+    /* Arrivals / Departures board styling */
+    .board-header-banner {
+      background: var(--hero-grad);
+      color: var(--text-inv);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+    }
+    .live-clock-ticking {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #3b82f6;
+    }
+    [data-bs-theme="dark"] .live-clock-ticking {
+      color: #60a5fa;
+    }
+    /* Mode toggle design */
+    .mode-toggle-group {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .mode-toggle-btn {
+      padding: 0.5rem 1.5rem;
+      border: none;
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+    .mode-toggle-btn.active {
+      background: var(--primary);
+      color: var(--text-inv);
+    }
+    /* Expandable Row Styling */
+    .expandable-details-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 1rem;
+      margin: 0.5rem 0;
+    }
+    /* Platform occupancy list */
+    .platform-occupancy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      background: var(--surface);
+      margin-bottom: 0.45rem;
+    }
+    .platform-badge-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary-lt);
+      color: var(--primary);
+      display: inline-grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body class="search-page">
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl navbar-dark portal-nav" aria-label="Primary navigation">
+      <div class="container-fluid portal-shell">
+        <a class="navbar-brand brand-mark" href="index.html">
+          <span class="brand-badge" aria-hidden="true">🚆</span>
+          <span class="brand-copy">
+            <span class="brand-title">MRRTS</span>
+            <span class="brand-subtitle">Rail Information Portal</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav me-auto mb-2 mb-xl-0 portal-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="search.html">Search Trains</a></li>
+            <li class="nav-item"><a class="nav-link" href="trains-between.html">Trains Between Stations</a></li>
+            <li class="nav-item"><a class="nav-link" href="advanced-search.html">Advanced Search</a></li>
+          </ul>
+          <div class="d-flex flex-wrap align-items-center gap-2 portal-toolbar">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button" aria-label="Toggle light and dark themes">🌙</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="boardMain">
+    <section class="portal-shell py-3 py-lg-4">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb portal-breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="search.html" id="breadcrumbSearch">Search</a></li>
+          <li class="breadcrumb-item"><a href="#" id="breadcrumbStation">Station Details</a></li>
+          <li class="breadcrumb-item active" aria-current="page" id="breadcrumbMode">Arrivals</li>
+        </ol>
+      </nav>
+
+      <!-- Station Header Banner with Live Clock -->
+      <header class="board-header-banner mb-3" id="boardHeaderBanner">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+          <div>
+            <h1 class="h3 mb-1 text-white" id="bannerTitle">MYA · Mandya Central</h1>
+            <p class="mb-0 opacity-75 small" id="bannerMeta">South Western Railway | Division: Mysuru | Platforms: 6</p>
+          </div>
+          <div class="text-xl-end text-center">
+            <div class="live-clock-ticking text-white" id="liveClockDisplay">00:00:00</div>
+            <div class="small opacity-75 mt-1" id="bannerDate">28 June 2026</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Alert notice boards -->
+      <div class="alert alert-info alert-dismissible fade show p-2 mb-3 small" role="alert" id="stationAlertBox">
+        <strong>Station Advisory:</strong> Platform maintenance block active on Platform 4. Expect minor platform shifts for down trains.
+        <button type="button" class="btn-close p-2" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+
+      <!-- Page Mode Toggle Buttons -->
+      <section class="mb-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <div class="mode-toggle-group">
+          <button class="mode-toggle-btn active" id="toggleArrivalsBtn" type="button">🚆 Arrivals</button>
+          <button class="mode-toggle-btn" id="toggleDeparturesBtn" type="button">🚄 Departures</button>
+        </div>
+        <div class="d-flex gap-1">
+          <button class="btn btn-outline-secondary btn-sm" id="exportCsvBtn" type="button">Export CSV</button>
+          <button class="btn btn-outline-secondary btn-sm" id="printBtn" type="button">Print Board</button>
+        </div>
+      </section>
+
+      <!-- Statistics summary cards -->
+      <section class="row g-2 mb-3" id="boardOverviewGrid">
+        <!-- Dynamically filled stats cards -->
+      </section>
+
+      <!-- Search and Filter Panel -->
+      <fieldset class="panel-block mb-3">
+        <legend class="float-none w-auto px-2 fs-6 fw-bold">Search & Live Board Filters</legend>
+        <form id="boardFilterForm" novalidate>
+          <div class="row g-2 align-items-end mb-3">
+            <div class="col-12 col-md-4 col-xl-3">
+              <label class="form-label portal-label" for="boardSearchInput">Search Board</label>
+              <input class="form-control portal-input" id="boardSearchInput" placeholder="Train number, name, origin, or destination..." />
+            </div>
+            <div class="col-12 col-md-4 col-xl-2">
+              <label class="form-label portal-label" for="timeFilterSelect">Time Window</label>
+              <select class="form-select portal-input" id="timeFilterSelect">
+                <option value="all">All Day</option>
+                <option value="lasthour">Last Hour</option>
+                <option value="nexthour">Next Hour</option>
+                <option value="morning">Morning (06:00 - 12:00)</option>
+                <option value="afternoon">Afternoon (12:00 - 17:00)</option>
+                <option value="evening">Evening (17:00 - 21:00)</option>
+                <option value="night">Night (21:00 - 06:00)</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-4 col-xl-2">
+              <label class="form-label portal-label" for="platformFilterSelect">Platform</label>
+              <select class="form-select portal-input" id="platformFilterSelect">
+                <option value="all">All Platforms</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-6 col-xl-3">
+              <label class="form-label portal-label" for="statusFilterSelect">Status</label>
+              <select class="form-select portal-input" id="statusFilterSelect">
+                <option value="all">All Statuses</option>
+                <option value="On Time">On Time</option>
+                <option value="Delayed">Delayed</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-6 col-xl-2">
+              <label class="form-label portal-label" for="dayFilterSelect">Running Day</label>
+              <select class="form-select portal-input" id="dayFilterSelect">
+                <option value="all">All Days</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row g-2 align-items-center">
+            <div class="col-12 col-xl-6">
+              <label class="form-label portal-label mb-1">Train Category</label>
+              <div class="d-flex flex-wrap gap-2" id="categoryCheckGrid">
+                <!-- Category checklist dynamically filled -->
+              </div>
+            </div>
+            <div class="col-12 col-xl-6 text-xl-end">
+              <button class="btn btn-outline-secondary btn-sm" id="resetFiltersBtn" type="button">Reset Filters</button>
+            </div>
+          </div>
+        </form>
+      </fieldset>
+
+      <!-- Main Columns Splits -->
+      <div class="row g-3">
+        <!-- Main Board Table (Left/Center) -->
+        <div class="col-12 col-xl-9">
+          <!-- Board Grid table -->
+          <div class="panel-block p-0 table-responsive mb-3" style="max-height: 40rem;">
+            <table class="table table-sm table-hover align-middle mb-0" id="liveBoardTable">
+              <thead class="table-light">
+                <tr>
+                  <th scope="col">Train No</th>
+                  <th scope="col">Train Name</th>
+                  <th scope="col">Origin</th>
+                  <th scope="col">Destination</th>
+                  <th scope="col" class="text-center" id="colHeaderSchTime">Sch Time</th>
+                  <th scope="col" class="text-center" id="colHeaderExpTime">Exp Time</th>
+                  <th scope="col" class="text-end">Platform</th>
+                  <th scope="col" class="text-end">Delay</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Type</th>
+                </tr>
+              </thead>
+              <tbody id="boardTableBody"></tbody>
+            </table>
+          </div>
+
+          <!-- Platform Occupancy Status Panel -->
+          <div class="panel-block mb-3">
+            <div class="panel-title-row">
+              <h2 class="panel-title">Real-time Platform Occupancy status</h2>
+              <span class="portal-pill bg-success text-white">Live tracks</span>
+            </div>
+            <div id="platformOccupancyGrid">
+              <!-- Dynamically populated platforms -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Section (Right) -->
+        <div class="col-12 col-xl-3">
+          <aside class="sidebar-stack">
+            <!-- Sidebar summary -->
+            <div class="panel-block">
+              <h2 class="panel-title mb-2">Station Operations Status</h2>
+              <div class="small">
+                <div class="d-flex justify-content-between mb-1"><strong>Platforms Occupied:</strong><span id="sidePlatOccupied">1 / 6</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Active Arrivals:</strong><span id="sideActiveArr">0</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Active Departures:</strong><span id="sideActiveDep">0</span></div>
+              </div>
+            </div>
+
+            <!-- Operating stats -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Daily Operations Statistics</h2>
+              <div class="small" id="boardOpStatsList">
+                <!-- Dynamically filled stats list -->
+              </div>
+            </div>
+
+            <!-- Next Scheduled Trains -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Next 10 Scheduled Trains</h2>
+              <div class="list-stack small" id="nextScheduledList">
+                <!-- Dynamically populated list -->
+              </div>
+            </div>
+
+            <!-- Related Information -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Related Information</h2>
+              <div class="list-stack" id="relatedLinksStack"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mt-5">
+    <div class="container-fluid portal-shell py-4">
+      <div class="footer-bottom mt-2 pt-3 d-flex flex-wrap justify-content-between gap-2">
+        <span>© 2026 MRRTS Rail Information Portal</span>
+        <span>Fast-loading, accessible, responsive railway information portal</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhyTEbN1n6b+N63p0OJwXn4" crossorigin="anonymous"></script>
+  <script type="module">
+    import { initArrivalsDeparturesPage } from './arrivals-departures-page.js';
+    initArrivalsDeparturesPage();
+  </script>
+</body>
+</html>

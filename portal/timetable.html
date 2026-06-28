@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <script>
+    (function() {
+      const theme = localStorage.getItem('mrrts-theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('themeToggle');
+        if (toggle) {
+          toggle.textContent = theme === 'light' ? '🌙' : '☀️';
+          toggle.addEventListener('click', () => {
+            setTimeout(() => {
+              const nextTheme = document.documentElement.getAttribute('data-bs-theme') || 'light';
+              localStorage.setItem('mrrts-theme', nextTheme);
+              toggle.textContent = nextTheme === 'light' ? '🌙' : '☀️';
+            }, 50);
+          });
+        }
+      });
+    })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="View the complete operational timetable, halting schedule, section speeds, and route statistics." />
+  <meta name="theme-color" content="#1241ad" />
+  <title>MRRTS Rail Information Portal - Complete Timetable</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="search.css" />
+  <style>
+    /* Complete Timetable Layout Styles */
+    .timetable-header-banner {
+      background: var(--hero-grad);
+      color: var(--text-inv);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+    }
+    .quick-action-bar-sticky {
+      position: sticky;
+      top: 56px; /* below navbar */
+      z-index: 1000;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 0;
+      box-shadow: var(--shadow-sm);
+    }
+    .overview-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+    }
+    .overview-value {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .overview-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-top: 0.15rem;
+    }
+    /* Horizontal Route Progress */
+    .horizontal-progress-wrap {
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 1rem 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    .progress-track {
+      display: inline-flex;
+      align-items: center;
+      min-width: 100%;
+      padding: 0 1.5rem;
+    }
+    .progress-node {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      cursor: pointer;
+      padding: 0 1rem;
+    }
+    .progress-node::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 10px;
+      height: 4px;
+      background: var(--border-strong);
+      z-index: 1;
+    }
+    .progress-node:first-child::before {
+      left: 50%;
+    }
+    .progress-node:last-child::before {
+      right: 50%;
+    }
+    .progress-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 4px solid var(--primary);
+      z-index: 2;
+      transition: all 0.2s ease;
+    }
+    .progress-node:hover .progress-dot {
+      transform: scale(1.2);
+      border-color: var(--accent);
+    }
+    .progress-node.major .progress-dot {
+      background: var(--primary);
+      width: 26px;
+      height: 26px;
+    }
+    .progress-node.major:hover .progress-dot {
+      background: var(--accent);
+    }
+    .progress-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-top: 0.35rem;
+      color: var(--text);
+    }
+    .progress-meta {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+    /* Dense Operations Table */
+    .timetable-dense-table th {
+      font-size: 0.72rem;
+      padding: 0.45rem 0.35rem;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+    .timetable-dense-table td {
+      font-size: 0.78rem;
+      padding: 0.35rem 0.35rem;
+      white-space: nowrap;
+    }
+    .timetable-dense-table tbody tr:hover {
+      background: color-mix(in srgb, var(--primary-lt) 40%, transparent 60%) !important;
+    }
+    .highlight-row-origin { border-left: 5px solid var(--primary); }
+    .highlight-row-destination { border-left: 5px solid var(--accent); }
+    .highlight-row-junction { background: rgba(18, 65, 173, 0.03); }
+    .highlight-row-technical { border-left: 5px solid var(--text-muted); }
+    /* Vertical timeline sidebar */
+    .vertical-timeline {
+      position: relative;
+      padding-left: 1.5rem;
+    }
+    .vertical-timeline::before {
+      content: '';
+      position: absolute;
+      left: 5px;
+      top: 0.25rem;
+      bottom: 0.25rem;
+      width: 2px;
+      background: var(--border-strong);
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.25rem;
+      cursor: pointer;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -1.45rem;
+      top: 0.25rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 2px solid var(--primary);
+    }
+    .timeline-item:hover::before {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .timeline-item.major::before {
+      width: 14px;
+      height: 14px;
+      left: -1.55rem;
+      background: var(--primary);
+    }
+    .timeline-item.major:hover::before {
+      background: var(--accent);
+    }
+  </style>
+</head>
+<body class="search-page">
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl navbar-dark portal-nav" aria-label="Primary navigation">
+      <div class="container-fluid portal-shell">
+        <a class="navbar-brand brand-mark" href="index.html">
+          <span class="brand-badge" aria-hidden="true">🚆</span>
+          <span class="brand-copy">
+            <span class="brand-title">MRRTS</span>
+            <span class="brand-subtitle">Rail Information Portal</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav me-auto mb-2 mb-xl-0 portal-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="search.html">Search Trains</a></li>
+            <li class="nav-item"><a class="nav-link" href="trains-between.html">Trains Between</a></li>
+            <li class="nav-item"><a class="nav-link" href="advanced-search.html">Advanced Search</a></li>
+          </ul>
+          <div class="d-flex flex-wrap align-items-center gap-2 portal-toolbar">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button" aria-label="Toggle light and dark themes">🌙</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Sticky Quick Action Bar -->
+  <section class="quick-action-bar-sticky">
+    <div class="container-fluid portal-shell">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <div class="d-flex flex-wrap gap-1 align-items-center" id="stickyActions">
+          <!-- Dynamically populated links -->
+        </div>
+        <div class="d-flex gap-1">
+          <button class="btn btn-outline-secondary btn-sm" type="button" id="copyTimetableBtn">Copy Timetable</button>
+          <button class="btn btn-outline-secondary btn-sm" type="button" id="printTimetableBtn">Print</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="timetableMain">
+    <section class="portal-shell py-3 py-lg-4">
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb portal-breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="search.html" id="breadcrumbSearch">Search Trains</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Complete Timetable</li>
+        </ol>
+      </nav>
+
+      <!-- Train Header Banner -->
+      <header class="timetable-header-banner mb-3" id="timetableHeaderBanner">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+          <div>
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="badge bg-light text-primary fw-bold" id="bannerCategory">Shatabdi</span>
+              <span class="portal-pill bg-white bg-opacity-25 text-white" id="bannerZone">SWR</span>
+            </div>
+            <h1 class="h3 mb-1 text-white" id="bannerTitle">12006 · Induvalu - Melukote Shatabdi</h1>
+            <p class="mb-0 opacity-75 small" id="bannerRoute">Induvalu (IND) → Melukote (MLK)</p>
+          </div>
+          <div class="text-xl-end">
+            <div class="small opacity-75">Operational Days</div>
+            <div class="d-flex gap-1 mt-1 justify-content-xl-end" id="bannerDays"></div>
+          </div>
+        </div>
+        <hr class="my-3 border-light opacity-25">
+        <div class="row g-2 text-center text-md-start">
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="small opacity-75">Departs</div>
+            <div class="fw-bold" id="bannerDep">05:40</div>
+          </div>
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="small opacity-75">Arrives</div>
+            <div class="fw-bold" id="bannerArr">07:25</div>
+          </div>
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="small opacity-75">Duration</div>
+            <div class="fw-bold" id="bannerDur">01h 45m</div>
+          </div>
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="small opacity-75">Distance</div>
+            <div class="fw-bold" id="bannerDist">117 km</div>
+          </div>
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="small opacity-75">Avg Speed</div>
+            <div class="fw-bold" id="bannerAvgSpeed">67 km/h</div>
+          </div>
+          <div class="col-6 col-md-3 col-lg-2">
+            <div class="small opacity-75">Max Speed (MPS)</div>
+            <div class="fw-bold">130 km/h</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Journey Overview Cards -->
+      <section class="row g-2 mb-3" id="journeyOverviewGrid">
+        <!-- Dynamically populated summary cards -->
+      </section>
+
+      <!-- Horizontal Route Progress Map -->
+      <section class="panel-block mb-3">
+        <div class="panel-title-row mb-2">
+          <h2 class="panel-title">Route Progress Map</h2>
+          <span class="portal-pill">Click a station to scroll to its timetable row</span>
+        </div>
+        <div class="horizontal-progress-wrap">
+          <div class="progress-track" id="horizontalRouteTrack"></div>
+        </div>
+      </section>
+
+      <section class="row g-3">
+        <!-- Main Timetable Section (Left/Center) -->
+        <div class="col-12 col-xl-9">
+          <!-- Timetable Search and Filters -->
+          <fieldset class="panel-block mb-3">
+            <legend class="float-none w-auto px-2 fs-6 fw-bold">Search & Timetable Filters</legend>
+            <div class="row g-2 align-items-end">
+              <div class="col-12 col-md-6 col-lg-4">
+                <label class="form-label portal-label" for="tableSearchInput">Search Station</label>
+                <input class="form-control portal-input" id="tableSearchInput" placeholder="Name, code, zone or state..." />
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <label class="form-label portal-label" for="tableFilterSelect">Station Category</label>
+                <select class="form-select portal-input" id="tableFilterSelect">
+                  <option value="all">All Stops & Stations</option>
+                  <option value="stops">Scheduled Halts Only</option>
+                  <option value="major">Major Junctions Only</option>
+                  <option value="crew">Crew/Loco Change Locations</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6 col-lg-3">
+                <label class="form-label portal-label" for="zoneFilterSelect">Railway Zone</label>
+                <select class="form-select portal-input" id="zoneFilterSelect">
+                  <option value="all">All Zones</option>
+                </select>
+              </div>
+              <div class="col-12 col-md-6 col-lg-2">
+                <label class="form-label portal-label" for="stateFilterSelect">State</label>
+                <select class="form-select portal-input" id="stateFilterSelect">
+                  <option value="all">All States</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Core Timetable Grid -->
+          <div class="panel-block p-0 table-responsive timetable-wrap mb-3" style="max-height: 40rem;">
+            <table class="table table-sm table-hover align-middle timetable-dense-table mb-0" id="denseTimetable">
+              <thead class="table-light">
+                <tr>
+                  <th scope="col" class="text-end">#</th>
+                  <th scope="col">Track</th>
+                  <th scope="col">Code</th>
+                  <th scope="col">Station Name</th>
+                  <th scope="col" class="text-center">Arrival</th>
+                  <th scope="col" class="text-center">Departure</th>
+                  <th scope="col" class="text-end">Halt</th>
+                  <th scope="col" class="text-end">PF</th>
+                  <th scope="col" class="text-end">Day</th>
+                  <th scope="col" class="text-end">Dist (km)</th>
+                  <th scope="col" class="text-end">Section (km)</th>
+                  <th scope="col" class="text-end">Speed (km/h)</th>
+                  <th scope="col" class="text-end">Elev (m)</th>
+                  <th scope="col">Zone</th>
+                  <th scope="col">State</th>
+                  <th scope="col">Address</th>
+                </tr>
+              </thead>
+              <tbody id="timetableBody"></tbody>
+            </table>
+          </div>
+
+          <!-- Bottom statistics breakdown -->
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <div class="panel-block h-100">
+                <div class="panel-title-row"><h2 class="panel-title">State-wise Route Traversal</h2></div>
+                <div class="table-responsive">
+                  <table class="table table-sm align-middle mb-0 text-center">
+                    <thead><tr><th>State</th><th>Entry Station</th><th>Exit Station</th><th>Distance</th><th>Stations</th></tr></thead>
+                    <tbody id="stateCoverageBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="panel-block h-100">
+                <div class="panel-title-row"><h2 class="panel-title">Railway Zone Coverage</h2></div>
+                <div class="table-responsive">
+                  <table class="table table-sm align-middle mb-0 text-center">
+                    <thead><tr><th>Zone</th><th>Entry Station</th><th>Exit Station</th><th>Distance</th><th>Stations</th></tr></thead>
+                    <tbody id="zoneCoverageBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar / Statistics (Right) -->
+        <div class="col-12 col-xl-3">
+          <aside class="sidebar-stack">
+            <!-- Sidebar summary -->
+            <div class="panel-block">
+              <h2 class="panel-title mb-2">Journey Timeline</h2>
+              <div class="vertical-timeline" id="verticalTimeline"></div>
+            </div>
+
+            <!-- Operational details -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Operational Specifications</h2>
+              <div class="small">
+                <div class="d-flex justify-content-between mb-1"><strong>Category:</strong><span id="opCategory">Shatabdi</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Gauge Type:</strong><span>Broad Gauge (1676mm)</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Electrification:</strong><span>AC 25kV OHE (100% Electrified)</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Typical Loco:</strong><span id="opLoco">WAP-7</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Loco Change:</strong><span>None</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Reversals:</strong><span>None</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Crew Change:</strong><span>Mysuru Jn</span></div>
+              </div>
+            </div>
+
+            <!-- Stats section -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Operational Stats</h2>
+              <div class="small" id="opStatsList"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Station Profile Modal -->
+  <div class="modal fade" id="stationProfileModal" tabindex="-1" aria-labelledby="stationProfileTitle" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+      <div class="modal-content portal-modal">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="stationProfileTitle">Station Information</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="stationProfileBody">
+          <!-- Dynamically populated -->
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer mt-5">
+    <div class="container-fluid portal-shell py-4">
+      <div class="footer-bottom mt-2 pt-3 d-flex flex-wrap justify-content-between gap-2">
+        <span>© 2026 MRRTS Rail Information Portal</span>
+        <span>Fast-loading, accessible, responsive railway information portal</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhyTEbN1n6b+N63p0OJwXn4" crossorigin="anonymous"></script>
+  <script type="module">
+    import { initTimetablePage } from './timetable-page.js';
+    initTimetablePage();
+  </script>
+</body>
+</html>

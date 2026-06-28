@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <script>
+    (function() {
+      const theme = localStorage.getItem('mrrts-theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('themeToggle');
+        if (toggle) {
+          toggle.textContent = theme === 'light' ? '🌙' : '☀️';
+          toggle.addEventListener('click', () => {
+            setTimeout(() => {
+              const nextTheme = document.documentElement.getAttribute('data-bs-theme') || 'light';
+              localStorage.setItem('mrrts-theme', nextTheme);
+              toggle.textContent = nextTheme === 'light' ? '🌙' : '☀️';
+            }, 50);
+          });
+        }
+      });
+    })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="View railway station details, passenger facilities, platform information, operational trains, and connectivity." />
+  <meta name="theme-color" content="#1241ad" />
+  <title>MRRTS Rail Information Portal - Station Details</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="search.css" />
+  <style>
+    /* Station Details Layout Styles */
+    .station-header-banner {
+      background: var(--hero-grad);
+      color: var(--text-inv);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+    }
+    .facility-card-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem;
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      background: var(--surface);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+    .facility-card-item.active-facility {
+      border-color: #22c55e;
+      color: #15803d;
+      background: rgba(34, 197, 94, 0.05);
+    }
+    [data-bs-theme="dark"] .facility-card-item.active-facility {
+      color: #4ade80;
+      background: rgba(34, 197, 94, 0.12);
+    }
+    .facility-card-item.inactive-facility {
+      opacity: 0.4;
+      background: var(--surface-alt);
+    }
+    .station-gallery-img {
+      border-radius: 0.5rem;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      transition: all 0.2s ease;
+    }
+    .station-gallery-img:hover {
+      transform: scale(1.05);
+      border-color: var(--primary);
+    }
+    /* Train tab buttons */
+    .trains-filter-btn {
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="search-page">
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl navbar-dark portal-nav" aria-label="Primary navigation">
+      <div class="container-fluid portal-shell">
+        <a class="navbar-brand brand-mark" href="index.html">
+          <span class="brand-badge" aria-hidden="true">🚆</span>
+          <span class="brand-copy">
+            <span class="brand-title">MRRTS</span>
+            <span class="brand-subtitle">Rail Information Portal</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav me-auto mb-2 mb-xl-0 portal-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="search.html">Search Trains</a></li>
+            <li class="nav-item"><a class="nav-link" href="trains-between.html">Trains Between Stations</a></li>
+            <li class="nav-item"><a class="nav-link" href="advanced-search.html">Advanced Search</a></li>
+          </ul>
+          <div class="d-flex flex-wrap align-items-center gap-2 portal-toolbar">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button" aria-label="Toggle light and dark themes">🌙</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="stationDetailsMain">
+    <section class="portal-shell py-3 py-lg-4">
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb portal-breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="search.html">Search</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Station Details</li>
+        </ol>
+      </nav>
+
+      <!-- Station Header Banner -->
+      <header class="station-header-banner mb-3" id="stationHeaderBanner">
+        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+          <div>
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+              <span class="badge bg-light text-primary fw-bold" id="bannerCategory"></span>
+              <span class="portal-pill bg-white bg-opacity-25 text-white" id="bannerZone"></span>
+            </div>
+            <h1 class="h3 mb-1 text-white" id="bannerTitle">MYA · Mandya Central Railway Station</h1>
+          </div>
+          <div class="text-xl-end">
+            <span class="badge bg-success text-white" id="bannerStatus">Active</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Search Inside Station Bar -->
+      <fieldset class="panel-block mb-3">
+        <legend class="float-none w-auto px-2 fs-6 fw-bold">Search Station Features</legend>
+        <div class="row g-2 align-items-center">
+          <div class="col-12 col-md-8 col-xl-6">
+            <input class="form-control portal-input" id="stationSearchInput" placeholder="Search facilities or nearby stations..." />
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Main Columns -->
+      <div class="row g-3">
+        <!-- Main Content Area -->
+        <div class="col-12 col-xl-8">
+          <!-- Station Overview Table -->
+          <div class="panel-block mb-3">
+            <div class="panel-title-row"><h2 class="panel-title">Station Profile Overview</h2></div>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle mb-0" id="stationProfileTable">
+                <tbody>
+                  <!-- Dynamically populated profile keys -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Station Statistics Cards -->
+          <section class="row g-2 mb-3" id="stationStatsGrid">
+            <!-- Dynamically populated cards -->
+          </section>
+
+          <!-- Facilities Checklist -->
+          <div class="panel-block mb-3">
+            <div class="panel-title-row"><h2 class="panel-title">Station Passenger Facilities</h2></div>
+            <div class="row g-2" id="stationFacilitiesGrid">
+              <!-- Dynamically populated facility items -->
+            </div>
+          </div>
+
+          <!-- Trains at this Station Table -->
+          <div class="panel-block mb-3">
+            <div class="panel-title-row">
+              <h2 class="panel-title">Trains Operating at this Station</h2>
+              <span class="portal-pill" id="operatingTrainsCount">0 Trains</span>
+            </div>
+            <div class="d-flex flex-wrap gap-1 mb-2">
+              <button class="btn btn-outline-primary btn-sm trains-filter-btn active" data-filter="all" type="button">All Services</button>
+              <button class="btn btn-outline-primary btn-sm trains-filter-btn" data-filter="origin" type="button">Originating</button>
+              <button class="btn btn-outline-primary btn-sm trains-filter-btn" data-filter="terminus" type="button">Terminating</button>
+              <button class="btn btn-outline-primary btn-sm trains-filter-btn" data-filter="passing" type="button">Passing</button>
+            </div>
+            <div class="table-responsive" style="max-height: 20rem;">
+              <table class="table table-sm table-hover align-middle mb-0" id="stationTrainsTable">
+                <thead class="table-light">
+                  <tr>
+                    <th>Train No</th>
+                    <th>Train Name</th>
+                    <th>Type</th>
+                    <th>Time</th>
+                    <th>Origin</th>
+                    <th>Destination</th>
+                  </tr>
+                </thead>
+                <tbody id="stationTrainsBody"></tbody>
+              </table>
+            </div>
+            <div class="mt-2 pt-2 border-top d-flex flex-wrap gap-2">
+              <a href="" id="btnGoArrivals" class="btn btn-sm btn-outline-primary">View Arrivals Board</a>
+              <a href="" id="btnGoDepartures" class="btn btn-sm btn-outline-primary">View Departures Board</a>
+              <a href="" id="btnGoPassing" class="btn btn-sm btn-outline-primary">View Passing Trains Board</a>
+              <a href="" id="btnGoOriginating" class="btn btn-sm btn-outline-primary">View Originating Board</a>
+              <a href="" id="btnGoTerminating" class="btn btn-sm btn-outline-primary">View Terminating Board</a>
+              <a href="" id="btnGoXo" class="btn btn-sm btn-outline-primary">View Crossings / Overtakes Board</a>
+            </div>
+          </div>
+
+          <!-- Nearby Stations Table -->
+          <div class="panel-block mb-3">
+            <div class="panel-title-row"><h2 class="panel-title">Nearby Railway Stations</h2></div>
+            <div class="table-responsive">
+              <table class="table table-sm align-middle mb-0" id="nearbyStationsTable">
+                <thead class="table-light">
+                  <tr>
+                    <th>Station Code</th>
+                    <th>Station Name</th>
+                    <th>Distance</th>
+                    <th>Direction</th>
+                  </tr>
+                </thead>
+                <tbody id="nearbyStationsBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Connected Routes and Zone Info -->
+          <div class="row g-3">
+            <div class="col-12">
+              <div class="panel-block">
+                <div class="panel-title-row"><h2 class="panel-title">Connected Routes</h2></div>
+                <div class="table-responsive">
+                  <table class="table table-sm align-middle mb-0" id="connectedRoutesTable">
+                    <thead><tr><th>Route Name</th><th>Connection</th><th>Dist</th></tr></thead>
+                    <tbody id="connectedRoutesBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar / Statistics -->
+        <div class="col-12 col-xl-4">
+          <aside class="sidebar-stack">
+            <!-- Sidebar summary -->
+            <div class="panel-block">
+              <h2 class="panel-title mb-2">Station Summary</h2>
+              <div class="small">
+                <div class="d-flex justify-content-between mb-1"><strong>Station Code:</strong><span id="sideCode">MYA</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Railway Zone:</strong><span id="sideZone"></span></div>
+              </div>
+            </div>
+
+            <!-- Quick stats -->
+            <div class="panel-block mt-3" id="sideQuickStatsBlock">
+              <h2 class="panel-title mb-2">Quick Operating Stats</h2>
+              <div class="small" id="sideQuickStatsBody">
+                <div class="d-flex justify-content-between mb-1"><strong>Daily Trains:</strong><span id="sideDailyTrains">0</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Originating Trains:</strong><span id="sideOriginating">0</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Terminating Trains:</strong><span id="sideTerminating">0</span></div>
+                <div class="d-flex justify-content-between mb-1"><strong>Passing Trains:</strong><span id="sidePassing">0</span></div>
+              </div>
+            </div>
+
+            <!-- Related Pages quick navigation links -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Related Information</h2>
+              <div class="list-stack" id="relatedLinksStack">
+                <a class="tool-card text-start py-2" href="search.html">Search Trains</a>
+                <a class="tool-card text-start py-2" href="trains-between.html">Trains Between Stations</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mt-5">
+    <div class="container-fluid portal-shell py-4">
+      <div class="footer-bottom mt-2 pt-3 d-flex flex-wrap justify-content-between gap-2">
+        <span>© 2026 MRRTS Rail Information Portal</span>
+        <span>Fast-loading, accessible, responsive railway information portal</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhyTEbN1n6b+N63p0OJwXn4" crossorigin="anonymous"></script>
+  <script type="module">
+    import { initStationDetailsPage } from './station-details-page.js';
+    initStationDetailsPage();
+  </script>
+</body>
+</html>

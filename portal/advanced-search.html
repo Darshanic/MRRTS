@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <script>
+    (function() {
+      const theme = localStorage.getItem('mrrts-theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('themeToggle');
+        if (toggle) {
+          toggle.textContent = theme === 'light' ? '🌙' : '☀️';
+          toggle.addEventListener('click', () => {
+            setTimeout(() => {
+              const nextTheme = document.documentElement.getAttribute('data-bs-theme') || 'light';
+              localStorage.setItem('mrrts-theme', nextTheme);
+              toggle.textContent = nextTheme === 'light' ? '🌙' : '☀️';
+            }, 50);
+          });
+        }
+      });
+    })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Advanced database search engine across trains, stations, coaches, routes, and movements." />
+  <meta name="theme-color" content="#1241ad" />
+  <title>MRRTS Rail Information Portal - Advanced Search & Results</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="search.css" />
+  <style>
+    /* Advanced Search custom styling */
+    .filter-accordion-header {
+      background: var(--surface-alt);
+      border-radius: var(--radius);
+    }
+    .suggestion-box-container {
+      position: relative;
+    }
+    .search-suggestions-dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      z-index: 1000;
+      max-height: 200px;
+      overflow-y: auto;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .suggestion-item {
+      padding: 0.5rem 0.75rem;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .suggestion-item:hover {
+      background: var(--primary-lt);
+    }
+    /* Saved searches cards */
+    .saved-search-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.75rem;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      font-size: 0.8rem;
+      margin-right: 0.45rem;
+      margin-bottom: 0.45rem;
+      cursor: pointer;
+    }
+    .saved-search-chip:hover {
+      border-color: var(--primary);
+    }
+    .saved-search-chip .btn-close-chip {
+      border: none;
+      background: none;
+      font-weight: 800;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="search-page">
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl navbar-dark portal-nav" aria-label="Primary navigation">
+      <div class="container-fluid portal-shell">
+        <a class="navbar-brand brand-mark" href="index.html">
+          <span class="brand-badge" aria-hidden="true">🚆</span>
+          <span class="brand-copy">
+            <span class="brand-title">MRRTS</span>
+            <span class="brand-subtitle">Rail Information Portal</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav me-auto mb-2 mb-xl-0 portal-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="search.html">Search Trains</a></li>
+            <li class="nav-item"><a class="nav-link" href="trains-between.html">Trains Between Stations</a></li>
+          </ul>
+          <div class="d-flex flex-wrap align-items-center gap-2 portal-toolbar">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button" aria-label="Toggle light and dark themes">🌙</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="advancedSearchMain">
+    <section class="portal-shell py-3 py-lg-4">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb portal-breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Advanced Search Engine</li>
+        </ol>
+      </nav>
+
+      <!-- Advanced Page Header Banner -->
+      <header class="timetable-header-banner mb-3">
+        <h1 class="h3 mb-1 text-white">Advanced Search & Database Queries</h1>
+        <p class="mb-0 opacity-75 small">Perform granular queries across trains, stations, routes, coaches, and movements.</p>
+      </header>
+
+      <!-- General Global Search Bar with Autocomplete Suggestions -->
+      <section class="panel-block mb-3">
+        <h2 class="panel-title mb-2">Universal Fast Query</h2>
+        <div class="suggestion-box-container">
+          <input class="form-control form-control-lg portal-input" id="universalSearchInput" placeholder="Enter Train Number, Train Name, Station Code (e.g. MYS), Station Name, Coach (e.g. GS)..." autocomplete="off" />
+          <div class="search-suggestions-dropdown d-none" id="suggestionsDropdown"></div>
+        </div>
+      </section>
+
+      <!-- Advanced Database Filters Accordion -->
+      <fieldset class="panel-block mb-3">
+        <legend class="float-none w-auto px-2 fs-6 fw-bold">Collapse Advanced Query Criteria</legend>
+        
+        <!-- Category Toggle Tabs -->
+        <div class="d-flex flex-wrap gap-1 mb-3">
+          <button class="btn btn-sm btn-outline-primary active" id="tabTrainsBtn" type="button">Trains Query</button>
+          <button class="btn btn-sm btn-outline-primary" id="tabStationsBtn" type="button">Stations Query</button>
+          <button class="btn btn-sm btn-outline-primary" id="tabRoutesBtn" type="button">Routes Query</button>
+          <button class="btn btn-sm btn-outline-primary" id="tabCoachesBtn" type="button">Coaches Query</button>
+          <button class="btn btn-sm btn-outline-primary" id="tabMovementsBtn" type="button">Operations Query</button>
+        </div>
+
+        <form id="advSearchForm" novalidate>
+          <div class="accordion border-0 mb-3" id="filtersAccordion">
+            <!-- Train Filters -->
+            <div class="accordion-item border-0 mb-2" id="accordionTrainsGroup">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTrainFilters">
+                  Train Specification Filters
+                </button>
+              </h3>
+              <div id="collapseTrainFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
+                <div class="accordion-body p-2 border-top">
+                  <div class="row g-2">
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Train Number</label>
+                      <input class="form-control portal-input" id="trainNoFilter" />
+                    </div>
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Train Name</label>
+                      <input class="form-control portal-input" id="trainNameFilter" />
+                    </div>
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Origin Station</label>
+                      <input class="form-control portal-input" id="originFilter" placeholder="Code or Name" />
+                    </div>
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Destination Station</label>
+                      <input class="form-control portal-input" id="destinationFilter" placeholder="Code or Name" />
+                    </div>
+                    <div class="col-6 col-md-3">
+                      <label class="form-label portal-label">Min Distance (km)</label>
+                      <input class="form-control portal-input" type="number" id="minDistance" />
+                    </div>
+                    <div class="col-6 col-md-3">
+                      <label class="form-label portal-label">Max Distance (km)</label>
+                      <input class="form-control portal-input" type="number" id="maxDistance" />
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label class="form-label portal-label mb-1">Train Category</label>
+                      <div class="d-flex flex-wrap gap-2" id="trainCatGrid">
+                        <!-- Filled dynamically -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Station Filters -->
+            <div class="accordion-item border-0 mb-2 d-none" id="accordionStationsGroup">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseStationFilters">
+                  Station Specifications Filters
+                </button>
+              </h3>
+              <div id="collapseStationFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
+                <div class="accordion-body p-2 border-top">
+                  <div class="row g-2">
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Station Code</label>
+                      <input class="form-control portal-input" id="stationCodeFilter" />
+                    </div>
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Station Name</label>
+                      <input class="form-control portal-input" id="stationNameFilter" />
+                    </div>
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">State / Region</label>
+                      <input class="form-control portal-input" id="stationStateFilter" />
+                    </div>
+                    <div class="col-12 col-md-3">
+                      <label class="form-label portal-label">Railway Zone</label>
+                      <input class="form-control portal-input" id="stationZoneFilter" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Route Filters -->
+            <div class="accordion-item border-0 mb-2 d-none" id="accordionRoutesGroup">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRouteFilters">
+                  Route Corridor Filters
+                </button>
+              </h3>
+              <div id="collapseRouteFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
+                <div class="accordion-body p-2 border-top">
+                  <div class="row g-2">
+                    <div class="col-12 col-md-4">
+                      <label class="form-label portal-label">Route Origin</label>
+                      <input class="form-control portal-input" id="routeOriginFilter" />
+                    </div>
+                    <div class="col-12 col-md-4">
+                      <label class="form-label portal-label">Route Destination</label>
+                      <input class="form-control portal-input" id="routeDestFilter" />
+                    </div>
+                    <div class="col-12 col-md-4">
+                      <label class="form-label portal-label">Passing Intermediate station</label>
+                      <input class="form-control portal-input" id="routeIntermediateFilter" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Coach Filters -->
+            <div class="accordion-item border-0 mb-2 d-none" id="accordionCoachesGroup">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoachFilters">
+                  Coach Specification Filters
+                </button>
+              </h3>
+              <div id="collapseCoachFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
+                <div class="accordion-body p-2 border-top">
+                  <div class="row g-2">
+                    <div class="col-12 col-md-6">
+                      <label class="form-label portal-label">Coach Type Code</label>
+                      <select class="form-select portal-input" id="coachTypeFilter">
+                        <option value="all">All Coach Types</option>
+                      </select>
+                    </div>
+                    <div class="col-12 col-md-6">
+                      <label class="form-label portal-label mb-1">Coach Characteristics</label>
+                      <div class="d-flex flex-wrap gap-2 mt-1">
+                        <div class="form-check form-check-inline m-0">
+                          <input class="form-check-input filter-coach-attr" type="checkbox" id="chk-coach-ac" value="AC">
+                          <label class="form-check-label small" for="chk-coach-ac">Air Conditioned</label>
+                        </div>
+                        <div class="form-check form-check-inline m-0">
+                          <input class="form-check-input filter-coach-attr" type="checkbox" id="chk-coach-hybrid" value="Yes">
+                          <label class="form-check-label small" for="chk-coach-hybrid">Hybrid Layout</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Operational Movements Filters -->
+            <div class="accordion-item border-0 mb-2 d-none" id="accordionMovementsGroup">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMovementFilters">
+                  Operational Movements Filters
+                </button>
+              </h3>
+              <div id="collapseMovementFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
+                <div class="accordion-body p-2 border-top">
+                  <div class="row g-2">
+                    <div class="col-12 col-md-4">
+                      <label class="form-label portal-label">Movement Type</label>
+                      <select class="form-select portal-input" id="movementTypeSelect">
+                        <option value="all">All Movements</option>
+                        <option value="Passing">Passing Trains</option>
+                        <option value="Originating">Originating Trains</option>
+                        <option value="Terminating">Terminating Trains</option>
+                        <option value="Crossing">Crossings (X)</option>
+                        <option value="Overtake">Overtakes (O)</option>
+                      </select>
+                    </div>
+                    <div class="col-12 col-md-4">
+                      <label class="form-label portal-label">Platform</label>
+                      <input class="form-control portal-input" type="number" id="movementPlatformFilter" />
+                    </div>
+                    <div class="col-12 col-md-4">
+                      <label class="form-label portal-label">Movement Status</label>
+                      <input class="form-control portal-input" id="movementStatusFilter" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div class="d-flex gap-1">
+              <button class="btn btn-primary" id="btnRunQuery" type="submit">Run Search Query</button>
+              <button class="btn btn-outline-secondary" id="btnClearForm" type="button">Clear Filters</button>
+              <button class="btn btn-outline-secondary" id="btnResetAll" type="button">Reset All</button>
+            </div>
+            <div class="d-flex gap-1">
+              <button class="btn btn-outline-primary" id="btnSaveSearch" type="button">Save Search parameters</button>
+            </div>
+          </div>
+        </form>
+      </fieldset>
+
+      <!-- Saved & Recent Searches widgets -->
+      <section class="panel-block mb-3">
+        <div class="row g-3">
+          <div class="col-12 col-md-6">
+            <h2 class="panel-title mb-2">Saved Searches</h2>
+            <div id="savedSearchesContainer">
+              <p class="small text-muted mb-0">No saved searches yet.</p>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <h2 class="panel-title mb-2">Search History</h2>
+            <div id="searchHistoryContainer" class="small">
+              <p class="text-muted mb-0">Your recent searches will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results Board Split Columns -->
+      <div class="row g-3">
+        <!-- Results Grid Table -->
+        <div class="col-12 col-xl-9">
+          <div class="panel-block">
+            <!-- Results Summary Card -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2 pb-2 border-bottom">
+              <div>
+                <h2 class="h5 mb-0" id="resultsTitle">Search Results Table</h2>
+                <div class="small text-muted" id="resultsMeta">0 matches found | Query execution: 0.00 sec</div>
+              </div>
+              <div class="d-flex gap-1">
+                <button class="btn btn-outline-secondary btn-sm" id="exportCsvBtn" type="button">Export CSV</button>
+                <button class="btn btn-outline-secondary btn-sm" id="printResultsBtn" type="button">Print Results</button>
+              </div>
+            </div>
+
+            <!-- Table content container -->
+            <div class="table-responsive" style="max-height: 40rem;" id="resultsTableContainer">
+              <!-- Dynamically rendered table based on category -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar / Analytics Grid -->
+        <div class="col-12 col-xl-3">
+          <aside class="sidebar-stack">
+            <!-- Analytics panel -->
+            <div class="panel-block">
+              <h2 class="panel-title mb-2">Search results analytics</h2>
+              <div class="small" id="analyticsList">
+                <div class="text-muted py-3 text-center">Run a search query to calculate analytics stats.</div>
+              </div>
+            </div>
+
+            <!-- Quick Navigation stack links -->
+            <div class="panel-block mt-3">
+              <h2 class="panel-title mb-2">Related Information</h2>
+              <div class="list-stack">
+                <a class="tool-card text-start py-2" href="index.html">Home page Dashboard</a>
+                <a class="tool-card text-start py-2" href="search.html">Basic Train Search</a>
+                <a class="tool-card text-start py-2" href="trains-between.html">Trains Between Stations</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mt-5">
+    <div class="container-fluid portal-shell py-4">
+      <div class="footer-bottom mt-2 pt-3 d-flex flex-wrap justify-content-between gap-2">
+        <span>© 2026 MRRTS Rail Information Portal</span>
+        <span>Fast-loading, accessible, responsive railway information portal</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhyTEbN1n6b+N63p0OJwXn4" crossorigin="anonymous"></script>
+  <script type="module">
+    import { initAdvancedSearchPage } from './advanced-search-page.js';
+    initAdvancedSearchPage();
+  </script>
+</body>
+</html>

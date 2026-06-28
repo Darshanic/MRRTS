@@ -1,0 +1,42 @@
+| No. | Page                        | Prompt Needed?  |
+| --- | --------------------------- | --------------  |
+
+| 18  | Railway Map                 | ✅              |
+| 19  | Timeline                    | ✅              |
+| 20  | Gallery                     | ✅              |
+| 21  | Photos                      | ✅              |
+| 22  | Railfan Page                | ✅              |
+| 23  | News                        | ✅              |
+| 24  | Forum                       | ✅              |
+| 25  | Travel Tips                 | ✅              |
+| 26  | PNR Lookup                  | ✅              |
+| 29  | Route Statistics            | ✅              |
+| 30  | User Profile                | ✅              |
+| 31  | Train Comparison            | ✅              |
+| 32  | Station Comparison          | ✅              |
+| 33  | Favorite Trains             | ✅              |
+| 34  | Notifications               | ✅              |
+| 35  | Dashboard                   | ✅              |
+| 36  | Admin Panel                 | ✅              |
+
+
+GS - General [un-reserved]
+LOMG - Loco + Train Manager + General
+S - Non A/C Sleeper
+LOMS - Loco + Train Manager + Non A/C Sleeper
+D - 2nd Seating [Non A/C Chaircar]
+LOMD - Loco + Train Manager + 2nd Seating [Non A/C Chaircar]
+C - A/C Chaircar
+LOMC - Loco + Train Manager + A/C Chaircar
+E - Executive AC Chaircar
+B - 3 tier A/C Sleeper
+A - 2 tier A/C Sleeper
+H - 1st A/C Sleeper
+LOMB - Loco + Train Manager + 3 tier A/C Sleeper
+HA - 1st A/C Sleeper + 2 tier A/C Sleeper
+AB - 2 tier A/C Sleeper + 3 tier A/C Sleeper
+M - 3 tier AC Economy Sleeper
+BM - 3 tier A/C Sleeper + 3 tier AC Economy Sleeper
+BC - 3 tier A/C Sleeper + A/C Chaircar
+EC - Executive AC Chaircar + A/C Chaircar
+DS - 2nd Seating [Non A/C Chaircar] + Non A/C Sleeper

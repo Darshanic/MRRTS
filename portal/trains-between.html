@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <script>
+    (function() {
+      const theme = localStorage.getItem('mrrts-theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('themeToggle');
+        if (toggle) {
+          toggle.textContent = theme === 'light' ? '🌙' : '☀️';
+          toggle.addEventListener('click', () => {
+            setTimeout(() => {
+              const nextTheme = document.documentElement.getAttribute('data-bs-theme') || 'light';
+              localStorage.setItem('mrrts-theme', nextTheme);
+              toggle.textContent = nextTheme === 'light' ? '🌙' : '☀️';
+            }, 50);
+          });
+        }
+      });
+    })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Search trains operating between two stations in the MRRTS Rail Information Portal." />
+  <meta name="theme-color" content="#1241ad" />
+  <title>MRRTS Rail Information Portal - Trains Between Stations</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="search.css" />
+  <link rel="stylesheet" href="trains-between.css" />
+</head>
+<body class="search-page between-page">
+  <a class="visually-hidden-focusable skip-link" href="#betweenMain">Skip to content</a>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-xl navbar-dark portal-nav" aria-label="Primary navigation">
+      <div class="container-fluid portal-shell">
+        <a class="navbar-brand brand-mark" href="index.html" aria-label="MRRTS Rail Information Portal home">
+          <span class="brand-badge" aria-hidden="true">🚆</span>
+          <span class="brand-copy">
+            <span class="brand-title">MRRTS</span>
+            <span class="brand-subtitle">Rail Information Portal</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="primaryNav">
+          <ul class="navbar-nav me-auto mb-2 mb-xl-0 portal-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="search.html">Search Trains</a></li>
+            <li class="nav-item"><a class="nav-link active" href="trains-between.html" aria-current="page">Trains Between Stations</a></li>
+            <li class="nav-item"><a class="nav-link" href="advanced-search.html">Advanced Search</a></li>
+          </ul>
+          <div class="d-flex flex-wrap align-items-center gap-2 portal-toolbar">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button" aria-label="Toggle light and dark themes">🌙</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="betweenMain">
+    <section class="portal-shell py-3 py-lg-4">
+      <nav aria-label="breadcrumb" class="mb-2">
+        <ol class="breadcrumb portal-breadcrumb mb-0">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Trains Between Stations</li>
+        </ol>
+      </nav>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-3">
+        <div>
+          <p class="eyebrow mb-2">Route comparison</p>
+          <h1 class="page-title mb-2">Trains Between Stations</h1>
+          <p class="page-subtitle mb-0">Find all trains operating between any two stations, compare schedules, journey durations, train categories, and plan your journey efficiently.</p>
+        </div>
+        <span class="portal-pill">Home → Trains Between Stations</span>
+      </div>
+
+      <section class="panel-block search-panel mb-3 route-search-panel">
+        <div class="panel-title-row mb-2">
+          <div>
+            <h2 class="panel-title mb-1">Route Search</h2>
+            <p class="portal-muted mb-0">Choose origin, destination, and filters to compare all trains on the selected corridor.</p>
+          </div>
+          <span class="portal-pill">Compact comparison mode</span>
+        </div>
+
+        <form id="betweenSearchForm" class="search-form" novalidate>
+          <div class="row g-2 g-md-3 align-items-end">
+            <div class="col-12 col-md-5 col-xl-4">
+              <label class="form-label portal-label" for="fromStationInput">From Station</label>
+              <input class="form-control portal-input" id="fromStationInput" list="fromStationSuggestions" placeholder="Station code or name" autocomplete="off" />
+              <datalist id="fromStationSuggestions"></datalist>
+            </div>
+            <div class="col-12 col-md-2 col-xl-1 d-grid">
+              <button class="btn btn-outline-secondary swap-btn" type="button" id="swapStationsBtn" aria-label="Swap origin and destination">⇄</button>
+            </div>
+            <div class="col-12 col-md-5 col-xl-4">
+              <label class="form-label portal-label" for="toStationInput">To Station</label>
+              <input class="form-control portal-input" id="toStationInput" list="toStationSuggestions" placeholder="Station code or name" autocomplete="off" />
+              <datalist id="toStationSuggestions"></datalist>
+            </div>
+            <div class="col-12 col-md-4 col-xl-3">
+              <label class="form-label portal-label" for="journeyDateInput">Journey Date</label>
+              <input class="form-control portal-input" id="journeyDateInput" type="date" />
+              <div class="d-flex gap-2 mt-2">
+                <button class="btn btn-outline-secondary btn-sm" type="button" id="dateTodayBtn">Today</button>
+                <button class="btn btn-outline-secondary btn-sm" type="button" id="dateTomorrowBtn">Tomorrow</button>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 col-xl-3 dropdown" id="runningDaysDropdownWrap">
+              <label class="form-label portal-label" for="runningDaysSelectBtn">Running Days</label>
+              <button class="btn btn-outline-secondary w-100 text-start dropdown-toggle portal-input py-2" type="button" id="runningDaysSelectBtn" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" style="font-size:0.875rem;">
+                All Days
+              </button>
+              <ul class="dropdown-menu w-100 p-2" aria-labelledby="runningDaysSelectBtn" id="runningDaysMenu">
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Monday" id="day_Mon" checked>
+                    <label class="form-check-label" for="day_Mon">Monday</label>
+                  </div>
+                </li>
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Tuesday" id="day_Tue" checked>
+                    <label class="form-check-label" for="day_Tue">Tuesday</label>
+                  </div>
+                </li>
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Wednesday" id="day_Wed" checked>
+                    <label class="form-check-label" for="day_Wed">Wednesday</label>
+                  </div>
+                </li>
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Thursday" id="day_Thu" checked>
+                    <label class="form-check-label" for="day_Thu">Thursday</label>
+                  </div>
+                </li>
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Friday" id="day_Fri" checked>
+                    <label class="form-check-label" for="day_Fri">Friday</label>
+                  </div>
+                </li>
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Saturday" id="day_Sat" checked>
+                    <label class="form-check-label" for="day_Sat">Saturday</label>
+                  </div>
+                </li>
+                <li>
+                  <div class="form-check py-1">
+                    <input class="form-check-input running-day-checkbox" type="checkbox" value="Sunday" id="day_Sun" checked>
+                    <label class="form-check-label" for="day_Sun">Sunday</label>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="col-12 col-md-4 col-xl-3">
+              <label class="form-label portal-label" for="categorySelect">Train Category</label>
+              <select class="form-select portal-input" id="categorySelect">
+                <option value="">All Categories</option>
+                <option value="Express / Mail">Express / Mail</option>
+                <option value="Superfast">Superfast</option>
+                <option value="Rajdhani">Rajdhani</option>
+                <option value="Shatabdi">Shatabdi</option>
+                <option value="Duronto">Duronto</option>
+                <option value="Passenger">Passenger</option>
+                <option value="MEMU">MEMU</option>
+                <option value="EMU">EMU</option>
+                <option value="Garib Rath">Garib Rath</option>
+                <option value="Special Trains">Special Trains</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="search-controls mt-3 pt-2">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <button type="submit" class="btn btn-primary portal-primary-btn search-submit-btn" id="searchBtn">Search Trains</button>
+              <button type="button" class="btn btn-outline-secondary" id="resetBtn">Reset</button>
+              <button type="button" class="btn btn-outline-secondary" id="advancedToggleBtn">Advanced Filters</button>
+            </div>
+          </div>
+
+          <div class="collapse mt-3" id="advancedFilters">
+            <div class="advanced-panel">
+              <div class="row g-3">
+                <div class="col-12 col-md-6 col-xl-3">
+                  <label class="form-label portal-label">Departure Time</label>
+                  <div class="d-flex gap-2">
+                    <input class="form-control portal-input" id="depStart" type="time" aria-label="Earliest departure" />
+                    <input class="form-control portal-input" id="depEnd" type="time" aria-label="Latest departure" />
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-xl-3">
+                  <label class="form-label portal-label">Arrival Time</label>
+                  <div class="d-flex gap-2">
+                    <input class="form-control portal-input" id="arrStart" type="time" aria-label="Earliest arrival" />
+                    <input class="form-control portal-input" id="arrEnd" type="time" aria-label="Latest arrival" />
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-xl-3">
+                  <label class="form-label portal-label">Journey Duration</label>
+                  <div class="d-flex gap-2">
+                    <input class="form-control portal-input" id="journeyMin" type="number" min="0" step="1" placeholder="Min" />
+                    <input class="form-control portal-input" id="journeyMax" type="number" min="0" step="1" placeholder="Max" />
+                  </div>
+                </div>
+                <div class="col-12 col-md-6 col-xl-3">
+                  <label class="form-label portal-label">Distance</label>
+                  <div class="d-flex gap-2">
+                    <input class="form-control portal-input" id="distanceMin" type="number" min="0" step="1" placeholder="Min" />
+                    <input class="form-control portal-input" id="distanceMax" type="number" min="0" step="1" placeholder="Max" />
+                  </div>
+                </div>
+                <div class="col-12 col-md-4 col-xl-2">
+                  <label class="form-label portal-label" for="maxStops">Maximum Stops</label>
+                  <input class="form-control portal-input" id="maxStops" type="number" min="0" step="1" placeholder="Any" />
+                </div>
+                <div class="col-12 col-md-4 col-xl-3">
+                  <label class="form-label portal-label" for="zoneInput">Railway Zone</label>
+                  <input class="form-control portal-input" id="zoneInput" list="zoneSuggestions" placeholder="Supported railway zone" autocomplete="off" />
+                  <datalist id="zoneSuggestions"></datalist>
+                </div>
+                <div class="col-12 col-md-8 col-xl-5">
+                  <label class="form-label portal-label">Sort Results</label>
+                  <div class="row g-2">
+                    <div class="col-8">
+                      <select class="form-select portal-input" id="sortBy">
+                        <option value="departure">Departure Time</option>
+                        <option value="arrival">Arrival Time</option>
+                        <option value="journeyMinutes">Journey Duration</option>
+                        <option value="distanceKm">Distance</option>
+                        <option value="trainNo">Train Number</option>
+                        <option value="trainName">Train Name</option>
+                        <option value="averageSpeed">Average Speed</option>
+                      </select>
+                    </div>
+                    <div class="col-4">
+                      <select class="form-select portal-input" id="sortDirection">
+                        <option value="asc">Ascending</option>
+                        <option value="desc">Descending</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="search-summary" id="searchSummary" aria-live="polite"></section>
+
+      <section class="row g-3 align-items-start">
+        <div class="col-12">
+          <div class="analytics-grid mb-3" id="analyticsCards"></div>
+
+          <div class="panel-block mb-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <div>
+              <div class="results-count" id="resultsCount">Ready to search</div>
+              <div class="portal-muted small" id="resultsMeta">Use the route filters above to find trains between the chosen stations.</div>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-outline-secondary" type="button" id="exportCsvBtn">Export CSV</button>
+              <button class="btn btn-outline-secondary" type="button" id="printBtn">Print</button>
+            </div>
+          </div>
+
+          <div class="table-responsive results-table-wrap panel-block p-0">
+            <table class="table table-sm table-hover align-middle results-table mb-0">
+              <thead>
+                <tr>
+                  <th>Train No</th>
+                  <th>Train Name</th>
+                  <th>Type</th>
+                  <th class="text-center">Departure</th>
+                  <th class="text-center">Arrival</th>
+                  <th class="text-end">Duration</th>
+                  <th class="text-end">Distance</th>
+                  <th class="text-end">Stops</th>
+                  <th class="text-end">Avg Speed</th>
+                  <th>Running Days</th>
+                </tr>
+              </thead>
+              <tbody id="resultsTableBody"></tbody>
+            </table>
+          </div>
+
+          <div class="panel-block mt-3" id="paginationWrap">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <div class="portal-muted small" id="paginationSummary"></div>
+              <nav aria-label="Search results pagination">
+                <ul class="pagination pagination-sm mb-0" id="paginationList"></ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div class="offcanvas offcanvas-start search-filters-offcanvas" tabindex="-1" id="searchFiltersCanvas" aria-labelledby="searchFiltersCanvasLabel">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title fs-5" id="searchFiltersCanvasLabel">Route Filters</h2>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="panel-block">
+        <div class="stack-list" id="mobileSearchPanel"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhyTEbN1n6b+N63p0OJwXn4" crossorigin="anonymous"></script>
+  <script type="module">
+    import { initTrainsBetweenPage } from './trains-between-page.js';
+    initTrainsBetweenPage();
+  </script>
+</body>
+</html>

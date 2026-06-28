@@ -1,16 +1,12 @@
 {
-  "name": "mrrts-timetable-app",
+  "name": "mrrts-portal",
   "version": "1.0.0",
-  "description": "MRRTS (Mandya Rapid Rail Transit System) Timetable Web Application",
+  "description": "MRRTS Rail Information Portal",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node server.js"
   },
-  "keywords": ["rail", "timetable", "trains", "MRRTS"],
-  "author": "MRRTS",
-  "license": "MIT",
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^4.19.2"
   }
 }

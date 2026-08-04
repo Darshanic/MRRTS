@@ -2,10 +2,39 @@ import { stations, trainTypes, trainTypeBadge, trainTypeShort, weekdays, zones, 
 import { escapeHtml, highlightMatch, normalizeStationQuery, stationLabel } from './utils.js';
 import { StationAutocomplete } from './station-service.js';
 
+// Pre-built index mappings for O(1) searches
+const stationLookupByCode = new Map(stations.map(s => [normalize(s.code), s]));
+const stationLookupByName = new Map(stations.map(s => [normalize(s.name), s]));
+const trainLookupByNo = new Map(trains.map(t => [normalize(t.trainNo), t]));
+
+// Pre-calculate stops mapping on each train object
+trains.forEach(t => {
+  t.routeStationsSet = new Set((t.routeStations || []).map(normalize));
+  t.stopIndicesMap = new Map((t.stops || []).map((stop, idx) => [normalize(stop.code), idx]));
+});
+
+// Cache for station queries to prevent linear lookup scans
+const stationCache = new Map();
+function getStationCached(query) {
+  const raw = normalize(query);
+  if (!raw) return null;
+  if (stationCache.has(raw)) return stationCache.get(raw);
+  
+  let found = stationLookupByCode.get(raw);
+  if (!found) {
+    found = stationLookupByName.get(raw);
+  }
+  if (!found) {
+    found = stations.find(s => normalize(s.code) === raw || normalize(s.name) === raw || normalize(stationLabel(s)) === raw) || null;
+  }
+  stationCache.set(raw, found);
+  return found;
+}
+
 const state = {
   mode: 'number',
   page: 1,
-  perPage: 8,
+  perPage: 20,
   results: [],
   filtered: [],
   loading: false,
@@ -20,9 +49,11 @@ function loadRecent() {
 
 function saveRecent(items) {}
 
-function renderSuggestions() {
   const zoneSuggestions = document.getElementById('zoneSuggestions');
-  if (zoneSuggestions) zoneSuggestions.innerHTML = zones.map(zone => `<option value="${escapeHtml(zone)}"></option>`).join('');
+  if (zoneSuggestions) {
+    const divs = [...new Set(stations.map(s => s.division).filter(Boolean))];
+    zoneSuggestions.innerHTML = divs.map(d => `<option value="${escapeHtml(d)}"></option>`).join('');
+  }
   const numSuggestions = document.getElementById('trainNumberSuggestions');
   if (numSuggestions) numSuggestions.innerHTML = '';
   const nameSuggestions = document.getElementById('trainNameSuggestions');
@@ -93,7 +124,7 @@ function renderQuickFilters() {
     'All Rajdhani',
     'All Superfast',
     'Daily Services',
-    'South Western Zone',
+    'Southern Division',
   ].map(label => `<button type="button" class="quick-filter-card text-start" data-quick-filter="${escapeHtml(label)}">${escapeHtml(label)}</button>`).join('');
 }
 
@@ -120,7 +151,8 @@ function readFilters() {
     origin: document.getElementById('originStationInput').value.trim(),
     destination: document.getElementById('destinationStationInput').value.trim(),
     station: document.getElementById('stationSearchInput').value.trim(),
-    route: document.getElementById('routeKeywordInput').value.trim(),
+    route: '',
+    line: document.getElementById('lineQueryInput') ? document.getElementById('lineQueryInput').value.trim() : '',
     zone: document.getElementById('zoneInput').value.trim(),
     types: readTypes(),
     days: readDays(),
@@ -141,19 +173,21 @@ function readFilters() {
 
 function matchesStation(train, stationValue) {
   if (!stationValue) return true;
-  const station = normalizeStationQuery(stationValue, stations, normalize);
+  const station = getStationCached(stationValue);
   if (!station) return false;
-  return train.routeStations.includes(normalize(station.code)) || train.routeStations.includes(normalize(station.name));
+  return train.routeStationsSet.has(normalize(station.code));
 }
 
 function matchesBetweenStations(train, originValue, destinationValue) {
   if (originValue && destinationValue) {
-    const origin = normalizeStationQuery(originValue, stations, normalize);
-    const destination = normalizeStationQuery(destinationValue, stations, normalize);
+    const origin = getStationCached(originValue);
+    const destination = getStationCached(destinationValue);
     if (!origin || !destination) return false;
     if (origin.code === destination.code) return false;
-    const originIndex = train.stops.findIndex(stop => normalize(stop.code) === normalize(origin.code) || normalize(stop.name) === normalize(origin.name));
-    const destinationIndex = train.stops.findIndex(stop => normalize(stop.code) === normalize(destination.code) || normalize(stop.name) === normalize(destination.name));
+    const originCode = normalize(origin.code);
+    const destCode = normalize(destination.code);
+    const originIndex = train.stopIndicesMap.get(originCode) ?? -1;
+    const destinationIndex = train.stopIndicesMap.get(destCode) ?? -1;
     return originIndex >= 0 && destinationIndex > originIndex;
   }
   return true;
@@ -176,7 +210,6 @@ function compareValue(train, key) {
 function filterTrains(filters) {
   const numberQuery = filters.number.replace(/\D/g, '');
   const nameQuery = normalize(filters.name);
-  const routeQuery = normalize(filters.route);
   const allowedZones = filters.advancedZones.length ? filters.advancedZones : (filters.zone ? [filters.zone] : []);
 
   return trains.filter(train => {
@@ -186,10 +219,15 @@ function filterTrains(filters) {
     }
     if (filters.mode === 'name' && nameQuery && !normalize(train.trainName).includes(nameQuery)) return false;
     if (filters.mode === 'station' && !matchesStation(train, filters.station)) return false;
-    if (filters.mode === 'route' && routeQuery && !normalize(`${train.route} ${train.origin} ${train.destination}`).includes(routeQuery)) return false;
     if (filters.mode === 'between' && !matchesBetweenStations(train, filters.origin, filters.destination)) return false;
 
-    if (allowedZones.length && !allowedZones.some(zone => normalize(zone) === normalize(train.zone))) return false;
+    if (allowedZones.length) {
+      const trainDivs = [...new Set(train.stops.map(s => {
+        const stn = stationLookupByCode.get(normalize(s.code));
+        return stn ? stn.division : '';
+      }).filter(Boolean))];
+      if (!allowedZones.some(zone => trainDivs.some(td => normalize(td).includes(normalize(zone))))) return false;
+    }
     if (filters.types.length && !filters.types.includes(train.type)) return false;
     if (filters.days.length && !filters.days.some(day => train.runningDays.includes(day))) return false;
 
@@ -240,6 +278,14 @@ function buildRow(train, index, filters) {
   const typeClass = trainTypeBadge[train.type] || 'badge-mail';
   const rowId = `detail-${train.trainNo}-${index}`;
   const nameQuery = filters.name || filters.route || '';
+  
+  const originStn = stationLookupByCode.get(normalize(train.stops[0]?.code));
+  const originDiv = originStn ? originStn.division : 'Northern Division';
+  const divTransitions = [...new Set(train.stops.map(s => {
+    const stn = stationLookupByCode.get(normalize(s.code));
+    return stn ? stn.division : '';
+  }).filter(Boolean))];
+
   return `
     <tr class="result-row" data-train-no="${escapeHtml(train.trainNo)}">
       <td><a class="train-link" href="train-details.html?train=${escapeHtml(train.trainNo)}">${escapeHtml(train.trainNo)}</a></td>
@@ -262,7 +308,7 @@ function buildRow(train, index, filters) {
             <div>
               <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
                 <span class="train-type-pill ${typeClass}">${escapeHtml(train.type)}</span>
-                <span class="portal-pill">${escapeHtml(train.zone)}</span>
+                <span class="portal-pill">${escapeHtml(originDiv)}</span>
                 <span class="portal-pill">${escapeHtml(train.status)}</span>
               </div>
               <h3 class="h5 mb-1">${escapeHtml(train.trainName)}</h3>
@@ -281,7 +327,7 @@ function buildRow(train, index, filters) {
               <div class="panel-block h-100">
                 <div class="panel-title-row"><h4 class="panel-title">Route Summary</h4></div>
                 <p class="mb-2">${escapeHtml(train.route)}</p>
-                <div class="d-flex flex-wrap gap-2">${train.zoneTransitions.map(zone => `<span class="portal-pill">${escapeHtml(zone)}</span>`).join('')}</div>
+                <div class="d-flex flex-wrap gap-2">${divTransitions.map(div => `<span class="portal-pill">${escapeHtml(div)}</span>`).join('')}</div>
               </div>
             </div>
             <div class="col-12 col-lg-6">
@@ -319,7 +365,7 @@ function buildRow(train, index, filters) {
               <div class="panel-block h-100">
                 <div class="panel-title-row"><h4 class="panel-title">Important Halts</h4></div>
                 <ul class="mb-3">${train.importantHalts.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
-                <div class="small portal-muted"><strong>Railway Zone Transitions:</strong> ${escapeHtml(train.zoneTransitions.join(' → '))}</div>
+                <div class="small portal-muted"><strong>Railway Division Transitions:</strong> ${escapeHtml(divTransitions.join(' → '))}</div>
               </div>
             </div>
           </div>
@@ -471,6 +517,83 @@ function runSearch(pushHistory = true) {
   const filters = readFilters();
   state.filters = filters;
 
+  const tableHead = document.querySelector('.results-table thead');
+
+  if (filters.mode === 'line') {
+    if (tableHead) {
+      tableHead.innerHTML = `
+        <tr>
+          <th>Line Code</th>
+          <th>Line Name</th>
+          <th>Origin</th>
+          <th>Destination</th>
+          <th class="text-end">Stations</th>
+          <th class="text-end">Distance</th>
+          <th>Gauge</th>
+          <th>Status</th>
+        </tr>
+      `;
+    }
+    
+    state.loading = true;
+    disableControls(true);
+    showLoading();
+
+    const query = filters.line || '';
+    fetch(`/lines/search?q=${encodeURIComponent(query)}`)
+      .then(res => {
+        if (!res.ok) throw new Error("Search request failed");
+        return res.json();
+      })
+      .then(lines => {
+        state.results = lines;
+        state.filtered = lines;
+        state.page = 1;
+        state.loading = false;
+        disableControls(false);
+        renderLineResults(lines);
+      })
+      .catch(err => {
+        console.error("Failed to search lines:", err);
+        state.loading = false;
+        disableControls(false);
+        const body = document.getElementById('resultsTableBody');
+        if (body) {
+          body.innerHTML = `
+            <tr>
+              <td colspan="12">
+                <div class="empty-state p-4 text-center">
+                  <h4 class="mb-2 text-danger">Search failed</h4>
+                  <p class="portal-muted">Could not connect to the backend server to fetch railway lines.</p>
+                </div>
+              </td>
+            </tr>
+          `;
+        }
+      });
+    return;
+  }
+
+  // Restore train headers
+  if (tableHead) {
+    tableHead.innerHTML = `
+      <tr>
+        <th>Train No</th>
+        <th>Train Name</th>
+        <th>Train Type</th>
+        <th>Origin</th>
+        <th>Destination</th>
+        <th class="text-center">Departure</th>
+        <th class="text-center">Arrival</th>
+        <th class="text-end">Journey Time</th>
+        <th class="text-end">Distance</th>
+        <th class="text-end">Stops</th>
+        <th class="text-end">Average Speed</th>
+        <th>Running Days</th>
+      </tr>
+    `;
+  }
+
   if (filters.mode === 'between' && filters.origin && filters.destination && normalize(filters.origin) === normalize(filters.destination)) {
     document.getElementById('resultsCount').textContent = 'Origin and destination must differ';
     document.getElementById('resultsMeta').textContent = 'Choose two different stations before searching.';
@@ -485,7 +608,13 @@ function runSearch(pushHistory = true) {
 
   state.loading = true;
   disableControls(true);
-  showLoading();
+
+  // Setup a deferred loading indicator: only show skeleton if query takes > 150ms
+  const loadingTimer = setTimeout(() => {
+    if (state.loading) {
+      showLoading();
+    }
+  }, 150);
 
   const run = () => {
     let matches = filterTrains(filters);
@@ -496,6 +625,8 @@ function runSearch(pushHistory = true) {
       if (typeof a === 'string') return a.localeCompare(b) * dir;
       return (a - b) * dir;
     });
+
+    clearTimeout(loadingTimer);
     state.results = matches;
     state.filtered = matches;
     state.page = 1;
@@ -505,7 +636,73 @@ function runSearch(pushHistory = true) {
     if (pushHistory) updateRecent(filters, matches);
   };
 
-  setTimeout(run, 180);
+  // Run the search query immediately inside animation frame
+  requestAnimationFrame(run);
+}
+
+function renderLineResults(results) {
+  const total = results.length;
+  const pages = Math.max(1, Math.ceil(total / state.perPage));
+  if (state.page > pages) state.page = pages;
+  const start = (state.page - 1) * state.perPage;
+  const pageItems = results.slice(start, start + state.perPage);
+
+  document.getElementById('resultsCount').textContent = `${total} line${total === 1 ? '' : 's'} found`;
+  document.getElementById('resultsMeta').textContent = total ? 'Click a line code or name to open Line Details.' : 'No matching records were found.';
+  document.getElementById('paginationSummary').textContent = total ? `Showing ${Math.min(start + 1, total)} to ${Math.min(start + state.perPage, total)} of ${total}` : 'No results to paginate';
+
+  const body = document.getElementById('resultsTableBody');
+  if (!body) return;
+
+  if (!total) {
+    body.innerHTML = `
+      <tr>
+        <td colspan="8">
+          <div class="empty-state p-4 text-center">
+            <div class="empty-illustration fs-1 mb-2">🚆</div>
+            <h4 class="mb-2">No railway lines found.</h4>
+            <p class="portal-muted mb-4">No lines in the database match your search query.</p>
+          </div>
+        </td>
+      </tr>
+    `;
+    renderPagination(1, 1);
+    return;
+  }
+
+  body.innerHTML = pageItems.map((line, index) => {
+    return `
+      <tr class="result-row" style="cursor: pointer;" onclick="window.location.href='line-details.html?line=${line.line_code}'">
+        <td><code>${escapeHtml(line.line_code)}</code></td>
+        <td><strong>${escapeHtml(line.line_name)}</strong></td>
+        <td>${escapeHtml(line.origin_station_code)}</td>
+        <td>${escapeHtml(line.destination_station_code)}</td>
+        <td class="text-end">${line.total_stations}</td>
+        <td class="text-end">${line.total_distance.toFixed(1)} km</td>
+        <td><span class="badge text-bg-secondary font-size-11">${escapeHtml(line.gauge)}</span></td>
+        <td><span class="badge ${line.status === 'Active' ? 'bg-success' : 'bg-warning text-dark'}">${escapeHtml(line.status)}</span></td>
+      </tr>
+    `;
+  }).join('');
+
+  renderLinePagination(state.page, pages);
+}
+
+function renderLinePagination(page, totalPages) {
+  if (totalPages <= 1) {
+    document.getElementById('paginationList').innerHTML = '';
+    return;
+  }
+  const pages = [];
+  const push = (label, target, disabled = false, active = false) => pages.push(`<li class="page-item ${disabled ? 'disabled' : ''} ${active ? 'active' : ''}"><button class="page-link" type="button" data-line-page="${target}" ${disabled ? 'disabled' : ''}>${label}</button></li>`);
+  push('«', Math.max(1, page - 1), page === 1);
+  for (let i = 1; i <= totalPages; i += 1) push(String(i), i, false, i === page);
+  push('»', Math.min(totalPages, page + 1), page === totalPages);
+  document.getElementById('paginationList').innerHTML = pages.join('');
+  document.querySelectorAll('[data-line-page]').forEach(button => button.addEventListener('click', () => {
+    state.page = Number(button.dataset.linePage);
+    renderLineResults(state.filtered);
+  }));
 }
 
 function resetFilters() {
@@ -583,7 +780,7 @@ function bindEvents() {
     if (nameSuggestions) nameSuggestions.innerHTML = matches.map(t => `<option value="${escapeHtml(t.trainName)}">${escapeHtml(t.trainNo)}</option>`).join('');
   });
 
-  ['trainNumberInput', 'trainNameInput', 'originStationInput', 'destinationStationInput', 'stationSearchInput', 'routeKeywordInput', 'zoneInput', 'depStart', 'depEnd', 'arrStart', 'arrEnd', 'journeyMin', 'journeyMax', 'distanceMin', 'distanceMax', 'maxStops'].forEach(id => {
+  ['trainNumberInput', 'trainNameInput', 'originStationInput', 'destinationStationInput', 'stationSearchInput', 'routeKeywordInput', 'lineQueryInput', 'zoneInput', 'depStart', 'depEnd', 'arrStart', 'arrEnd', 'journeyMin', 'journeyMax', 'distanceMin', 'distanceMax', 'maxStops'].forEach(id => {
     document.getElementById(id)?.addEventListener('input', debounce(() => runSearch(), 250));
   });
 

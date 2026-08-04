@@ -2,36 +2,28 @@ import { stations, trains } from './data-module.js';
 import { escapeHtml } from './utils.js';
 import { StationAutocomplete } from './station-service.js';
 
-// Static Mock Data for coach types search
-const coachTypesDataset = [
-  { code: 'GS', name: 'General Second Class', category: 'General', reserved: 'Unreserved', hybrid: 'No', AC: 'Non AC' },
-  { code: 'LOMG', name: 'LHB Second Class General', category: 'General', reserved: 'Unreserved', hybrid: 'No', AC: 'Non AC' },
-  { code: 'S', name: 'Sleeper Class', category: 'Sleeper', reserved: 'Reserved', hybrid: 'No', AC: 'Non AC' },
-  { code: 'LOMS', name: 'LHB Sleeper Class', category: 'Sleeper', reserved: 'Reserved', hybrid: 'No', AC: 'Non AC' },
-  { code: 'D', name: 'Second Seating (Chair Car)', category: 'Seating', reserved: 'Reserved', hybrid: 'No', AC: 'Non AC' },
-  { code: 'LOMD', name: 'LHB Second Seating', category: 'Seating', reserved: 'Reserved', hybrid: 'No', AC: 'Non AC' },
-  { code: 'C', name: 'AC Chair Car', category: 'AC Chair Car', reserved: 'Reserved', hybrid: 'No', AC: 'AC' },
-  { code: 'LOMC', name: 'LHB AC Chair Car', category: 'AC Chair Car', reserved: 'Reserved', hybrid: 'No', AC: 'AC' },
-  { code: 'E', name: 'Executive Anubhuti Class', category: 'Executive', reserved: 'Reserved', hybrid: 'Yes', AC: 'AC' },
-  { code: 'B', name: 'AC 3 Tier Sleeper', category: 'AC Sleeper', reserved: 'Reserved', hybrid: 'No', AC: 'AC' },
-  { code: 'A', name: 'AC 2 Tier Sleeper', category: 'AC Sleeper', reserved: 'Reserved', hybrid: 'No', AC: 'AC' },
-  { code: 'H', name: 'AC First Class Sleeper', category: 'AC Sleeper', reserved: 'Reserved', hybrid: 'No', AC: 'AC' },
-  { code: 'LOMB', name: 'LHB AC 3 Tier Sleeper', category: 'AC Sleeper', reserved: 'Reserved', hybrid: 'No', AC: 'AC' },
-  { code: 'HA', name: 'First Class & AC 2 Tier Hybrid', category: 'Hybrid', reserved: 'Reserved', hybrid: 'Yes', AC: 'AC' },
-  { code: 'AB', name: 'AC 2 & 3 Tier Hybrid', category: 'Hybrid', reserved: 'Reserved', hybrid: 'Yes', AC: 'AC' }
-];
+// Pre-built index mappings for O(1) searches
+const stationLookupByCode = new Map(stations.map(s => [s.code.toLowerCase(), s]));
+const stationLookupByName = new Map(stations.map(s => [s.name.toLowerCase(), s]));
+
+function getStationCached(query) {
+  const raw = query.toLowerCase().trim();
+  if (!raw) return null;
+  let found = stationLookupByCode.get(raw);
+  if (!found) {
+    found = stationLookupByName.get(raw);
+  }
+  return found;
+}
 
 export function initAdvancedSearchPage() {
-  let activeTab = 'trains'; // trains, stations, routes, coaches, movements
+  let activeTab = 'trains'; // trains, stations
   let expandedRows = new Set();
-
-  // Populate Coach Type Filter select dropdown options
-  const coachFilterSelect = document.getElementById('coachTypeFilter');
-  if (coachFilterSelect) {
-    coachTypesDataset.forEach(c => {
-      coachFilterSelect.innerHTML += `<option value="${c.code}">${c.code} - ${c.name}</option>`;
-    });
-  }
+  
+  // Pagination State
+  let currentPage = 1;
+  const perPage = 20;
+  let currentResults = [];
 
   // Populate Train Category Checkboxes
   const trainCatGrid = document.getElementById('trainCatGrid');
@@ -74,13 +66,6 @@ export function initAdvancedSearchPage() {
         }
       });
 
-      // Matches in coaches
-      coachTypesDataset.forEach(c => {
-        if (c.code.toLowerCase().includes(val) || c.name.toLowerCase().includes(val)) {
-          matches.push({ type: 'coach', text: `Coach: ${c.code} (${c.name})`, value: c.code });
-        }
-      });
-
       if (matches.length === 0) {
         suggestionsBox.classList.add('d-none');
         return;
@@ -107,9 +92,6 @@ export function initAdvancedSearchPage() {
           } else if (type === 'train') {
             switchTab('trains');
             document.getElementById('trainNoFilter').value = value;
-          } else if (type === 'coach') {
-            switchTab('coaches');
-            document.getElementById('coachTypeFilter').value = value;
           }
           runQuery();
         });
@@ -129,7 +111,7 @@ export function initAdvancedSearchPage() {
     activeTab = tabId;
     
     // Deactivate all tab buttons
-    ['trains', 'stations', 'routes', 'coaches', 'movements'].forEach(t => {
+    ['trains', 'stations'].forEach(t => {
       const btn = document.getElementById(`tab${t.charAt(0).toUpperCase() + t.slice(1)}Btn`);
       if (btn) btn.classList.remove('active');
 
@@ -155,9 +137,6 @@ export function initAdvancedSearchPage() {
   // Add click events on Tab buttons
   document.getElementById('tabTrainsBtn')?.addEventListener('click', () => switchTab('trains'));
   document.getElementById('tabStationsBtn')?.addEventListener('click', () => switchTab('stations'));
-  document.getElementById('tabRoutesBtn')?.addEventListener('click', () => switchTab('routes'));
-  document.getElementById('tabCoachesBtn')?.addEventListener('click', () => switchTab('coaches'));
-  document.getElementById('tabMovementsBtn')?.addEventListener('click', () => switchTab('movements'));
 
   // Run Search Engine query
   function runQuery() {
@@ -188,12 +167,6 @@ export function initAdvancedSearchPage() {
       results = trains.filter(t => {
         if (trainNoVal && !t.trainNo.toLowerCase().includes(trainNoVal)) return false;
         if (trainNameVal && !t.trainName.toLowerCase().includes(trainNameVal)) return false;
-        if (originVal && !t.origin.toLowerCase().includes(originVal) && !t.originCode.toLowerCase().includes(originVal)) return false;
-        if (destVal && !t.destination.toLowerCase().includes(destVal) && !t.destinationCode.toLowerCase().includes(destVal)) return false;
-        
-        const dist = t.distanceKm || 139;
-        if (dist < minDistance || dist > maxDistance) return false;
-
         if (checkedCats.size > 0 && !checkedCats.has(t.type)) return false;
         return true;
       });
@@ -207,86 +180,18 @@ export function initAdvancedSearchPage() {
       results = stations.filter(s => {
         if (codeVal && !s.code.toLowerCase().includes(codeVal)) return false;
         if (nameVal && !s.name.toLowerCase().includes(nameVal)) return false;
-        if (stateVal && !s.state.toLowerCase().includes(stateVal)) return false;
-        if (zoneVal && !s.zone.toLowerCase().includes(zoneVal)) return false;
+        if (stateVal && !stateVal.toLowerCase().includes('karnataka')) return false;
+        if (zoneVal && !s.division.toLowerCase().includes(zoneVal)) return false;
         return true;
-      });
-
-    } else if (activeTab === 'routes') {
-      const origVal = getCleanVal('routeOriginFilter');
-      const destVal = getCleanVal('routeDestFilter');
-      const intermediateVal = getCleanVal('routeIntermediateFilter');
-
-      results = [];
-      trains.forEach(t => {
-        if (origVal && !t.origin.toLowerCase().includes(origVal) && !t.originCode.toLowerCase().includes(origVal)) return;
-        if (destVal && !t.destination.toLowerCase().includes(destVal) && !t.destinationCode.toLowerCase().includes(destVal)) return;
-        
-        if (intermediateVal) {
-          const hasStop = t.stops.some(stop => stop.name.toLowerCase().includes(intermediateVal) || stop.code.toLowerCase().includes(intermediateVal));
-          if (!hasStop) return;
-        }
-
-        results.push({
-          origin: t.origin,
-          destination: t.destination,
-          distanceKm: t.distanceKm || 139,
-          states: 'Karnataka',
-          zones: t.stops.map(s => s.zone).filter(Boolean).filter((v, i, self) => self.indexOf(v) === i).join(', ') || 'SWR',
-          stopsCount: t.stops.length
-        });
-      });
-
-    } else if (activeTab === 'coaches') {
-      const coachCodeVal = document.getElementById('coachTypeFilter').value;
-      const acChecked = document.getElementById('chk-coach-ac').checked;
-      const hybridChecked = document.getElementById('chk-coach-hybrid').checked;
-
-      results = coachTypesDataset.filter(c => {
-        if (coachCodeVal !== 'all' && c.code !== coachCodeVal) return false;
-        if (acChecked && c.AC !== 'AC') return false;
-        if (hybridChecked && c.hybrid !== 'Yes') return false;
-        return true;
-      });
-
-    } else if (activeTab === 'movements') {
-      const typeVal = document.getElementById('movementTypeSelect').value;
-      const platformVal = document.getElementById('movementPlatformFilter').value;
-      const statusVal = document.getElementById('movementStatusFilter').value.toLowerCase().trim();
-
-      results = [];
-      // Generate movement records from timetable entries
-      trains.forEach(t => {
-        t.stops.forEach((stop, idx) => {
-          let mvType = 'Passing';
-          if (idx === 0) mvType = 'Originating';
-          else if (idx === t.stops.length - 1) mvType = 'Terminating';
-
-          if (typeVal !== 'all' && typeVal !== mvType) return;
-          
-          const plat = (Number(t.trainNo) % 5) + 1;
-          if (platformVal && String(plat) !== platformVal) return;
-
-          const status = Number(t.trainNo) % 7 === 0 ? 'Delayed' : 'On Time';
-          if (statusVal && !status.toLowerCase().includes(statusVal)) return;
-
-          results.push({
-            type: mvType,
-            trainNo: t.trainNo,
-            trainName: t.trainName,
-            stationName: stop.name,
-            time: stop.arrival === '-' ? stop.departure : stop.arrival,
-            platform: plat,
-            status
-          });
-        });
       });
     }
 
     const endTime = performance.now();
     const duration = ((endTime - startTime) / 1000).toFixed(2);
 
-    renderResultsTable(results, duration);
+    currentPage = 1;
+    currentResults = results;
+    renderResultsTable(duration);
     saveToSearchHistory(activeTab, results.length);
   }
 
@@ -297,7 +202,7 @@ export function initAdvancedSearchPage() {
   });
 
   // Render dynamic results table structure based on activeTab
-  function renderResultsTable(results, duration) {
+  function renderResultsTable(duration) {
     const titleEl = document.getElementById('resultsTitle');
     const metaEl = document.getElementById('resultsMeta');
     const container = document.getElementById('resultsTableContainer');
@@ -305,9 +210,9 @@ export function initAdvancedSearchPage() {
 
     // Update summary count
     titleEl.textContent = `${activeTab.charAt(0).toUpperCase() + activeTab.slice(1)} Results Grid`;
-    metaEl.textContent = `${results.length} matches found | Query execution: ${duration} sec`;
+    metaEl.textContent = `${currentResults.length} matches found | Query execution: ${duration} sec`;
 
-    if (results.length === 0) {
+    if (currentResults.length === 0) {
       container.innerHTML = `
         <div class="empty-state text-center py-5">
           <div class="display-3 text-muted">🔍</div>
@@ -319,10 +224,20 @@ export function initAdvancedSearchPage() {
       return;
     }
 
-    let html = '';
+    renderPaginatedResults();
+    calculateAnalytics(currentResults);
+  }
 
+  function renderPaginatedResults() {
+    const total = currentResults.length;
+    const totalPages = Math.max(1, Math.ceil(total / perPage));
+    if (currentPage > totalPages) currentPage = totalPages;
+    const start = (currentPage - 1) * perPage;
+    const pageItems = currentResults.slice(start, start + perPage);
+
+    let tableHtml = '';
     if (activeTab === 'trains') {
-      html = `
+      tableHtml = `
         <table class="table table-sm table-hover align-middle mb-0">
           <thead class="table-light">
             <tr>
@@ -337,7 +252,7 @@ export function initAdvancedSearchPage() {
             </tr>
           </thead>
           <tbody>
-            ${results.map(t => {
+            ${pageItems.map(t => {
               const isExpanded = expandedRows.has(t.trainNo);
               const mainRow = `
                 <tr class="board-main-row" style="cursor:pointer;" data-id="${escapeHtml(t.trainNo)}">
@@ -363,7 +278,7 @@ export function initAdvancedSearchPage() {
                           <strong>Route Map Outline:</strong> ${escapeHtml(t.origin)} → ${t.stops.slice(1, -1).map(s=>s.name).join(', ')} → ${escapeHtml(t.destination)}
                         </div>
                         <div class="col-12 col-md-6 text-md-end">
-                          <a href="timetable.html?train=${t.trainNo}" class="btn btn-primary btn-sm me-1">View Complete Timetable</a>
+                          <a href="station-details.html?station=${escapeHtml(t.stops[0]?.code)}" class="btn btn-primary btn-sm me-1">Station Info</a>
                           <a href="coach-composition.html?train=${t.trainNo}" class="btn btn-secondary btn-sm">Coach Composition</a>
                         </div>
                       </div>
@@ -375,115 +290,26 @@ export function initAdvancedSearchPage() {
           </tbody>
         </table>
       `;
-
     } else if (activeTab === 'stations') {
-      html = `
+      tableHtml = `
         <table class="table table-sm table-hover align-middle mb-0">
           <thead class="table-light">
             <tr>
               <th scope="col">Station Code</th>
               <th scope="col">Station Name</th>
-              <th scope="col">Zone</th>
               <th scope="col">Division</th>
               <th scope="col">Platforms</th>
               <th scope="col">State</th>
             </tr>
           </thead>
           <tbody>
-            ${results.map(s => `
+            ${pageItems.map(s => `
               <tr class="board-main-row" style="cursor:pointer;" data-id="${escapeHtml(s.code)}">
                 <td><a href="station-details.html?station=${s.code}">${escapeHtml(s.code)}</a></td>
                 <td><strong>${escapeHtml(s.name)}</strong></td>
-                <td>${escapeHtml(s.zone)}</td>
-                <td>Mysuru</td>
-                <td>6</td>
-                <td>${escapeHtml(s.state)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      `;
-
-    } else if (activeTab === 'routes') {
-      html = `
-        <table class="table table-sm table-hover align-middle mb-0">
-          <thead class="table-light">
-            <tr>
-              <th scope="col">Origin</th>
-              <th scope="col">Destination</th>
-              <th scope="col">Distance</th>
-              <th scope="col">States Covered</th>
-              <th scope="col">Zones Covered</th>
-              <th scope="col">Intermediate Stops</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${results.map((r, idx) => `
-              <tr class="board-main-row" style="cursor:pointer;" data-id="route-${idx}">
-                <td><strong>${escapeHtml(r.origin)}</strong></td>
-                <td><strong>${escapeHtml(r.destination)}</strong></td>
-                <td>${r.distanceKm} km</td>
-                <td>${escapeHtml(r.states)}</td>
-                <td>${escapeHtml(r.zones)}</td>
-                <td>${r.stopsCount} stops</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      `;
-
-    } else if (activeTab === 'coaches') {
-      html = `
-        <table class="table table-sm table-hover align-middle mb-0">
-          <thead class="table-light">
-            <tr>
-              <th scope="col">Coach Code</th>
-              <th scope="col">Coach Name</th>
-              <th scope="col">Coach Category</th>
-              <th scope="col">Reserved</th>
-              <th scope="col">Hybrid Layout</th>
-              <th scope="col">AC State</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${results.map(c => `
-              <tr class="board-main-row" style="cursor:pointer;" data-id="${escapeHtml(c.code)}">
-                <td><strong>${escapeHtml(c.code)}</strong></td>
-                <td>${escapeHtml(c.name)}</td>
-                <td><span class="badge text-bg-light border">${escapeHtml(c.category)}</span></td>
-                <td>${escapeHtml(c.reserved)}</td>
-                <td>${escapeHtml(c.hybrid)}</td>
-                <td>${escapeHtml(c.AC)}</td>
-              </tr>
-            `).join('')}
-          </tbody>
-        </table>
-      `;
-
-    } else if (activeTab === 'movements') {
-      html = `
-        <table class="table table-sm table-hover align-middle mb-0">
-          <thead class="table-light">
-            <tr>
-              <th scope="col">Movement Type</th>
-              <th scope="col">Train No</th>
-              <th scope="col">Train Name</th>
-              <th scope="col">Station</th>
-              <th scope="col">Time</th>
-              <th scope="col">Platform</th>
-              <th scope="col">Status</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${results.map((m, idx) => `
-              <tr class="board-main-row" style="cursor:pointer;" data-id="mov-${idx}">
-                <td><span class="badge bg-primary text-white">${escapeHtml(m.type)}</span></td>
-                <td><a href="train-details.html?train=${m.trainNo}">${escapeHtml(m.trainNo)}</a></td>
-                <td><strong>${escapeHtml(m.trainName)}</strong></td>
-                <td>${escapeHtml(m.stationName)}</td>
-                <td class="fw-bold text-success">${escapeHtml(m.time)}</td>
-                <td class="fw-bold text-primary text-end">PF ${m.platform}</td>
-                <td>${escapeHtml(m.status)}</td>
+                <td>${escapeHtml(s.division)}</td>
+                <td>${escapeHtml(String(s.platforms))}</td>
+                <td>Karnataka</td>
               </tr>
             `).join('')}
           </tbody>
@@ -491,25 +317,71 @@ export function initAdvancedSearchPage() {
       `;
     }
 
-    container.innerHTML = html;
+    const end = Math.min(start + perPage, total);
+    const paginationSummary = total ? `Showing ${start + 1} to ${end} of ${total} results` : 'No results';
+    
+    let paginationControls = '';
+    if (totalPages > 1) {
+      const pageLinks = [];
+      pageLinks.push(`
+        <li class="page-item ${currentPage === 1 ? 'disabled' : ''}">
+          <button class="page-link" type="button" data-goto-page="${currentPage - 1}">Previous</button>
+        </li>
+      `);
+      for (let i = 1; i <= totalPages; i++) {
+        pageLinks.push(`
+          <li class="page-item ${currentPage === i ? 'active' : ''}">
+            <button class="page-link" type="button" data-goto-page="${i}">${i}</button>
+          </li>
+        `);
+      }
+      pageLinks.push(`
+        <li class="page-item ${currentPage === totalPages ? 'disabled' : ''}">
+          <button class="page-link" type="button" data-goto-page="${currentPage + 1}">Next</button>
+        </li>
+      `);
 
-    // Attach row click expanders for Train Results
-    if (activeTab === 'trains') {
-      container.querySelectorAll('.board-main-row').forEach(row => {
-        row.addEventListener('click', (e) => {
-          if (e.target.tagName === 'A') return;
-          const id = row.dataset.id;
-          if (expandedRows.has(id)) {
-            expandedRows.delete(id);
-          } else {
-            expandedRows.add(id);
-          }
-          renderResultsTable(results, duration);
-        });
+      paginationControls = `
+        <nav aria-label="Page navigation">
+          <ul class="pagination pagination-sm mb-0">
+            ${pageLinks.join('')}
+          </ul>
+        </nav>
+      `;
+    }
+
+    const container = document.getElementById('resultsTableContainer');
+    container.innerHTML = `
+      <div class="table-responsive" style="max-height: 40rem;">
+        ${tableHtml}
+      </div>
+      <div class="d-flex justify-content-between align-items-center mt-3 p-2 border-top">
+        <div class="small text-muted">${paginationSummary}</div>
+        ${paginationControls}
+      </div>
+    `;
+
+    // Bind row click expander for Train Results
+    container.querySelectorAll('.board-main-row').forEach(row => {
+      row.addEventListener('click', (e) => {
+        if (e.target.tagName === 'A' || e.target.closest('a')) return;
+        const id = row.dataset.id;
+        if (expandedRows.has(id)) {
+          expandedRows.delete(id);
+        } else {
+          expandedRows.add(id);
+        }
+        renderPaginatedResults();
       });
-    }
+    });
 
-    calculateAnalytics(results);
+    // Bind page navigation listeners
+    container.querySelectorAll('[data-goto-page]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentPage = Number(btn.dataset.gotoPage);
+        renderPaginatedResults();
+      });
+    });
   }
 
   // Calculate Search Results Analytics Stats
@@ -543,11 +415,7 @@ export function initAdvancedSearchPage() {
     } else if (activeTab === 'stations') {
       statsHtml = `
         <div class="d-flex justify-content-between mb-1"><strong>Total Stations Match:</strong><span>${results.length} nodes</span></div>
-        <div class="d-flex justify-content-between mb-1"><strong>Active Zones:</strong><span>${[...new Set(results.map(s=>s.zone))].join(', ')}</span></div>
-      `;
-    } else {
-      statsHtml = `
-        <div class="d-flex justify-content-between mb-1"><strong>Matches count:</strong><span>${results.length} rows</span></div>
+        <div class="d-flex justify-content-between mb-1"><strong>Active Divisions:</strong><span>${[...new Set(results.map(s=>s.division))].join(', ')}</span></div>
       `;
     }
 
@@ -583,7 +451,6 @@ export function initAdvancedSearchPage() {
   document.getElementById('btnClearForm')?.addEventListener('click', () => {
     document.getElementById('advSearchForm').reset();
     document.querySelectorAll('.filter-train-cat').forEach(c => c.checked = false);
-    document.querySelectorAll('.filter-coach-attr').forEach(c => c.checked = false);
   });
 
   // Reset all fields buttons
@@ -591,8 +458,7 @@ export function initAdvancedSearchPage() {
     document.getElementById('advSearchForm').reset();
     document.getElementById('universalSearchInput').value = '';
     document.querySelectorAll('.filter-train-cat').forEach(c => c.checked = false);
-    document.querySelectorAll('.filter-coach-attr').forEach(c => c.checked = false);
-    renderResultsTable([], '0.00');
+    renderResultsTable('0.00');
   });
 
   // Print results triggers
@@ -604,8 +470,6 @@ export function initAdvancedSearchPage() {
   document.getElementById('exportCsvBtn')?.addEventListener('click', () => {
     let csvContent = 'data:text/csv;charset=utf-8,';
     csvContent += 'Category,Match Record Info\n';
-    
-    // General export dump
     csvContent += `"${activeTab}","Search Results Table Data"\n`;
 
     const encodedUri = encodeURI(csvContent);
@@ -620,9 +484,6 @@ export function initAdvancedSearchPage() {
   // Initialize autocompletes
   new StationAutocomplete(document.getElementById('originFilter'));
   new StationAutocomplete(document.getElementById('destinationFilter'));
-  new StationAutocomplete(document.getElementById('routeOriginFilter'));
-  new StationAutocomplete(document.getElementById('routeDestFilter'));
-  new StationAutocomplete(document.getElementById('routeIntermediateFilter'));
 
   localStorage.removeItem('mrrts_search_history');
   localStorage.removeItem('mrrts_saved_searches');

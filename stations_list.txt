@@ -1,0 +1,272 @@
+AB	Abalawadi	Hosagavi
+ABG	Abbigere	Chunchanagiri
+AKH	Akkihebbalu	Chunchanagiri
+ALL	Alalakuppe	Bherya
+ALM	Alanahalli	Mysuru
+A	Amruthi	Induvalu
+ARA	Arakere	Induvalu
+AVK	Aravattigekkoppalu	T Narasipura
+ATG	Athaguru	Hosagavi
+ATT	Atthiganahalli	Induvalu
+AVV	Avverahalli	Induvalu
+BBS	Baburayanakoppalu	K R S
+BB	Baby	Mandya
+BAL	Balamuri	K R S
+BSE	Ballale - Seeranahalli	Induvalu
+BNS	Banasamudra	Kaveri
+BNG	Bannamgadi	K R Pete
+BNU	Bannuru	T Narasipura
+BS	Basaralu	Mandya
+BSV	Basavanapura	Kaveri
+BLGL	Belagola	K R S
+BLK	Belakavadi	Kaveri
+BLE	Belakere	Hosagavi
+BHR	Belavadi Huyilalu Road	Bherya
+BLV	Belavattha	K R S
+BLC	Belluru Cross	Chunchanagiri
+BLG	Belluru Grama	Chunchanagiri
+BTM	Bettada Mallenahalli	Chunchanagiri
+BVN	Bevinahalli	Induvalu
+BHY	Bherya	Bherya
+BOTH	Bhootanahosuru	Mandya
+BGM	Bhugatagahalli	Mysuru
+BZV	Bhuvanahalli	Chunchanagiri
+BLR	Bilideglu Road	Mandya
+BILL	Billenahalli	Chunchanagiri
+BDN	Bindiganavile	Chunchanagiri
+BOG	Bogadhi	Mysuru
+BOD	Boodanuru	Mandya
+BYA	Byadarahalli	K R Pete
+CHM	Chamalapura	Mandya
+CND	Chandagalu	Induvalu
+CDK	Chandagalu (K)	Bherya
+CDH	Chandahalli	T Narasipura
+CPT	Chennapattana	Hosagavi
+Mandya	ChikkabanasawadiCBN	Regular
+CK	Chikkade	K R Pete
+CHK	Chikkahalli	K R Pete
+MYAC	Chikkamandya	Mandya
+CMM	Chikkamulugudu	Mandya
+CV	Chikkavaddaradoddi	Bherya
+CZL	Chillapura	Kaveri
+CN	Chinakuruli	K R Pete
+CHRM	Choranahalli	Mysuru
+CNI	Chowhalli Neelasoge	T Narasipura
+CCH	Chunchanagiri	Chunchanagiri
+DDK	Dandikere	Mysuru
+DTT	Dattagalli	Mysuru
+DVP	Devalingapura	Kaveri
+DEVM	Devanuru	K R S
+DEV	Devarayapattana	Induvalu
+DDZ	Dhadadahalli	Mysuru
+DHN	Dhanagere	Kaveri
+DDM	Doddamavatthuru	Hosagavi
+DDR	Doddarasinakere	Mandya
+DOR	Doranahalli	K R Pete
+DD	Dudda	Induvalu
+GG	Ganaguru	K R S
+GD	Gandalu	Induvalu
+GNJ	Ganjigeri	K R Pete
+GGR	Gargeshwari	T Narasipura
+GJJ	Gejjalagere	Mandya
+GOR	Goravanahalli	Mandya
+GRR	Goruru	Mysuru
+GDW	Gowdagere	Kaveri
+GDG	Gudigenahalli	Mandya
+GML	Gummanahalli	Bherya
+GTT	Gutthalu	Mandya
+HDZ	Hadhanuru	K R Pete
+HLG	Halaguru	Kaveri
+HMP	Hampapura	T Narasipura
+HMPK	Hampapura (K)	Bherya
+HAN	Hanakere	Mandya
+HANA	Hanasoge	Bherya
+HNG	Hanuganahalli	Mandya
+HNP	Hanumapura	Hosagavi
+HHP	Hariharapura	Chunchanagiri
+HSH	Hasige Hobli	Hosagavi
+HT	Hatna	Induvalu
+HBX	Hebbadi	T Narasipura
+HBB	Hebbalu	K R S
+HMM	Hemmanahalli	Hosagavi
+HNK	Hinkal	K R S
+HIR	Hirekalale	K R Pete
+HDG	Hodaghatta	Induvalu
+HNV	Honnavara	Chunchanagiri
+HNHI	Honnenahalli	Bherya
+HOO	Hootagalli	Mysuru
+HAS	Hosa Agrahara	Bherya
+HSG	Hosagavi	Hosagavi
+HOS	Hosahalli (H)	Hosagavi
+HHL	Hosaholalu	K R Pete
+HPR	Hosapura	T Narasipura
+HUL	Hulikere	Induvalu
+HYD	Huliyurudurga	Hosagavi
+HUN	Hunasanahalli	T Narasipura
+ILW	Ilawala	Bherya
+IND	Induvalu	Induvalu
+JKK	Jakkanahalli (P)	Induvalu
+JUR	Jayapura	Kaveri
+KKM	K Kommenahalli	Chunchanagiri
+KMB	K M Doddi - Bharathi Nagar	Mandya
+KSS	K Shettyhalli	K R S
+KDK	Kadakola	Mysuru
+KGGK	Kaggalibore Kaval	Bherya
+KKZ	Kakanahalli	Bherya
+KLS	Kalasthawadi	K R S
+KLL	Kalenahalli (M)	Induvalu
+KKR	Kalenahalli (P) Kanaganamaradi Road	Induvalu
+KLK	Kalkuni	Kaveri
+MYAK	Kallahalli (M)	Induvalu
+PKLL	Kallahalli (P)	K R Pete
+KML	Kamalapura	Hosagavi
+KNZ	Kannaganahalli	K R Pete
+KNT	Kanthooru	Kaveri
+KRD	Karadahalli	Chunchanagiri
+KRKN	Karakanahalli	Bherya
+KTR	Katteri	K R Pete
+KVR	Kaveri Terminal	Kaveri
+KLG	Kelaghatta	Hosagavi
+KMP	Kempanahalli	Hosagavi
+KR	Keragudu	Mandya
+KESM	Kesare	K R S
+KES	Kesthuru	Hosagavi
+KKI	Kikkeri	K R Pete
+KLU	Kiralu	Mysuru
+KIR	Kirugavalu	Kaveri
+KOW	Kodawatthi	Hosagavi
+KODH	Kodi Hosuru	Chunchanagiri
+KDM	Kodimaranahalli	K R Pete
+KOD	Kodiyala	Induvalu
+KOL	Kollegala	Kaveri
+KMH	Kommenahalli	Chunchanagiri
+KP	Koppa	Hosagavi
+KTT	Kothathi	Mandya
+KW	Kowdle	Hosagavi
+KRN	Krishnarajanagara	Bherya
+KRP	Krishnarajapete	K R Pete
+KRS	Krishnarajasagara	K R Pete
+KHI	Kumbrahalli	Mysuru
+KUN	Kunigal	Hosagavi
+KYT	Kyatumgere	Mandya
+LLD	Lalandevanahalli	Bherya
+LIP	Lingambudhi Palya	Mysuru
+MSH	M Shettyhalli	Induvalu
+MRP	Madapura	T Narasipura
+MDL	Madarahalli	Mandya
+MAD	Madduru	Hosagavi
+MHX	Mahadeshwarapura	Induvalu
+MHD	Mahadevapura	T Narasipura
+MLL	Malavalli	Kaveri
+MLY	Maliyuru	Kaveri
+MLR	Maluru	Hosagavi
+MCN	Manchanahalli	Kaveri
+MYA	Mandya Central	Mandya
+MYKl	Mandyadakoppalu	T Narasipura
+MNG	Mangala	Mandya
+MNI	Manigere	Kaveri
+MCH	Marachakanahalli	Induvalu
+MRDH	Maradahalli	T Narasipura
+MRG	Maragonahalli	Chunchanagiri
+MGL	Megalapura	Kaveri
+MLK	Melukote	K R Pete
+MER	Meluru	Bherya
+MET	Metagalli	K R S
+MOE	Moodalabeedu	Bherya
+MOO	Moodalakoppalu	Bherya
+MOSM	Mosambaiyanahalli	Mysuru
+MUD	Muddaganduru	Induvalu
+MDG	Mudigere	Chunchanagiri
+MRU	Murukanahalli	K R Pete
+MYP	Mylarapattana	Chunchanagiri
+MYS	Mysuru	Mysuru
+MYSE	Mysuru Exchange	K R S
+NDAM	Nadanahalli	Mysuru
+NGM	Nagamangala	Chunchanagiri
+NGN	Naganahalli	K R S
+NG	Naguvanahalli	K R S
+NRP	Nanjarayanapura	Kaveri
+NRG	Naragallu	Chunchanagiri
+NZP	Narayanapura	Bherya
+NAY	Nayakanahalli	Chunchanagiri
+NEE	Neelanahalli	Induvalu
+NLL	Nelligere	Chunchanagiri
+NRK	Neralekere	Chunchanagiri
+NDX	Nidaghatta	Hosagavi
+NDM	Nidaghatta (M)	Kaveri
+NIL	Niluvagilu	Hosagavi
+NY	Nyamanahalli	Induvalu
+PDP	Padavalapattana	Chunchanagiri
+PAD	Paduvarahalli	K R S
+PDW	Pandavapura	K R Pete
+PSU	Pashupathi	Bherya
+PURA	Pura (B)	Chunchanagiri
+PURM	Pura (M)	Mandya
+RMM	Rammanahalli	T Narasipura
+R	Ranganathittu Station	K R Pete
+RGS	Rangasamudra	T Narasipura
+RDS	Rudrakshipura	Hosagavi
+SGK	Sagarakatte	Bherya
+SGH	Sagganahalli	Bherya
+SALI	Saligrama	Bherya
+SKL	Sankanahalli	K R Pete
+SNK	Sankarahalli	Bherya
+SKS	Santhe Kasalagere	Mandya
+SBH	Santhebachahalli	Chunchanagiri
+SMT	Santhemavatthuru	Hosagavi
+SRQ	Saraguru (K)	Kaveri
+SRM	Saraguru (M)	Kaveri
+SARG	Sarangi	Chunchanagiri
+MYSS	Sathagalli	Mysuru
+SRZ	Satthegala Grama	Kaveri
+SRX	Satthegala Road	Kaveri
+SET	Seethapura	K R Pete
+SPH	Senapathihalli	T Narasipura
+SHM	Shambhoonahalli	Induvalu
+SSH	Shettyhalli	Hosagavi
+SH	Shivalli	Induvalu
+SHV	Shivanahalli	Chunchanagiri
+SM	Shivanasamudra	Kaveri
+SRRO	Shrirampura Road	Mysuru
+SY	Shyadanahalli	K R S
+SQD	Siddhainapura	Kaveri
+SG	Singapura	K R Pete
+SMO	Somanahalli	Bherya
+SOM	Somanathapura	T Narasipura
+SMQ	Someshwarapura	Mysuru
+SOSL	Sosali	T Narasipura
+SOD	Soudenahalli	Induvalu
+S	Srirangapattana	K R S
+SKT	Sunkathonnuru	Induvalu
+TDM	Tadimalangi	Kaveri
+TLW	Tagalavadi	Kaveri
+TLG	Talakadu Grama	T Narasipura
+TKK	Talakadu Kaveri River	Kaveri
+TLT	Talakadu Temple	T Narasipura
+TRI	Tarikere	Hosagavi
+TEER	Teeramballi	Kaveri
+TGD	Thadagawadi	Induvalu
+TIR	Thirumalapura	Induvalu
+TRK	Thoraikadanahalli	Kaveri
+TP	Thuppadamadu	Chunchanagiri
+TUR	Thuruganuru	T Narasipura
+TNP	Tirumakudalu Narsipura	T Narasipura
+TU	Tubinakere	Induvalu
+UGN	Uganiya Road	Kaveri
+UKR	Ukkada Road	K R Pete
+UTM	Utthamballi	Kaveri
+VDP	Vaddarahalli (P)	K R Pete
+VDS	Vaddarahalli (S)	Chunchanagiri
+VYH	Vadeyandahalli	T Narasipura
+VR	Varuna	Mysuru
+VEEM	Veerangere	K R S
+YCH	Yachaghatta	Hosagavi
+YCHG	Yachegowdanahalli	Bherya
+YCR	Yachenahalli Road	T Narasipura
+YDZ	Yadahalli	T Narasipura
+YDW	Yadavanahalli	Hosagavi
+YXW	Yadawani	Hosagavi
+YLH	Yaladahalli	Bherya
+YRM	Yaraganahalli	Mysuru
+YRH	Yarahalli	Induvalu
+Y	Yeliyur	Induvalu

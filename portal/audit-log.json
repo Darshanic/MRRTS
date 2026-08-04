@@ -1,0 +1,72 @@
+[
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T09:48:42.287Z",
+    "action": "Create",
+    "target": "TEST-DUMMY",
+    "summary": "Created new railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T09:48:42.297Z",
+    "action": "Delete",
+    "target": "TEST-DUMMY",
+    "summary": "Deleted railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T09:50:30.373Z",
+    "action": "Create",
+    "target": "TEST-DUMMY",
+    "summary": "Created new railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T09:50:30.381Z",
+    "action": "Delete",
+    "target": "TEST-DUMMY",
+    "summary": "Deleted railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T13:44:57.168Z",
+    "action": "Create",
+    "target": "TEST-DUMMY",
+    "summary": "Created new railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T13:44:57.172Z",
+    "action": "Delete",
+    "target": "TEST-DUMMY",
+    "summary": "Deleted railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T13:58:08.565Z",
+    "action": "Create",
+    "target": "TEST-DUMMY",
+    "summary": "Created new railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T13:58:08.568Z",
+    "action": "Delete",
+    "target": "TEST-DUMMY",
+    "summary": "Deleted railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T14:59:38.588Z",
+    "action": "Create",
+    "target": "TEST-DUMMY",
+    "summary": "Created new railway line: Test Dummy Line"
+  },
+  {
+    "admin": "admin_test",
+    "timestamp": "2026-07-01T14:59:38.590Z",
+    "action": "Delete",
+    "target": "TEST-DUMMY",
+    "summary": "Deleted railway line: Test Dummy Line"
+  }
+]

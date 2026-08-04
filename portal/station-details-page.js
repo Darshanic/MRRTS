@@ -35,7 +35,51 @@ const stationPins = {
 
 export function initStationDetailsPage() {
   const params = new URLSearchParams(window.location.search);
-  const stationCode = params.get('station') || stations[0]?.code;
+  const stationCode = params.get('station');
+  if (!stationCode) {
+    document.getElementById('stationDetailsMain').innerHTML = `
+      <div class="container py-5">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-8 col-lg-6">
+            <div class="panel-block p-4 shadow-sm text-center">
+              <div class="fs-1 mb-2">🚉</div>
+              <h1 class="h4 mb-2">Station Info Directory</h1>
+              <p class="text-secondary small mb-4">Enter a station code or name to inspect platforms, passing lines, operating statistics, and features.</p>
+              
+              <form id="stnDirectoryForm">
+                <div class="mb-3 text-start">
+                  <label class="form-label small fw-bold" for="directoryStnInput">Select Station</label>
+                  <input type="text" class="form-control" id="directoryStnInput" list="allStationsDatalist" placeholder="e.g. MYA or Mandya Central" required autocomplete="off" />
+                  <datalist id="allStationsDatalist"></datalist>
+                </div>
+                <button type="submit" class="btn btn-primary w-100 py-2">View Station Details</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+
+    const datalist = document.getElementById('allStationsDatalist');
+    if (datalist) {
+      datalist.innerHTML = stations.map(s => `<option value="${s.code}">${s.name} (${s.division})</option>`).join('');
+    }
+
+    document.getElementById('stnDirectoryForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const val = document.getElementById('directoryStnInput').value.trim().toUpperCase();
+      const matched = stations.find(s => 
+        s.code.toUpperCase() === val || 
+        s.name.toLowerCase() === val.toLowerCase()
+      );
+      if (matched) {
+        window.location.href = `station-details.html?station=${matched.code}`;
+      } else {
+        alert("Station not found. Please select from the autocomplete list.");
+      }
+    });
+    return;
+  }
   const station = stations.find(s => s.code === stationCode) || stations[0];
 
   const searchInput = document.getElementById('stationSearchInput');
@@ -46,7 +90,6 @@ export function initStationDetailsPage() {
   const platformBody = document.getElementById('platformChartBody');
   const trainsBody = document.getElementById('stationTrainsBody');
   const nearbyBody = document.getElementById('nearbyStationsBody');
-  const routesBody = document.getElementById('connectedRoutesBody');
   const trainsCountBadge = document.getElementById('operatingTrainsCount');
   const historyText = document.getElementById('stationHistoryText');
   const themeToggle = document.getElementById('themeToggle');
@@ -71,24 +114,16 @@ export function initStationDetailsPage() {
   // Populate Header Banner details
   const bannerCategoryEl = document.getElementById('bannerCategory');
   if (bannerCategoryEl) bannerCategoryEl.textContent = '';
-  const bannerZoneEl = document.getElementById('bannerZone');
-  if (bannerZoneEl) bannerZoneEl.textContent = '';
   document.getElementById('bannerTitle').textContent = `${station.code} · ${station.name} Station Profile`;
 
   // Summary Sidebar elements
   document.getElementById('sideCode').textContent = station.code;
-  const sideZoneEl = document.getElementById('sideZone');
-  if (sideZoneEl) sideZoneEl.textContent = '';
 
   // Search within Station Feature
   searchInput?.addEventListener('input', () => {
     const query = searchInput.value.toLowerCase();
     
-    // Filter facilities grid
-    document.querySelectorAll('.facility-card-item').forEach(el => {
-      const match = el.textContent.toLowerCase().includes(query);
-      el.classList.toggle('d-none', query && !match);
-    });
+
 
     // Filter platform chart
     document.querySelectorAll('#platformChartBody tr').forEach(el => {
@@ -139,9 +174,8 @@ export function initStationDetailsPage() {
     const profileKeys = [
       ['Station Name', station.name],
       ['Station Code', station.code],
-      ['Station Category', ''],
-      ['Railway Zone', ''],
-      ['Local Language Name', ''],
+      ['Railway Division', station.division || ''],
+      ['Platform Count', String(station.platforms || '2')],
       ['Address', station.address || ''],
       ['State', stateStr],
       ['District', districtStr],
@@ -210,60 +244,6 @@ export function initStationDetailsPage() {
     }
   }
 
-  // Render Facilities Checklist (Junction stations have all amenities)
-  if (facilitiesGrid) {
-    const facilitiesList = [
-      ['Waiting Hall', true],
-      ['AC Waiting Room', isJunction],
-      ['Drinking Water', true],
-      ['Escalator / Lift', isJunction],
-      ['Cloak Room', isJunction],
-      ['Parking Yard', true],
-      ['Wi-Fi', isJunction],
-      ['Food Stall', true],
-      ['ATM Desk', isJunction],
-      ['Ticket Counter', true]
-    ];
-
-    facilitiesGrid.innerHTML = facilitiesList.map(([name, active]) => `
-      <div class="col-6 col-md-3 col-xl-2 col-xxl-2">
-        <div class="facility-card-item ${active ? 'active-facility' : 'inactive-facility'}">
-          <span>${active ? '✅' : '❌'}</span>
-          <span>${escapeHtml(name)}</span>
-        </div>
-      </div>
-    `).join('');
-  }
-
-
-  // Render Nearby Hops Stations
-  if (nearbyBody) {
-    // Pick 3 random stations in the system as nearby
-    const nearby = stations.filter(s => s.code !== station.code).slice(0, 4);
-    nearbyBody.innerHTML = nearby.map((stn, idx) => {
-      const dist = (idx + 1) * 8 + 4;
-      const directions = ['North-East', 'South-West', 'North', 'West'];
-      return `
-        <tr>
-          <td><a href="station-details.html?station=${stn.code}" class="fw-bold">${escapeHtml(stn.code)}</a></td>
-          <td><a href="station-details.html?station=${stn.code}" class="station-highlight">${escapeHtml(stn.name)}</a></td>
-          <td>${dist} km</td>
-          <td>${directions[idx]}</td>
-        </tr>
-      `;
-    }).join('');
-  }
-
-  // Render connected rail routes
-  if (routesBody) {
-    routesBody.innerHTML = `
-      <tr>
-        <td colspan="3" class="text-center text-muted py-3">
-          No railway routes have been configured yet.
-        </td>
-      </tr>
-    `;
-  }
 
 
   // Render trains tables list
@@ -326,10 +306,95 @@ export function initStationDetailsPage() {
       <a class="tool-card text-start py-2" href="originating-trains.html?station=${station.code}">Station Originating Trains Board</a>
       <a class="tool-card text-start py-2" href="terminating-trains.html?station=${station.code}">Station Terminating Trains Board</a>
       <a class="tool-card text-start py-2" href="xo-events.html?station=${station.code}">Station Crossings / Overtakes Board</a>
-      <a class="tool-card text-start py-2" href="timetable.html">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="timetable.html" style="display:none;">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="station-details.html?station=${station.code}">Station Info</a>
       <a class="tool-card text-start py-2" href="coach-composition.html">Coach Composition</a>
     `;
   }
+
+  // Fetch and display passing railway lines & calculate nearby stations
+  (async function loadPassingLinesAndNearby() {
+    const linesPanel = document.getElementById('stationLinesPanel');
+    const linesList = document.getElementById('stationLinesList');
+    
+    try {
+      const res = await fetch(`/stations/${station.code}/lines`);
+      if (res.ok) {
+        const passingLines = await res.json();
+        
+        // Populate lines sidebar
+        if (linesPanel && linesList && passingLines.length > 0) {
+          linesPanel.style.display = 'block';
+          linesList.innerHTML = passingLines.map(line => `
+            <a href="line-details.html?line=${line.line_code}" class="list-group-item list-group-item-action py-2 px-0 bg-transparent border-0 d-flex align-items-center justify-content-between text-body">
+              <div>
+                <strong class="d-block">${escapeHtml(line.line_name)}</strong>
+                <span class="text-secondary small font-size-11" style="font-size: 0.75rem;">${escapeHtml(line.line_code)} · ${line.total_stations} Stns · ${line.total_distance.toFixed(1)} km</span>
+              </div>
+              <span class="text-secondary">➔</span>
+            </a>
+          `).join('');
+        }
+        
+        // Populate nearby stations table
+        if (nearbyBody) {
+          const nearbyMap = new Map();
+          
+          passingLines.forEach(line => {
+            const currentStn = line.stations.find(s => s.station_code.toUpperCase() === station.code.toUpperCase());
+            if (!currentStn) return;
+            const currentMark = currentStn.distance_mark;
+            
+            line.stations.forEach(other => {
+              if (other.station_code.toUpperCase() === station.code.toUpperCase()) return;
+              
+              const otherMark = other.distance_mark;
+              const diff = Math.abs(currentMark - otherMark);
+              
+              if (diff <= 10.0) {
+                const existingDist = nearbyMap.get(other.station_code.toUpperCase());
+                if (existingDist === undefined || diff < existingDist) {
+                  nearbyMap.set(other.station_code.toUpperCase(), diff);
+                }
+              }
+            });
+          });
+          
+          const nearbyList = [];
+          nearbyMap.forEach((dist, code) => {
+            const lookup = stations.find(s => s.code.toUpperCase() === code);
+            nearbyList.push({
+              code: code,
+              name: lookup ? lookup.name : code,
+              distance: dist
+            });
+          });
+          
+          nearbyList.sort((a, b) => a.distance - b.distance);
+          
+          if (nearbyList.length === 0) {
+            nearbyBody.innerHTML = `
+              <tr>
+                <td colspan="3" class="text-center text-muted py-3">
+                  No nearby stations found within 10 km on connected railway lines.
+                </td>
+              </tr>
+            `;
+          } else {
+            nearbyBody.innerHTML = nearbyList.map(stn => `
+              <tr>
+                <td><a href="station-details.html?station=${stn.code}" class="fw-bold">${escapeHtml(stn.code)}</a></td>
+                <td><a href="station-details.html?station=${stn.code}" class="station-highlight">${escapeHtml(stn.name)}</a></td>
+                <td>${stn.distance.toFixed(1)} km</td>
+              </tr>
+            `).join('');
+          }
+        }
+      }
+    } catch (e) {
+      console.error("Failed to load passing lines or calculate nearby stations:", e);
+    }
+  })();
 
   // Initialize
   renderTrainsList('all');

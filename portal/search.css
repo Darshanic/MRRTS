@@ -54,7 +54,8 @@
 .search-form[data-mode="name"] .mode-name,
 .search-form[data-mode="between"] .mode-between,
 .search-form[data-mode="station"] .mode-station,
-.search-form[data-mode="route"] .mode-route {
+.search-form[data-mode="route"] .mode-route,
+.search-form[data-mode="line"] .mode-line {
   display: block;
 }
 
@@ -267,6 +268,7 @@
 .badge-memu { background: #0284c7; }
 .badge-emu { background: #0f9d58; }
 .badge-garib { background: #b45309; }
+.badge-humsafar { background: #0891b2; }
 .badge-special { background: #e11d48; }
 
 .result-toggle-btn {

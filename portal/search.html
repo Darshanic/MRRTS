@@ -22,7 +22,7 @@
   </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Search trains by number, name, stations, railway zone, type, and running days." />
+  <meta name="description" content="Search trains by number, name, stations, division, type, and running days." />
   <meta name="theme-color" content="#1241ad" />
   <title>MRRTS Rail Information Portal - Search Trains</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
@@ -77,7 +77,7 @@
         <div>
           <p class="eyebrow mb-2">Search gateway</p>
           <h1 class="page-title mb-2">Search Trains</h1>
-          <p class="page-subtitle mb-0">Search for trains using train number, train name, origin and destination stations, railway zone, train category, or running days.</p>
+          <p class="page-subtitle mb-0">Search for trains using train number, train name, origin and destination stations, division, train category, or running days.</p>
         </div>
         <div class="d-flex flex-wrap gap-2">
           <span class="portal-pill">Home → Search Trains</span>
@@ -103,7 +103,7 @@
                 <option value="name">Train Name</option>
                 <option value="between">Between Stations</option>
                 <option value="station">By Station</option>
-                <option value="route">Route / Keyword</option>
+                <option value="line">Railway Line</option>
               </select>
             </div>
             <div class="col-12 col-md-4 col-xl-2 mode-field mode-number">
@@ -128,13 +128,13 @@
               <label class="form-label portal-label" for="stationSearchInput">Search by Station</label>
               <input class="form-control portal-input" id="stationSearchInput" list="stationSuggestions" placeholder="Station code or name" autocomplete="off" />
             </div>
-            <div class="col-12 col-md-4 col-xl-3 mode-field mode-route">
-              <label class="form-label portal-label" for="routeKeywordInput">Route / Keyword</label>
-              <input class="form-control portal-input" id="routeKeywordInput" placeholder="Route, halt or service keyword" autocomplete="off" />
+            <div class="col-12 col-md-4 col-xl-3 mode-field mode-line">
+              <label class="form-label portal-label" for="lineQueryInput">Search Railway Line</label>
+              <input class="form-control portal-input" id="lineQueryInput" placeholder="Line code, name, or station" autocomplete="off" />
             </div>
             <div class="col-12 col-md-4 col-xl-2">
-              <label class="form-label portal-label" for="zoneInput">Railway Zone</label>
-              <input class="form-control portal-input" id="zoneInput" list="zoneSuggestions" placeholder="Search zone" autocomplete="off" />
+              <label class="form-label portal-label" for="zoneInput">Division</label>
+              <input class="form-control portal-input" id="zoneInput" list="zoneSuggestions" placeholder="Search division" autocomplete="off" />
               <datalist id="zoneSuggestions"></datalist>
               <datalist id="stationSuggestions"></datalist>
             </div>
@@ -249,8 +249,8 @@
                   <input class="form-control portal-input" id="maxStops" type="number" min="0" step="1" placeholder="Any" />
                 </div>
                 <div class="col-12 col-md-4 col-xl-3">
-                  <label class="form-label portal-label" for="advancedZoneInput">Railway Zones (multi-select)</label>
-                  <input class="form-control portal-input" id="advancedZoneInput" list="zoneSuggestions" placeholder="Add a zone and press Enter" autocomplete="off" />
+                  <label class="form-label portal-label" for="advancedZoneInput">Railway Divisions (multi-select)</label>
+                  <input class="form-control portal-input" id="advancedZoneInput" list="zoneSuggestions" placeholder="Add a division and press Enter" autocomplete="off" />
                   <div class="selection-chip-row mt-2" id="advancedZoneChips"></div>
                 </div>
                 <div class="col-12 col-md-8 col-xl-5">

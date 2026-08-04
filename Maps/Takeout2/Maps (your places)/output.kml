@@ -1,0 +1,126 @@
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2026-01-30T08:59:07Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=Loktak+Lake,+Manipur&#x26;ftid=0x37493416caa759a7:0x9c989130312efe8e</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data>
+  <Data name="location"><value></value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2024-07-06T16:49:50Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?cid=9806749149175658188</value></Data>
+  <Data name="location"><value>{"address":"Ahmed Nagar, Deepanjali Nagar, Bengaluru, Karnataka 560026, India","country_code":"IN","name":"BCC Layout"}</value></Data>
+  <Data name="Comment"><value></value></Data></ExtendedData>
+  <Point><coordinates>77.529509,12.951368</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-01-08T08:42:42.044886Z</value></Data>
+  <Data name="five_star_rating_published"><value>5</value></Data>
+  <Data name="google_maps_url"><value>https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x44fda3df6e2de186</value></Data>
+  <Data name="location"><value>{"address":"Sunrise Apartment Kalyaneshwar Wadi, Basement, Ghanshyam Nagar Rd, near Museum, Ghanshyam Nagar, Bhuj, Gujarat 370001, India","country_code":"IN","name":"Anando Foods - Vegetarian Restaurant in Bhuj"}</value></Data>
+  <Data name="questions"><value>[{"question":"Food","rating":5},{"question":"Service","rating":5},{"question":"Atmosphere","rating":5}]</value></Data>
+  <Data name="review_text_published"><value>Delicious 👌✨</value></Data></ExtendedData>
+  <Point><coordinates>69.6663786,23.2478252</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2024-01-13T11:21:48.726688Z</value></Data>
+  <Data name="five_star_rating_published"><value>5</value></Data>
+  <Data name="google_maps_url"><value>https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0xed2507dbe9c2a20</value></Data>
+  <Data name="location"><value>{"address":"CMCR+9H9 Axis Bank ATM, Srirangapatna, Karnataka 571438, India","name":"KSRTC Bus Stand, Srirangapattana"}</value></Data>
+  <Data name="questions"><value></value></Data>
+  <Data name="review_text_published"><value></value></Data></ExtendedData>
+  <Point><coordinates>76.691476,12.4209233</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2024-01-13T11:21:38.376823Z</value></Data>
+  <Data name="five_star_rating_published"><value>5</value></Data>
+  <Data name="google_maps_url"><value>https://www.google.com/maps/place//data=!4m2!3m1!1s0x0:0x91208f3aca39087</value></Data>
+  <Data name="location"><value>{"address":"Shop No 9, Kanakadasa Nagar, Mysuru, Karnataka 570033, India","country_code":"IN","name":"Lenskart"}</value></Data>
+  <Data name="questions"><value></value></Data>
+  <Data name="review_text_published"><value></value></Data></ExtendedData>
+  <Point><coordinates>76.611069,12.2790593</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T15:00:28Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.547248,76.18378299999999</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T14:14:38Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.1686103,77.0258963</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T13:55:33Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.2850363,77.1885454</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T13:49:30Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.4242831,77.2232849</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T13:36:38Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.1814775,77.02645989999999</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T13:09:49Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.393828200000002,76.6111981</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T12:54:18Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.62252,76.3916292</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T12:25:39Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.7597407,76.42602409999999</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T12:08:02Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=13.025401299999999,77.0265481</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T11:46:47Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.6556313,77.2024101</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T11:23:28Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.303308399999999,76.6538116</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T10:54:07Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=13.027116699999999,76.74423349999999</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T10:53:07Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.513408,76.85254599999999</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark>
+<Placemark>
+<ExtendedData>
+  <Data name="date"><value>2025-10-18T10:51:08Z</value></Data>
+  <Data name="google_maps_url"><value>http://maps.google.com/?q=12.5279615,76.8934709</value></Data>
+  <Data name="Comment"><value>No location information is available for this saved place</value></Data></ExtendedData>
+  <Point><coordinates>0,0</coordinates></Point></Placemark></Document></kml>

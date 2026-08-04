@@ -8,2146 +8,2458 @@ export const zones = [
 
 export const stations = [
   {
-    "code": "CCH",
-    "name": "Chunchanagiri",
-    "division": "Chunchanagiri",
-    "type": "Terminal",
-    "city": "Chunchanagiri",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MDG",
-    "name": "Mudigere",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Mudigere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLG",
-    "name": "Belluru Grama",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Belluru Grama",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLC",
-    "name": "Belluru Cross",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Belluru Cross",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NLL",
-    "name": "Nelligere",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Nelligere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ABG",
-    "name": "Abbigere",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Abbigere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYP",
-    "name": "Mylarapattana",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Mylarapattana",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NGM",
-    "name": "Nagamangala",
-    "division": "Chunchanagiri",
-    "type": "Junction",
-    "city": "Nagamangala",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NRK",
-    "name": "Neralekere",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Neralekere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KRD",
-    "name": "Karadahalli",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Karadahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BS",
-    "name": "Basaralu",
-    "division": "Mandya",
-    "type": "Junction",
-    "city": "Basaralu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BB",
-    "name": "Baby",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Baby",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GDG",
-    "name": "Gudigenahalli",
-    "division": "Mandya",
-    "type": "Halt",
-    "city": "Gudigenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLR",
-    "name": "Bilideglu Road",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Bilideglu Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KR",
-    "name": "Keragudu",
-    "division": "Mandya",
-    "type": "Regualr",
-    "city": "Keragudu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "Mandya",
-    "name": "ChikkabanasawadiCBN",
-    "division": "Regular",
-    "type": "Regular",
-    "city": "ChikkabanasawadiCBN",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CHM",
-    "name": "Chamalapura",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Chamalapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HNG",
-    "name": "Hanuganahalli",
-    "division": "Mandya",
-    "type": "Halt",
-    "city": "Hanuganahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYAC",
-    "name": "Chikkamandya",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Chikkamandya",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYA",
-    "name": "Mandya Central",
-    "division": "Mandya",
-    "type": "Central JN",
-    "city": "Mandya Central",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYAK",
-    "name": "Kallahalli (M)",
-    "division": "Induvalu",
-    "type": "Regular - SU",
-    "city": "Kallahalli (M)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "IND",
-    "name": "Induvalu",
-    "division": "Induvalu",
-    "type": "Junction",
-    "city": "Induvalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "Y",
-    "name": "Yeliyur",
-    "division": "Induvalu",
-    "type": "Regular - SU",
-    "city": "Yeliyur",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KLL",
-    "name": "Kalenahalli (M)",
-    "division": "Induvalu",
-    "type": "Regular - SU",
-    "city": "Kalenahalli (M)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TU",
-    "name": "Tubinakere",
-    "division": "Induvalu",
-    "type": "Junction",
-    "city": "Tubinakere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GG",
-    "name": "Ganaguru",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Ganaguru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KSS",
-    "name": "K Shettyhalli",
-    "division": "K R S",
-    "type": "Halt",
-    "city": "K Shettyhalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BBS",
-    "name": "Baburayanakoppalu",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Baburayanakoppalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "S",
-    "name": "Srirangapattana",
-    "division": "K R S",
-    "type": "Junction",
-    "city": "Srirangapattana",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NG",
-    "name": "Naguvanahalli",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Naguvanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KLS",
-    "name": "Kalasthawadi",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Kalasthawadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NGN",
-    "name": "Naganahalli",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Naganahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYSE",
-    "name": "Mysuru Exchange",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Mysuru Exchange",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MET",
-    "name": "Metagalli",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Metagalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HBB",
-    "name": "Hebbalu",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Hebbalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HNK",
-    "name": "Hinkal",
-    "division": "K R S",
-    "type": "Junction",
-    "city": "Hinkal",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "PAD",
-    "name": "Paduvarahalli",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Paduvarahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYS",
-    "name": "Mysuru",
-    "division": "Mysuru",
-    "type": "Terminal",
-    "city": "Mysuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYSS",
-    "name": "Sathagalli",
-    "division": "Mysuru",
-    "type": "Junction",
-    "city": "Sathagalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "RMM",
-    "name": "Rammanahalli",
-    "division": "T Narasipura",
-    "type": "Regular - SU",
-    "city": "Rammanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HMP",
-    "name": "Hampapura",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Hampapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HBX",
-    "name": "Hebbadi",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Hebbadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MHD",
-    "name": "Mahadevapura",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Mahadevapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MYKl",
-    "name": "Mandyadakoppalu",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Mandyadakoppalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ARA",
-    "name": "Arakere",
-    "division": "Induvalu",
-    "type": "Junction",
-    "city": "Arakere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TGD",
-    "name": "Thadagawadi",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Thadagawadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KOD",
-    "name": "Kodiyala",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Kodiyala",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KTT",
-    "name": "Kothathi",
-    "division": "Mandya",
-    "type": "Junction",
-    "city": "Kothathi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KYT",
-    "name": "Kyatumgere",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Kyatumgere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BOD",
-    "name": "Boodanuru",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Boodanuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HAN",
-    "name": "Hanakere",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Hanakere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GJJ",
-    "name": "Gejjalagere",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Gejjalagere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GOR",
-    "name": "Goravanahalli",
-    "division": "Mandya",
-    "type": "Halt",
-    "city": "Goravanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MAD",
-    "name": "Madduru",
-    "division": "Hosagavi",
-    "type": "Junction",
-    "city": "Madduru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "RDS",
-    "name": "Rudrakshipura",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Rudrakshipura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NDX",
-    "name": "Nidaghatta",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Nidaghatta",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLE",
-    "name": "Belakere",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Belakere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SSH",
-    "name": "Shettyhalli",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Shettyhalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MLR",
-    "name": "Maluru",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Maluru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CPT",
-    "name": "Chennapattana",
-    "division": "Hosagavi",
-    "type": "Terminal",
-    "city": "Chennapattana",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HMM",
-    "name": "Hemmanahalli",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Hemmanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ATG",
-    "name": "Athaguru",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Athaguru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NIL",
-    "name": "Niluvagilu",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Niluvagilu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KES",
-    "name": "Kesthuru",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Kesthuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KLG",
-    "name": "Kelaghatta",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Kelaghatta",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KP",
-    "name": "Koppa",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Koppa",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "AB",
-    "name": "Abalawadi",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Abalawadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HSG",
-    "name": "Hosagavi",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Hosagavi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KW",
-    "name": "Kowdle",
-    "division": "Hosagavi",
-    "type": "Regular-Terminal",
-    "city": "Kowdle",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YDW",
-    "name": "Yadavanahalli",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Yadavanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YXW",
-    "name": "Yadawani",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Yadawani",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KOW",
-    "name": "Kodawatthi",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Kodawatthi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KML",
-    "name": "Kamalapura",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Kamalapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HYD",
-    "name": "Huliyurudurga",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Huliyurudurga",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HSH",
-    "name": "Hasige Hobli",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Hasige Hobli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HOS",
-    "name": "Hosahalli (H)",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Hosahalli (H)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DDM",
-    "name": "Doddamavatthuru",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Doddamavatthuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KMP",
-    "name": "Kempanahalli",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Kempanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SMT",
-    "name": "Santhemavatthuru",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Santhemavatthuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TRI",
-    "name": "Tarikere",
-    "division": "Hosagavi",
-    "type": "Regular",
-    "city": "Tarikere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YCH",
-    "name": "Yachaghatta",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Yachaghatta",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HNP",
-    "name": "Hanumapura",
-    "division": "Hosagavi",
-    "type": "Halt",
-    "city": "Hanumapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KUN",
-    "name": "Kunigal",
-    "division": "Hosagavi",
-    "type": "Terminal",
-    "city": "Kunigal",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CND",
-    "name": "Chandagalu",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Chandagalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GD",
-    "name": "Gandalu",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Gandalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SH",
-    "name": "Shivalli",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Shivalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DEV",
-    "name": "Devarayapattana",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Devarayapattana",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DD",
-    "name": "Dudda",
-    "division": "Induvalu",
-    "type": "Junction",
-    "city": "Dudda",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SOD",
-    "name": "Soudenahalli",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Soudenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MUD",
-    "name": "Muddaganduru",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Muddaganduru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HDG",
-    "name": "Hodaghatta",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Hodaghatta",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TIR",
-    "name": "Thirumalapura",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Thirumalapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HT",
-    "name": "Hatna",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Hatna",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SHM",
-    "name": "Shambhoonahalli",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Shambhoonahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "JKK",
-    "name": "Jakkanahalli (P)",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Jakkanahalli (P)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MLK",
-    "name": "Melukote",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Melukote",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SG",
-    "name": "Singapura",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Singapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "PKLL",
-    "name": "Kallahalli (P)",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Kallahalli (P)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KRP",
-    "name": "Krishnarajapete",
-    "division": "K R Pete",
-    "type": "Junction - Terminal",
-    "city": "Krishnarajapete",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HIR",
-    "name": "Hirekalale",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Hirekalale",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CHK",
-    "name": "Chikkahalli",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Chikkahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DOR",
-    "name": "Doranahalli",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Doranahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KKI",
-    "name": "Kikkeri",
-    "division": "K R Pete",
-    "type": "Terminal",
-    "city": "Kikkeri",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YRH",
-    "name": "Yarahalli",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Yarahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "AVV",
-    "name": "Avverahalli",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Avverahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MCH",
-    "name": "Marachakanahalli",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Marachakanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HUL",
-    "name": "Hulikere",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Hulikere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KKR",
-    "name": "Kalenahalli (P) Kanaganamaradi Road",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Kalenahalli (P) Kanaganamaradi Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SKT",
-    "name": "Sunkathonnuru",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Sunkathonnuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ATT",
-    "name": "Atthiganahalli",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Atthiganahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MHX",
-    "name": "Mahadeshwarapura",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Mahadeshwarapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NEE",
-    "name": "Neelanahalli",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Neelanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BSE",
-    "name": "Ballale - Seeranahalli",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Ballale - Seeranahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MSH",
-    "name": "M Shettyhalli",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "M Shettyhalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "A",
-    "name": "Amruthi",
-    "division": "Induvalu",
-    "type": "Regular",
-    "city": "Amruthi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NY",
-    "name": "Nyamanahalli",
-    "division": "Induvalu",
-    "type": "Halt",
-    "city": "Nyamanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BYA",
-    "name": "Byadarahalli",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Byadarahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CK",
-    "name": "Chikkade",
-    "division": "K R Pete",
-    "type": "Rgular",
-    "city": "Chikkade",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "PDW",
-    "name": "Pandavapura",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Pandavapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "VDP",
-    "name": "Vaddarahalli (P)",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Vaddarahalli (P)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CN",
-    "name": "Chinakuruli",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Chinakuruli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KNZ",
-    "name": "Kannaganahalli",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Kannaganahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HDZ",
-    "name": "Hadhanuru",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Hadhanuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MRU",
-    "name": "Murukanahalli",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Murukanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "R",
-    "name": "Ranganathittu Station",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Ranganathittu Station",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "UKR",
-    "name": "Ukkada Road",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Ukkada Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SET",
-    "name": "Seethapura",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Seethapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KRS",
-    "name": "Krishnarajasagara",
-    "division": "K R Pete",
-    "type": "Junction",
-    "city": "Krishnarajasagara",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KTR",
-    "name": "Katteri",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Katteri",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BNG",
-    "name": "Bannamgadi",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Bannamgadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GNJ",
-    "name": "Ganjigeri",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Ganjigeri",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SKL",
-    "name": "Sankanahalli",
-    "division": "K R Pete",
-    "type": "Halt",
-    "city": "Sankanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HHL",
-    "name": "Hosaholalu",
-    "division": "K R Pete",
-    "type": "Regular",
-    "city": "Hosaholalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KKM",
-    "name": "K Kommenahalli",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "K Kommenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HHP",
-    "name": "Hariharapura",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Hariharapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "AKH",
-    "name": "Akkihebbalu",
-    "division": "Chunchanagiri",
-    "type": "Terminal",
-    "city": "Akkihebbalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KMH",
-    "name": "Kommenahalli",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Kommenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MRG",
-    "name": "Maragonahalli",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Maragonahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SARG",
-    "name": "Sarangi",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Sarangi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BILL",
-    "name": "Billenahalli",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Billenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NAY",
-    "name": "Nayakanahalli",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Nayakanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SBH",
-    "name": "Santhebachahalli",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Santhebachahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "VDS",
-    "name": "Vaddarahalli (S)",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Vaddarahalli (S)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HNV",
-    "name": "Honnavara",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Honnavara",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BZV",
-    "name": "Bhuvanahalli",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Bhuvanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BDN",
-    "name": "Bindiganavile",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Bindiganavile",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "PURA",
-    "name": "Pura (B)",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Pura (B)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KODH",
-    "name": "Kodi Hosuru",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Kodi Hosuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NRG",
-    "name": "Naragallu",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Naragallu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SHV",
-    "name": "Shivanahalli",
-    "division": "Chunchanagiri",
-    "type": "Halt",
-    "city": "Shivanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TP",
-    "name": "Thuppadamadu",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Thuppadamadu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BTM",
-    "name": "Bettada Mallenahalli",
-    "division": "Chunchanagiri",
-    "type": "Regular",
-    "city": "Bettada Mallenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BAL",
-    "name": "Balamuri",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Balamuri",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLGL",
-    "name": "Belagola",
-    "division": "K R S",
-    "type": "Terminal",
-    "city": "Belagola",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLV",
-    "name": "Belavattha",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Belavattha",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SY",
-    "name": "Shyadanahalli",
-    "division": "K R S",
-    "type": "Regular",
-    "city": "Shyadanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KESM",
-    "name": "Kesare",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Kesare",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DEVM",
-    "name": "Devanuru",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Devanuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "VEEM",
-    "name": "Veerangere",
-    "division": "K R S",
-    "type": "Regular - SU",
-    "city": "Veerangere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "AVK",
-    "name": "Aravattigekkoppalu",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Aravattigekkoppalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HUN",
-    "name": "Hunasanahalli",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Hunasanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YCR",
-    "name": "Yachenahalli Road",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Yachenahalli Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TUR",
-    "name": "Thuruganuru",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Thuruganuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YDZ",
-    "name": "Yadahalli",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Yadahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BNU",
-    "name": "Bannuru",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Bannuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "RGS",
-    "name": "Rangasamudra",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Rangasamudra",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SPH",
-    "name": "Senapathihalli",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Senapathihalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SOM",
-    "name": "Somanathapura",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Somanathapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SOSL",
-    "name": "Sosali",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Sosali",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GGR",
-    "name": "Gargeshwari",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Gargeshwari",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TNP",
-    "name": "Tirumakudalu Narsipura",
-    "division": "T Narasipura",
-    "type": "Regular - Terminal",
-    "city": "Tirumakudalu Narsipura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CNI",
-    "name": "Chowhalli Neelasoge",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Chowhalli Neelasoge",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HPR",
-    "name": "Hosapura",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Hosapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MRP",
-    "name": "Madapura",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Madapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CDH",
-    "name": "Chandahalli",
-    "division": "T Narasipura",
-    "type": "Halt",
-    "city": "Chandahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "VYH",
-    "name": "Vadeyandahalli",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Vadeyandahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TLG",
-    "name": "Talakadu Grama",
-    "division": "T Narasipura",
-    "type": "Regular",
-    "city": "Talakadu Grama",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TLT",
-    "name": "Talakadu Temple",
-    "division": "T Narasipura",
-    "type": "Terminal",
-    "city": "Talakadu Temple",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GTT",
-    "name": "Gutthalu",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Gutthalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BOTH",
-    "name": "Bhootanahosuru",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Bhootanahosuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MDL",
-    "name": "Madarahalli",
-    "division": "Mandya",
-    "type": "Halt",
-    "city": "Madarahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DDR",
-    "name": "Doddarasinakere",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "Doddarasinakere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KMB",
-    "name": "K M Doddi - Bharathi Nagar",
-    "division": "Mandya",
-    "type": "Regular",
-    "city": "K M Doddi - Bharathi Nagar",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MNI",
-    "name": "Manigere",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Manigere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TLW",
-    "name": "Tagalavadi",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Tagalavadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MLL",
-    "name": "Malavalli",
-    "division": "Kaveri",
-    "type": "Junction",
-    "city": "Malavalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NDM",
-    "name": "Nidaghatta (M)",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Nidaghatta (M)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GDW",
-    "name": "Gowdagere",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Gowdagere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MGL",
-    "name": "Megalapura",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Megalapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BSV",
-    "name": "Basavanapura",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Basavanapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BNS",
-    "name": "Banasamudra",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Banasamudra",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TRK",
-    "name": "Thoraikadanahalli",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Thoraikadanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CZL",
-    "name": "Chillapura",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Chillapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HLG",
-    "name": "Halaguru",
-    "division": "Kaveri",
-    "type": "Terminal",
-    "city": "Halaguru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DVP",
-    "name": "Devalingapura",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Devalingapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MCN",
-    "name": "Manchanahalli",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Manchanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SM",
-    "name": "Shivanasamudra",
-    "division": "Kaveri",
-    "type": "Junction",
-    "city": "Shivanasamudra",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SRX",
-    "name": "Satthegala Road",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Satthegala Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KVR",
-    "name": "Kaveri Terminal",
-    "division": "Kaveri",
-    "type": "Terminal",
-    "city": "Kaveri Terminal",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BLK",
-    "name": "Belakavadi",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Belakavadi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NRP",
-    "name": "Nanjarayanapura",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Nanjarayanapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SRM",
-    "name": "Saraguru (M)",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Saraguru (M)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MLY",
-    "name": "Maliyuru",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Maliyuru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KLK",
-    "name": "Kalkuni",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Kalkuni",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KIR",
-    "name": "Kirugavalu",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Kirugavalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CMM",
-    "name": "Chikkamulugudu",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Chikkamulugudu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "PURM",
-    "name": "Pura (M)",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Pura (M)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MNG",
-    "name": "Mangala",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Mangala",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SKS",
-    "name": "Santhe Kasalagere",
-    "division": "Mandya",
-    "type": "Regular - SU",
-    "city": "Santhe Kasalagere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SRZ",
-    "name": "Satthegala Grama",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Satthegala Grama",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "UGN",
-    "name": "Uganiya Road",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Uganiya Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DHN",
-    "name": "Dhanagere",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Dhanagere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SRQ",
-    "name": "Saraguru (K)",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Saraguru (K)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SQD",
-    "name": "Siddhainapura",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Siddhainapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KOL",
-    "name": "Kollegala",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Kollegala",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "UTM",
-    "name": "Utthamballi",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Utthamballi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TEER",
-    "name": "Teeramballi",
-    "division": "Kaveri",
-    "type": "Halt",
-    "city": "Teeramballi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "JUR",
-    "name": "Jayapura",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Jayapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TDM",
-    "name": "Tadimalangi",
-    "division": "Kaveri",
-    "type": "Regular",
-    "city": "Tadimalangi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "TKK",
-    "name": "Talakadu Kaveri River",
-    "division": "Kaveri",
-    "type": "Terminal",
-    "city": "Talakadu Kaveri River",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YRM",
-    "name": "Yaraganahalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Yaraganahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ALM",
-    "name": "Alanahalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Alanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NDAM",
-    "name": "Nadanahalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Nadanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BGM",
-    "name": "Bhugatagahalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Bhugatagahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CHRM",
-    "name": "Choranahalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Choranahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "VR",
-    "name": "Varuna",
-    "division": "Mysuru",
-    "type": "Regular",
-    "city": "Varuna",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DDK",
-    "name": "Dandikere",
-    "division": "Mysuru",
-    "type": "Halt",
-    "city": "Dandikere",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MOSM",
-    "name": "Mosambaiyanahalli",
-    "division": "Mysuru",
-    "type": "Regular",
-    "city": "Mosambaiyanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KLU",
-    "name": "Kiralu",
-    "division": "Mysuru",
-    "type": "Regular",
-    "city": "Kiralu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KHI",
-    "name": "Kumbrahalli",
-    "division": "Mysuru",
-    "type": "Halt",
-    "city": "Kumbrahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SMQ",
-    "name": "Someshwarapura",
-    "division": "Mysuru",
-    "type": "Halt",
-    "city": "Someshwarapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KDK",
-    "name": "Kadakola",
-    "division": "Mysuru",
-    "type": "Regular (JN)",
-    "city": "Kadakola",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DDZ",
-    "name": "Dhadadahalli",
-    "division": "Mysuru",
-    "type": "Halt",
-    "city": "Dhadadahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GRR",
-    "name": "Goruru",
-    "division": "Mysuru",
-    "type": "Regular",
-    "city": "Goruru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SRRO",
-    "name": "Shrirampura Road",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Shrirampura Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "LIP",
-    "name": "Lingambudhi Palya",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Lingambudhi Palya",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "DTT",
-    "name": "Dattagalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Dattagalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BOG",
-    "name": "Bogadhi",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Bogadhi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HOO",
-    "name": "Hootagalli",
-    "division": "Mysuru",
-    "type": "Regular - SU",
-    "city": "Hootagalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BHR",
-    "name": "Belavadi Huyilalu Road",
-    "division": "Bherya",
-    "type": "Regular - SU",
-    "city": "Belavadi Huyilalu Road",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ILW",
-    "name": "Ilawala",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Ilawala",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KRKN",
-    "name": "Karakanahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Karakanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YCHG",
-    "name": "Yachegowdanahalli",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Yachegowdanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SGK",
-    "name": "Sagarakatte",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Sagarakatte",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "LLD",
-    "name": "Lalandevanahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Lalandevanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "NZP",
-    "name": "Narayanapura",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Narayanapura",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MOO",
-    "name": "Moodalakoppalu",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Moodalakoppalu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KRN",
-    "name": "Krishnarajanagara",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Krishnarajanagara",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CDK",
-    "name": "Chandagalu (K)",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Chandagalu (K)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HMPK",
-    "name": "Hampapura (K)",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Hampapura (K)",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KGGK",
-    "name": "Kaggalibore Kaval",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Kaggalibore Kaval",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "CV",
-    "name": "Chikkavaddaradoddi",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Chikkavaddaradoddi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "KKZ",
-    "name": "Kakanahalli",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Kakanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HAS",
-    "name": "Hosa Agrahara",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Hosa Agrahara",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SGH",
-    "name": "Sagganahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Sagganahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "BHY",
-    "name": "Bherya",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Bherya",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SMO",
-    "name": "Somanahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Somanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SNK",
-    "name": "Sankarahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Sankarahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MER",
-    "name": "Meluru",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Meluru",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "ALL",
-    "name": "Alalakuppe",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Alalakuppe",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "MOE",
-    "name": "Moodalabeedu",
-    "division": "Bherya",
-    "type": "Regualr",
-    "city": "Moodalabeedu",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "SALI",
-    "name": "Saligrama",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Saligrama",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "YLH",
-    "name": "Yaladahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Yaladahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HNHI",
-    "name": "Honnenahalli",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Honnenahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "GML",
-    "name": "Gummanahalli",
-    "division": "Bherya",
-    "type": "Regular",
-    "city": "Gummanahalli",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "PSU",
-    "name": "Pashupathi",
-    "division": "Bherya",
-    "type": "Halt",
-    "city": "Pashupathi",
-    "zone": "South Western Railway"
-  },
-  {
-    "code": "HANA",
-    "name": "Hanasoge",
-    "division": "Bherya",
-    "type": "Terminal",
-    "city": "Hanasoge",
-    "zone": "South Western Railway"
-  }
+      "code": "CCH",
+      "name": "Chunchanagiri",
+      "division": "Northern Division",
+      "type": "Terminal",
+      "platforms": 3,
+      "city": "Chunchanagiri",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MDG",
+      "name": "Mudigere",
+      "division": "Northern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Mudigere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLG",
+      "name": "Belluru Grama",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Belluru Grama",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLC",
+      "name": "Belluru Cross",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Belluru Cross",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NLL",
+      "name": "Nelligere",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Nelligere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ABG",
+      "name": "Abbigere",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Abbigere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYP",
+      "name": "Mylarapattana",
+      "division": "Northern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Mylarapattana",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NGM",
+      "name": "Nagamangala",
+      "division": "Northern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Nagamangala",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NRK",
+      "name": "Neralekere",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Neralekere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KRD",
+      "name": "Karadahalli",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Karadahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BS",
+      "name": "Basaralu",
+      "division": "Northern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Basaralu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BB",
+      "name": "Baby",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Baby",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GDG",
+      "name": "Gudigenahalli",
+      "division": "Northern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Gudigenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLR",
+      "name": "Bilideglu Road",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Bilideglu Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KR",
+      "name": "Keragudu",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Keragudu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "Mandya",
+      "name": "ChikkabanasawadiCBN",
+      "division": "Regular",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "ChikkabanasawadiCBN",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CHM",
+      "name": "Chamalapura",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Chamalapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HNG",
+      "name": "Hanuganahalli",
+      "division": "Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Hanuganahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYAC",
+      "name": "Chikkamandya",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Chikkamandya",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYA",
+      "name": "Mandya Central",
+      "division": "Central Division",
+      "type": "Central JN",
+      "platforms": 5,
+      "city": "Mandya Central",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYAK",
+      "name": "Kallahalli (M)",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Kallahalli (M)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "IND",
+      "name": "Induvalu",
+      "division": "Induvalu Division",
+      "type": "Junction",
+      "platforms": 4,
+      "city": "Induvalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "Y",
+      "name": "Yeliyur",
+      "division": "Induvalu Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Yeliyur",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KLL",
+      "name": "Kalenahalli (M)",
+      "division": "Induvalu Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Kalenahalli (M)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TU",
+      "name": "Tubinakere",
+      "division": "Induvalu Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Tubinakere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GG",
+      "name": "Ganaguru",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Ganaguru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KSS",
+      "name": "K Shettyhalli",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "K Shettyhalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BBS",
+      "name": "Baburayanakoppalu",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Baburayanakoppalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "S",
+      "name": "Srirangapattana",
+      "division": "Southern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Srirangapattana",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NG",
+      "name": "Naguvanahalli",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Naguvanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KLS",
+      "name": "Kalasthawadi",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kalasthawadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NGN",
+      "name": "Naganahalli",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Naganahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYSE",
+      "name": "Mysuru Exchange",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 4,
+      "city": "Mysuru Exchange",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MET",
+      "name": "Metagalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Metagalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HBB",
+      "name": "Hebbalu",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 3,
+      "city": "Hebbalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HNK",
+      "name": "Hinkal",
+      "division": "Southern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Hinkal",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PAD",
+      "name": "Paduvarahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Paduvarahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYS",
+      "name": "Mysuru",
+      "division": "Southern Division",
+      "type": "Terminal",
+      "platforms": 4,
+      "city": "Mysuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYSS",
+      "name": "Sathagalli",
+      "division": "Southern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Sathagalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "RMM",
+      "name": "Rammanahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Rammanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HMP",
+      "name": "Hampapura",
+      "division": "Southern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Hampapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HBX",
+      "name": "Hebbadi",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hebbadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MHD",
+      "name": "Mahadevapura",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Mahadevapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MYKl",
+      "name": "Mandyadakoppalu",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Mandyadakoppalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ARA",
+      "name": "Arakere",
+      "division": "Induvalu Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Arakere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TGD",
+      "name": "Thadagawadi",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Thadagawadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KOD",
+      "name": "Kodiyala",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kodiyala",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KTT",
+      "name": "Kothathi",
+      "division": "Induvalu Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Kothathi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KYT",
+      "name": "Kyatumgere",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Kyatumgere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BOD",
+      "name": "Boodanuru",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Boodanuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HAN",
+      "name": "Hanakere",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Hanakere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GJJ",
+      "name": "Gejjalagere",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Gejjalagere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GOR",
+      "name": "Goravanahalli",
+      "division": "Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Goravanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MAD",
+      "name": "Madduru",
+      "division": "Eastern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Madduru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "RDS",
+      "name": "Rudrakshipura",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Rudrakshipura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NDX",
+      "name": "Nidaghatta",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Nidaghatta",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLE",
+      "name": "Belakere",
+      "division": "Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Belakere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SSH",
+      "name": "Shettyhalli",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Shettyhalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MLR",
+      "name": "Maluru",
+      "division": "Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Maluru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CPT",
+      "name": "Chennapattana",
+      "division": "Eastern Division",
+      "type": "Terminal",
+      "platforms": 3,
+      "city": "Chennapattana",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HMM",
+      "name": "Hemmanahalli",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hemmanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ATG",
+      "name": "Athaguru",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Athaguru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NIL",
+      "name": "Niluvagilu",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Niluvagilu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KES",
+      "name": "Kesthuru",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Kesthuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KLG",
+      "name": "Kelaghatta",
+      "division": "Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kelaghatta",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KP",
+      "name": "Koppa",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Koppa",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "AB",
+      "name": "Abalawadi",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Abalawadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HSG",
+      "name": "Hosagavi",
+      "division": "Eastern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Hosagavi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KW",
+      "name": "Kowdle",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Kowdle",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YDW",
+      "name": "Yadavanahalli",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Yadavanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YXW",
+      "name": "Yadawani",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Yadawani",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KOW",
+      "name": "Kodawatthi",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kodawatthi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KML",
+      "name": "Kamalapura",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kamalapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HYD",
+      "name": "Huliyurudurga",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Huliyurudurga",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HSH",
+      "name": "Hasige Hobli",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hasige Hobli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HOS",
+      "name": "Hosahalli (H)",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Hosahalli (H)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DDM",
+      "name": "Doddamavatthuru",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Doddamavatthuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KMP",
+      "name": "Kempanahalli",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kempanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SMT",
+      "name": "Santhemavatthuru",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Santhemavatthuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TRI",
+      "name": "Tarikere",
+      "division": "Northeast Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Tarikere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YCH",
+      "name": "Yachaghatta",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Yachaghatta",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HNP",
+      "name": "Hanumapura",
+      "division": "Northeast Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Hanumapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KUN",
+      "name": "Kunigal",
+      "division": "Northeast Division",
+      "type": "Terminal",
+      "platforms": 3,
+      "city": "Kunigal",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CND",
+      "name": "Chandagalu",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Chandagalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GD",
+      "name": "Gandalu",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Gandalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SH",
+      "name": "Shivalli",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Shivalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DEV",
+      "name": "Devarayapattana",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Devarayapattana",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DD",
+      "name": "Dudda",
+      "division": "Induvalu Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Dudda",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SOD",
+      "name": "Soudenahalli",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Soudenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MUD",
+      "name": "Muddaganduru",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Muddaganduru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HDG",
+      "name": "Hodaghatta",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hodaghatta",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TIR",
+      "name": "Thirumalapura",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Thirumalapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HT",
+      "name": "Hatna",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hatna",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SHM",
+      "name": "Shambhoonahalli",
+      "division": "North Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Shambhoonahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "JKK",
+      "name": "Jakkanahalli (P)",
+      "division": "North Central Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Jakkanahalli (P)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MLK",
+      "name": "Melukote",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Melukote",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SG",
+      "name": "Singapura",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Singapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PKLL",
+      "name": "Kallahalli (P)",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kallahalli (P)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KRP",
+      "name": "Krishnarajapete",
+      "division": "North Western Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Krishnarajapete",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HIR",
+      "name": "Hirekalale",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Hirekalale",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CHK",
+      "name": "Chikkahalli",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Chikkahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DOR",
+      "name": "Doranahalli",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Doranahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KKI",
+      "name": "Kikkeri",
+      "division": "North Western Division",
+      "type": "Terminal",
+      "platforms": 2,
+      "city": "Kikkeri",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YRH",
+      "name": "Yarahalli",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Yarahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "AVV",
+      "name": "Avverahalli",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Avverahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MCH",
+      "name": "Marachakanahalli",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Marachakanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HUL",
+      "name": "Hulikere",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Hulikere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KKR",
+      "name": "Kalenahalli (P) Kanaganamaradi Road",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kalenahalli (P) Kanaganamaradi Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SKT",
+      "name": "Sunkathonnuru",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Sunkathonnuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ATT",
+      "name": "Atthiganahalli",
+      "division": "North Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Atthiganahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MHX",
+      "name": "Mahadeshwarapura",
+      "division": "North Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Mahadeshwarapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NEE",
+      "name": "Neelanahalli",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Neelanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BSE",
+      "name": "Ballale - Seeranahalli",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Ballale - Seeranahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MSH",
+      "name": "M Shettyhalli",
+      "division": "North Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "M Shettyhalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "A",
+      "name": "Amruthi",
+      "division": "North Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Amruthi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NY",
+      "name": "Nyamanahalli",
+      "division": "North Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Nyamanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BYA",
+      "name": "Byadarahalli",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Byadarahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CK",
+      "name": "Chikkade",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Chikkade",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PDW",
+      "name": "Pandavapura",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Pandavapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "VDP",
+      "name": "Vaddarahalli (P)",
+      "division": "Induvalu Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Vaddarahalli (P)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CN",
+      "name": "Chinakuruli",
+      "division": "North West Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Chinakuruli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KNZ",
+      "name": "Kannaganahalli",
+      "division": "North West Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kannaganahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HDZ",
+      "name": "Hadhanuru",
+      "division": "North West Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hadhanuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MRU",
+      "name": "Murukanahalli",
+      "division": "North West Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Murukanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "R",
+      "name": "Ranganathittu Station",
+      "division": "South Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Ranganathittu Station",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "UKR",
+      "name": "Ukkada Road",
+      "division": "South Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Ukkada Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SET",
+      "name": "Seethapura",
+      "division": "South Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Seethapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KRS",
+      "name": "Krishnarajasagara",
+      "division": "South Western Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Krishnarajasagara",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KTR",
+      "name": "Katteri",
+      "division": "South Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Katteri",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BNG",
+      "name": "Bannamgadi",
+      "division": "South Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Bannamgadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GNJ",
+      "name": "Ganjigeri",
+      "division": "South Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Ganjigeri",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SKL",
+      "name": "Sankanahalli",
+      "division": "North West Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Sankanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HHL",
+      "name": "Hosaholalu",
+      "division": "North West Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hosaholalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KKM",
+      "name": "K Kommenahalli",
+      "division": "North West Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "K Kommenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HHP",
+      "name": "Hariharapura",
+      "division": "North West Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Hariharapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "AKH",
+      "name": "Akkihebbalu",
+      "division": "North West Central Division",
+      "type": "Terminal",
+      "platforms": 2,
+      "city": "Akkihebbalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KMH",
+      "name": "Kommenahalli",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kommenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MRG",
+      "name": "Maragonahalli",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Maragonahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SARG",
+      "name": "Sarangi",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Sarangi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BILL",
+      "name": "Billenahalli",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Billenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NAY",
+      "name": "Nayakanahalli",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Nayakanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SBH",
+      "name": "Santhebachahalli",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Santhebachahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "VDS",
+      "name": "Vaddarahalli (S)",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Vaddarahalli (S)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HNV",
+      "name": "Honnavara",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Honnavara",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BZV",
+      "name": "Bhuvanahalli",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Bhuvanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BDN",
+      "name": "Bindiganavile",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Bindiganavile",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PURA",
+      "name": "Pura (B)",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Pura (B)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KODH",
+      "name": "Kodi Hosuru",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kodi Hosuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NRG",
+      "name": "Naragallu",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Naragallu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SHV",
+      "name": "Shivanahalli",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Shivanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TP",
+      "name": "Thuppadamadu",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Thuppadamadu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BTM",
+      "name": "Bettada Mallenahalli",
+      "division": "North Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Bettada Mallenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BAL",
+      "name": "Balamuri",
+      "division": "South Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Balamuri",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLGL",
+      "name": "Belagola",
+      "division": "South Western Division",
+      "type": "Terminal",
+      "platforms": 3,
+      "city": "Belagola",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLV",
+      "name": "Belavattha",
+      "division": "South Western Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Belavattha",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SY",
+      "name": "Shyadanahalli",
+      "division": "South Western Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Shyadanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KESM",
+      "name": "Kesare",
+      "division": "South Western Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Kesare",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DEVM",
+      "name": "Devanuru",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Devanuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "VEEM",
+      "name": "Veerangere",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Veerangere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "AVK",
+      "name": "Aravattigekkoppalu",
+      "division": "South Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Aravattigekkoppalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HUN",
+      "name": "Hunasanahalli",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hunasanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YCR",
+      "name": "Yachenahalli Road",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Yachenahalli Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TUR",
+      "name": "Thuruganuru",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Thuruganuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YDZ",
+      "name": "Yadahalli",
+      "division": "South Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Yadahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BNU",
+      "name": "Bannuru",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Bannuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "RGS",
+      "name": "Rangasamudra",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Rangasamudra",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SPH",
+      "name": "Senapathihalli",
+      "division": "South Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Senapathihalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SOM",
+      "name": "Somanathapura",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Somanathapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SOSL",
+      "name": "Sosali",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Sosali",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GGR",
+      "name": "Gargeshwari",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Gargeshwari",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TNP",
+      "name": "Tirumakudalu Narsipura",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Tirumakudalu Narsipura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CNI",
+      "name": "Chowhalli Neelasoge",
+      "division": "South Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Chowhalli Neelasoge",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HPR",
+      "name": "Hosapura",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hosapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MRP",
+      "name": "Madapura",
+      "division": "South Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Madapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CDH",
+      "name": "Chandahalli",
+      "division": "South Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Chandahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "VYH",
+      "name": "Vadeyandahalli",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Vadeyandahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TLG",
+      "name": "Talakadu Grama",
+      "division": "South Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Talakadu Grama",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TLT",
+      "name": "Talakadu Temple",
+      "division": "South Central Division",
+      "type": "Terminal",
+      "platforms": 2,
+      "city": "Talakadu Temple",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GTT",
+      "name": "Gutthalu",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Gutthalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BOTH",
+      "name": "Bhootanahosuru",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Bhootanahosuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MDL",
+      "name": "Madarahalli",
+      "division": "Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Madarahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DDR",
+      "name": "Doddarasinakere",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Doddarasinakere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KMB",
+      "name": "K M Doddi - Bharathi Nagar",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "K M Doddi - Bharathi Nagar",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MNI",
+      "name": "Manigere",
+      "division": "Central Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Manigere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TLW",
+      "name": "Tagalavadi",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Tagalavadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MLL",
+      "name": "Malavalli",
+      "division": "South Eastern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Malavalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NDM",
+      "name": "Nidaghatta (M)",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Nidaghatta (M)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GDW",
+      "name": "Gowdagere",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Gowdagere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MGL",
+      "name": "Megalapura",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Megalapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BSV",
+      "name": "Basavanapura",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Basavanapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BNS",
+      "name": "Banasamudra",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Banasamudra",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TRK",
+      "name": "Thoraikadanahalli",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Thoraikadanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CZL",
+      "name": "Chillapura",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Chillapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HLG",
+      "name": "Halaguru",
+      "division": "South Eastern Division",
+      "type": "Terminal",
+      "platforms": 2,
+      "city": "Halaguru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DVP",
+      "name": "Devalingapura",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Devalingapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MCN",
+      "name": "Manchanahalli",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Manchanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SM",
+      "name": "Shivanasamudra",
+      "division": "South Eastern Division",
+      "type": "Junction",
+      "platforms": 3,
+      "city": "Shivanasamudra",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SRX",
+      "name": "Satthegala Road",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Satthegala Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KVR",
+      "name": "Kaveri Terminal",
+      "division": "South Eastern Division",
+      "type": "Terminal",
+      "platforms": 3,
+      "city": "Kaveri Terminal",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BLK",
+      "name": "Belakavadi",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Belakavadi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NRP",
+      "name": "Nanjarayanapura",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Nanjarayanapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SRM",
+      "name": "Saraguru (M)",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Saraguru (M)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MLY",
+      "name": "Maliyuru",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Maliyuru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KLK",
+      "name": "Kalkuni",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kalkuni",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KIR",
+      "name": "Kirugavalu",
+      "division": "Central Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Kirugavalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CMM",
+      "name": "Chikkamulugudu",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Chikkamulugudu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PURM",
+      "name": "Pura (M)",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Pura (M)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MNG",
+      "name": "Mangala",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Mangala",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SKS",
+      "name": "Santhe Kasalagere",
+      "division": "Central Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Santhe Kasalagere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SRZ",
+      "name": "Satthegala Grama",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Satthegala Grama",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "UGN",
+      "name": "Uganiya Road",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Uganiya Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DHN",
+      "name": "Dhanagere",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Dhanagere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SRQ",
+      "name": "Saraguru (K)",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Saraguru (K)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SQD",
+      "name": "Siddhainapura",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Siddhainapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KOL",
+      "name": "Kollegala",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Kollegala",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "UTM",
+      "name": "Utthamballi",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Utthamballi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TEER",
+      "name": "Teeramballi",
+      "division": "South Eastern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Teeramballi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "JUR",
+      "name": "Jayapura",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Jayapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TDM",
+      "name": "Tadimalangi",
+      "division": "South Eastern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Tadimalangi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "TKK",
+      "name": "Talakadu Kaveri River",
+      "division": "South Eastern Division",
+      "type": "Terminal",
+      "platforms": 2,
+      "city": "Talakadu Kaveri River",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YRM",
+      "name": "Yaraganahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Yaraganahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ALM",
+      "name": "Alanahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Alanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NDAM",
+      "name": "Nadanahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Nadanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BGM",
+      "name": "Bhugatagahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Bhugatagahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CHRM",
+      "name": "Choranahalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Choranahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "VR",
+      "name": "Varuna",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Varuna",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DDK",
+      "name": "Dandikere",
+      "division": "Southern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Dandikere",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MOSM",
+      "name": "Mosambaiyanahalli",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Mosambaiyanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KLU",
+      "name": "Kiralu",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kiralu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KHI",
+      "name": "Kumbrahalli",
+      "division": "Southern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kumbrahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SMQ",
+      "name": "Someshwarapura",
+      "division": "Southern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Someshwarapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KDK",
+      "name": "Kadakola",
+      "division": "Southern Division",
+      "type": "Regular (JN)",
+      "platforms": 3,
+      "city": "Kadakola",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DDZ",
+      "name": "Dhadadahalli",
+      "division": "Southern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Dhadadahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GRR",
+      "name": "Goruru",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Goruru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SRRO",
+      "name": "Shrirampura Road",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Shrirampura Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "LIP",
+      "name": "Lingambudhi Palya",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Lingambudhi Palya",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "DTT",
+      "name": "Dattagalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Dattagalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BOG",
+      "name": "Bogadhi",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 3,
+      "city": "Bogadhi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HOO",
+      "name": "Hootagalli",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Hootagalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BHR",
+      "name": "Belavadi Huyilalu Road",
+      "division": "Southern Division",
+      "type": "Regular - SU",
+      "platforms": 2,
+      "city": "Belavadi Huyilalu Road",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ILW",
+      "name": "Ilawala",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Ilawala",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KRKN",
+      "name": "Karakanahalli",
+      "division": "Southern Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Karakanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YCHG",
+      "name": "Yachegowdanahalli",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Yachegowdanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SGK",
+      "name": "Sagarakatte",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Sagarakatte",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "LLD",
+      "name": "Lalandevanahalli",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Lalandevanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "NZP",
+      "name": "Narayanapura",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Narayanapura",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MOO",
+      "name": "Moodalakoppalu",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Moodalakoppalu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KRN",
+      "name": "Krishnarajanagara",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Krishnarajanagara",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CDK",
+      "name": "Chandagalu (K)",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Chandagalu (K)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HMPK",
+      "name": "Hampapura (K)",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hampapura (K)",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KGGK",
+      "name": "Kaggalibore Kaval",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Kaggalibore Kaval",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "CV",
+      "name": "Chikkavaddaradoddi",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Chikkavaddaradoddi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KKZ",
+      "name": "Kakanahalli",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kakanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HAS",
+      "name": "Hosa Agrahara",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Hosa Agrahara",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SGH",
+      "name": "Sagganahalli",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Sagganahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BHY",
+      "name": "Bherya",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Bherya",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SMO",
+      "name": "Somanahalli",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Somanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SNK",
+      "name": "Sankarahalli",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Sankarahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MER",
+      "name": "Meluru",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Meluru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "ALL",
+      "name": "Alalakuppe",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Alalakuppe",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MOE",
+      "name": "Moodalabeedu",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Moodalabeedu",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "SALI",
+      "name": "Saligrama",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 3,
+      "city": "Saligrama",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "YLH",
+      "name": "Yaladahalli",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Yaladahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HNHI",
+      "name": "Honnenahalli",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Honnenahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "GML",
+      "name": "Gummanahalli",
+      "division": "Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Gummanahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PSU",
+      "name": "Pashupathi",
+      "division": "Western Division",
+      "type": "Halt",
+      "platforms": 2,
+      "city": "Pashupathi",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "HANA",
+      "name": "Hanasoge",
+      "division": "Western Division",
+      "type": "Terminal",
+      "platforms": 2,
+      "city": "Hanasoge",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "BVN",
+      "name": "Bevinahalli",
+      "division": "Induvalu Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Bevinahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KNT",
+      "name": "Kanthooru",
+      "division": "Kaveri Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kanthooru",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "KDM",
+      "name": "Kodimaranahalli",
+      "division": "North Western Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Kodimaranahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "MRDH",
+      "name": "Maradahalli",
+      "division": "Southern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Maradahalli",
+      "zone": "South Western Railway"
+    },
+  {
+      "code": "PDP",
+      "name": "Padavalapattana",
+      "division": "Northern Division",
+      "type": "Regular",
+      "platforms": 2,
+      "city": "Padavalapattana",
+      "zone": "South Western Railway"
+    }
 ];
 
 export const trainTypes = [
   'Express / Mail', 'Superfast', 'Rajdhani', 'Shatabdi', 'Duronto',
-  'Passenger', 'MEMU', 'EMU', 'Garib Rath', 'Special Trains',
+  'Passenger', 'MEMU', 'EMU', 'Garib Rath', 'Humsafar', 'Special Trains',
 ];
 
 export const trainTypeBadge = {
@@ -2160,6 +2472,7 @@ export const trainTypeBadge = {
   'MEMU': 'badge-memu',
   'EMU': 'badge-emu',
   'Garib Rath': 'badge-garib',
+  'Humsafar': 'badge-humsafar',
   'Special Trains': 'badge-special',
 };
 
@@ -2173,6 +2486,7 @@ export const trainTypeShort = {
   'MEMU': 'MEMU',
   'EMU': 'EMU',
   'Garib Rath': 'Garib Rath',
+  'Humsafar': 'Humsafar',
   'Special Trains': 'Special',
 };
 
@@ -2225,7 +2539,10898 @@ function makeTrain(config) {
     };
   }
 
-export const trains = [];
+export const trains = [
+  {
+    "trainNo": "20101",
+    "trainName": "Chunchanagiri - Kaveri T Mail",
+    "type": "Passenger",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:00",
+    "arrival": "09:28",
+    "journeyMinutes": 208,
+    "distanceKm": 167.2,
+    "origin": "Chunchanagiri",
+    "destination": "Kaveri Terminal",
+    "route": "Chunchanagiri - Kaveri Terminal",
+    "rsa": [
+      "20134",
+      "20133",
+      "20137",
+      "20138"
+    ],
+    "pairedNo": "20102",
+    "routeStations": [
+      "CCH",
+      "BLG",
+      "NLL",
+      "MYP",
+      "NGM",
+      "KRD",
+      "BS",
+      "BB",
+      "BLR",
+      "KR",
+      "CHM",
+      "MYA",
+      "GTT",
+      "DDR",
+      "KMB",
+      "TLW",
+      "MLL",
+      "SM",
+      "KVR"
+    ],
+    "stops": [
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "--",
+        "departure": "06:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "06:12",
+        "departure": "06:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.9,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "NLL",
+        "name": "Nelligere",
+        "arrival": "06:21",
+        "departure": "06:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 15.5,
+        "zone": "South Western Railway",
+        "address": "Nelligere Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "06:32",
+        "departure": "06:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 32.2,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "06:46",
+        "departure": "06:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "07:03",
+        "departure": "07:05",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 55.9,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "07:14",
+        "departure": "07:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.9,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "BB",
+        "name": "Baby",
+        "arrival": "07:26",
+        "departure": "07:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Baby Station"
+      },
+      {
+        "code": "BLR",
+        "name": "Bilideglu Road",
+        "arrival": "07:38",
+        "departure": "07:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 79.9,
+        "zone": "South Western Railway",
+        "address": "Bilideglu Road Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "07:44",
+        "departure": "07:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.6,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "CHM",
+        "name": "Chamalapura",
+        "arrival": "07:52",
+        "departure": "07:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.4,
+        "zone": "South Western Railway",
+        "address": "Chamalapura Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "08:02",
+        "departure": "08:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 100.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "08:17",
+        "departure": "08:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 103.1,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "08:28",
+        "departure": "08:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 117.2,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "08:34",
+        "departure": "08:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 121.1,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "TLW",
+        "name": "Tagalavadi",
+        "arrival": "08:44",
+        "departure": "08:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 129.7,
+        "zone": "South Western Railway",
+        "address": "Tagalavadi Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "08:54",
+        "departure": "08:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 137.2,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "09:14",
+        "departure": "09:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 160.8,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "09:28",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 167.2,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20102",
+    "trainName": "Chunchanagiri - Kaveri T Mail",
+    "type": "Passenger",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "15:00",
+    "arrival": "18:39",
+    "journeyMinutes": 219,
+    "distanceKm": 167.2,
+    "origin": "Kaveri Terminal",
+    "destination": "Chunchanagiri",
+    "route": "Kaveri Terminal - Chunchanagiri",
+    "rsa": [
+      "20134",
+      "20133",
+      "20137",
+      "20138"
+    ],
+    "pairedNo": "20101",
+    "routeStations": [
+      "KVR",
+      "SM",
+      "MLL",
+      "TLW",
+      "KMB",
+      "DDR",
+      "GTT",
+      "MYA",
+      "CHM",
+      "KR",
+      "BLR",
+      "BB",
+      "BS",
+      "KRD",
+      "NGM",
+      "MYP",
+      "NLL",
+      "BLG",
+      "CCH"
+    ],
+    "stops": [
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "--",
+        "departure": "15:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "15:09",
+        "departure": "15:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.4,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "15:32",
+        "departure": "15:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 30.0,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "TLW",
+        "name": "Tagalavadi",
+        "arrival": "15:47",
+        "departure": "15:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 37.5,
+        "zone": "South Western Railway",
+        "address": "Tagalavadi Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "15:57",
+        "departure": "15:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.1,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "16:03",
+        "departure": "16:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.0,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "16:15",
+        "departure": "16:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.1,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "16:22",
+        "departure": "16:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "CHM",
+        "name": "Chamalapura",
+        "arrival": "16:44",
+        "departure": "16:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 77.8,
+        "zone": "South Western Railway",
+        "address": "Chamalapura Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "16:52",
+        "departure": "16:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.6,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "BLR",
+        "name": "Bilideglu Road",
+        "arrival": "16:58",
+        "departure": "17:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 87.3,
+        "zone": "South Western Railway",
+        "address": "Bilideglu Road Station"
+      },
+      {
+        "code": "BB",
+        "name": "Baby",
+        "arrival": "17:10",
+        "departure": "17:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 96.2,
+        "zone": "South Western Railway",
+        "address": "Baby Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "17:19",
+        "departure": "17:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 102.3,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "17:33",
+        "departure": "17:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 111.3,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "17:47",
+        "departure": "17:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 125.0,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "18:05",
+        "departure": "18:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 135.0,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NLL",
+        "name": "Nelligere",
+        "arrival": "18:16",
+        "departure": "18:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 151.7,
+        "zone": "South Western Railway",
+        "address": "Nelligere Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "18:24",
+        "departure": "18:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 157.3,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "18:39",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 167.2,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20103",
+    "trainName": "Chunchanagiri - Chennapattana",
+    "type": "Express / Mail",
+    "zone": "ED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:00",
+    "arrival": "14:29",
+    "journeyMinutes": 209,
+    "distanceKm": 147.2,
+    "origin": "Chunchanagiri",
+    "destination": "Chennapattana",
+    "route": "Chunchanagiri - Chennapattana",
+    "rsa": [],
+    "pairedNo": "20104",
+    "routeStations": [
+      "CCH",
+      "BLG",
+      "NLL",
+      "MYP",
+      "NGM",
+      "KRD",
+      "BS",
+      "BB",
+      "BLR",
+      "KR",
+      "CHM",
+      "MYA",
+      "BOD",
+      "HAN",
+      "GJJ",
+      "MAD",
+      "NDX",
+      "SSH",
+      "CPT"
+    ],
+    "stops": [
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "--",
+        "departure": "11:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "11:10",
+        "departure": "11:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.9,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "NLL",
+        "name": "Nelligere",
+        "arrival": "11:22",
+        "departure": "11:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 15.5,
+        "zone": "South Western Railway",
+        "address": "Nelligere Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "11:38",
+        "departure": "11:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 32.2,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "11:50",
+        "departure": "11:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "12:05",
+        "departure": "12:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 55.9,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "12:17",
+        "departure": "12:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.9,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "BB",
+        "name": "Baby",
+        "arrival": "12:28",
+        "departure": "12:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Baby Station"
+      },
+      {
+        "code": "BLR",
+        "name": "Bilideglu Road",
+        "arrival": "12:39",
+        "departure": "12:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 79.9,
+        "zone": "South Western Railway",
+        "address": "Bilideglu Road Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "12:47",
+        "departure": "12:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.6,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "CHM",
+        "name": "Chamalapura",
+        "arrival": "12:57",
+        "departure": "12:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.4,
+        "zone": "South Western Railway",
+        "address": "Chamalapura Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "13:18",
+        "departure": "13:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 100.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "BOD",
+        "name": "Boodanuru",
+        "arrival": "13:35",
+        "departure": "13:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 107.7,
+        "zone": "South Western Railway",
+        "address": "Boodanuru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "13:43",
+        "departure": "13:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 112.9,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "13:51",
+        "departure": "13:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 115.6,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "13:59",
+        "departure": "14:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 121.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "NDX",
+        "name": "Nidaghatta",
+        "arrival": "14:10",
+        "departure": "14:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 127.9,
+        "zone": "South Western Railway",
+        "address": "Nidaghatta Station"
+      },
+      {
+        "code": "SSH",
+        "name": "Shettyhalli",
+        "arrival": "14:20",
+        "departure": "14:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 137.7,
+        "zone": "South Western Railway",
+        "address": "Shettyhalli Station"
+      },
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "14:29",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 147.2,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20104",
+    "trainName": "Chunchanagiri - Chennapattana",
+    "type": "Express / Mail",
+    "zone": "ED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:30",
+    "arrival": "19:45",
+    "journeyMinutes": 195,
+    "distanceKm": 147.2,
+    "origin": "Chennapattana",
+    "destination": "Chunchanagiri",
+    "route": "Chennapattana - Chunchanagiri",
+    "rsa": [],
+    "pairedNo": "20103",
+    "routeStations": [
+      "CPT",
+      "SSH",
+      "NDX",
+      "MAD",
+      "GJJ",
+      "HAN",
+      "BOD",
+      "MYA",
+      "CHM",
+      "KR",
+      "BLR",
+      "BB",
+      "BS",
+      "KRD",
+      "NGM",
+      "MYP",
+      "NLL",
+      "BLG",
+      "CCH"
+    ],
+    "stops": [
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "--",
+        "departure": "16:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      },
+      {
+        "code": "SSH",
+        "name": "Shettyhalli",
+        "arrival": "16:39",
+        "departure": "16:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.9,
+        "zone": "South Western Railway",
+        "address": "Shettyhalli Station"
+      },
+      {
+        "code": "NDX",
+        "name": "Nidaghatta",
+        "arrival": "16:50",
+        "departure": "16:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 15.5,
+        "zone": "South Western Railway",
+        "address": "Nidaghatta Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "17:00",
+        "departure": "17:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 32.2,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "17:09",
+        "departure": "17:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "17:17",
+        "departure": "17:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 55.9,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "BOD",
+        "name": "Boodanuru",
+        "arrival": "17:25",
+        "departure": "17:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.9,
+        "zone": "South Western Railway",
+        "address": "Boodanuru Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "17:36",
+        "departure": "17:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "CHM",
+        "name": "Chamalapura",
+        "arrival": "17:56",
+        "departure": "17:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 79.9,
+        "zone": "South Western Railway",
+        "address": "Chamalapura Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "18:05",
+        "departure": "18:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.6,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "BLR",
+        "name": "Bilideglu Road",
+        "arrival": "18:13",
+        "departure": "18:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.4,
+        "zone": "South Western Railway",
+        "address": "Bilideglu Road Station"
+      },
+      {
+        "code": "BB",
+        "name": "Baby",
+        "arrival": "18:23",
+        "departure": "18:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 100.0,
+        "zone": "South Western Railway",
+        "address": "Baby Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "18:31",
+        "departure": "18:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 107.7,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "18:45",
+        "departure": "18:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 112.9,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "18:59",
+        "departure": "19:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 115.6,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "19:14",
+        "departure": "19:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 121.1,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NLL",
+        "name": "Nelligere",
+        "arrival": "19:26",
+        "departure": "19:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 127.9,
+        "zone": "South Western Railway",
+        "address": "Nelligere Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "19:34",
+        "departure": "19:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 137.7,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "19:45",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 147.2,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20105",
+    "trainName": "Mysuru T - Chunchanagiri",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:00",
+    "arrival": "10:00",
+    "journeyMinutes": 240,
+    "distanceKm": 161.5,
+    "origin": "Mysuru",
+    "destination": "Chunchanagiri",
+    "route": "Mysuru - Chunchanagiri",
+    "rsa": [],
+    "pairedNo": "20106",
+    "routeStations": [
+      "MYS",
+      "HNK",
+      "HBB",
+      "KLS",
+      "S",
+      "GG",
+      "TU",
+      "Y",
+      "IND",
+      "MYA",
+      "CHM",
+      "KR",
+      "BLR",
+      "BB",
+      "BS",
+      "KRD",
+      "NGM",
+      "MYP",
+      "NLL",
+      "BLG",
+      "CCH"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "06:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "06:11",
+        "departure": "06:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.3,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "06:23",
+        "departure": "06:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.1,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "06:40",
+        "departure": "06:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.8,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "06:50",
+        "departure": "06:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "07:04",
+        "departure": "07:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.8,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "07:13",
+        "departure": "07:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.2,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "07:22",
+        "departure": "07:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 53.1,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "07:29",
+        "departure": "07:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 56.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "07:42",
+        "departure": "07:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "CHM",
+        "name": "Chamalapura",
+        "arrival": "07:59",
+        "departure": "08:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.1,
+        "zone": "South Western Railway",
+        "address": "Chamalapura Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "08:07",
+        "departure": "08:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 77.9,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "BLR",
+        "name": "Bilideglu Road",
+        "arrival": "08:15",
+        "departure": "08:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 81.6,
+        "zone": "South Western Railway",
+        "address": "Bilideglu Road Station"
+      },
+      {
+        "code": "BB",
+        "name": "Baby",
+        "arrival": "08:25",
+        "departure": "08:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.5,
+        "zone": "South Western Railway",
+        "address": "Baby Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "08:34",
+        "departure": "08:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 96.6,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "08:48",
+        "departure": "08:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 105.6,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "09:03",
+        "departure": "09:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 119.3,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "09:19",
+        "departure": "09:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 129.3,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NLL",
+        "name": "Nelligere",
+        "arrival": "09:40",
+        "departure": "09:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 146.0,
+        "zone": "South Western Railway",
+        "address": "Nelligere Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "09:48",
+        "departure": "09:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 151.6,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "10:00",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 161.5,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20106",
+    "trainName": "Mysuru T - Chunchanagiri",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:00",
+    "arrival": "19:55",
+    "journeyMinutes": 235,
+    "distanceKm": 161.5,
+    "origin": "Chunchanagiri",
+    "destination": "Mysuru",
+    "route": "Chunchanagiri - Mysuru",
+    "rsa": [],
+    "pairedNo": "20105",
+    "routeStations": [
+      "CCH",
+      "BLG",
+      "NLL",
+      "MYP",
+      "NGM",
+      "KRD",
+      "BS",
+      "BB",
+      "BLR",
+      "KR",
+      "CHM",
+      "MYA",
+      "IND",
+      "Y",
+      "TU",
+      "GG",
+      "S",
+      "KLS",
+      "HBB",
+      "HNK",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "--",
+        "departure": "16:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "16:12",
+        "departure": "16:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.9,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "NLL",
+        "name": "Nelligere",
+        "arrival": "16:20",
+        "departure": "16:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 15.5,
+        "zone": "South Western Railway",
+        "address": "Nelligere Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "16:40",
+        "departure": "16:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 32.2,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "16:55",
+        "departure": "16:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "17:12",
+        "departure": "17:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 55.9,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "17:23",
+        "departure": "17:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.9,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "BB",
+        "name": "Baby",
+        "arrival": "17:34",
+        "departure": "17:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Baby Station"
+      },
+      {
+        "code": "BLR",
+        "name": "Bilideglu Road",
+        "arrival": "17:44",
+        "departure": "17:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 79.9,
+        "zone": "South Western Railway",
+        "address": "Bilideglu Road Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "17:52",
+        "departure": "17:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.6,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "CHM",
+        "name": "Chamalapura",
+        "arrival": "18:00",
+        "departure": "18:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.4,
+        "zone": "South Western Railway",
+        "address": "Chamalapura Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "18:14",
+        "departure": "18:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 100.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:25",
+        "departure": "18:32",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 105.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "18:37",
+        "departure": "18:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 108.4,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "18:45",
+        "departure": "18:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 112.3,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "18:58",
+        "departure": "19:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 117.7,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "19:09",
+        "departure": "19:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 128.2,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "19:20",
+        "departure": "19:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 135.7,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "19:34",
+        "departure": "19:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 149.4,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "19:44",
+        "departure": "19:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 154.2,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "19:55",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 161.5,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20107",
+    "trainName": "Mail",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:00",
+    "arrival": "09:01",
+    "journeyMinutes": 181,
+    "distanceKm": 108.7,
+    "origin": "Mysuru",
+    "destination": "Chennapattana",
+    "route": "Mysuru - Chennapattana",
+    "rsa": [
+      "20136",
+      "20135"
+    ],
+    "pairedNo": "20108",
+    "routeStations": [
+      "MYS",
+      "HNK",
+      "HBB",
+      "KLS",
+      "S",
+      "GG",
+      "TU",
+      "Y",
+      "IND",
+      "MYA",
+      "BOD",
+      "HAN",
+      "GJJ",
+      "MAD",
+      "NDX",
+      "SSH",
+      "CPT"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "06:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "06:11",
+        "departure": "06:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.3,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "06:23",
+        "departure": "06:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.1,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "06:40",
+        "departure": "06:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.8,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "06:52",
+        "departure": "06:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "07:09",
+        "departure": "07:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.8,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "07:16",
+        "departure": "07:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.2,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "07:26",
+        "departure": "07:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 53.1,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "07:34",
+        "departure": "07:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 56.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "07:47",
+        "departure": "07:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "BOD",
+        "name": "Boodanuru",
+        "arrival": "08:01",
+        "departure": "08:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 69.2,
+        "zone": "South Western Railway",
+        "address": "Boodanuru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "08:09",
+        "departure": "08:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 74.4,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "08:16",
+        "departure": "08:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 77.1,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "08:24",
+        "departure": "08:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 82.6,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "NDX",
+        "name": "Nidaghatta",
+        "arrival": "08:36",
+        "departure": "08:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.4,
+        "zone": "South Western Railway",
+        "address": "Nidaghatta Station"
+      },
+      {
+        "code": "SSH",
+        "name": "Shettyhalli",
+        "arrival": "08:49",
+        "departure": "08:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 99.2,
+        "zone": "South Western Railway",
+        "address": "Shettyhalli Station"
+      },
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "09:01",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 108.7,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20108",
+    "trainName": "Mysuru T - Chennapattana",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:00",
+    "arrival": "18:55",
+    "journeyMinutes": 175,
+    "distanceKm": 108.7,
+    "origin": "Chennapattana",
+    "destination": "Mysuru",
+    "route": "Chennapattana - Mysuru",
+    "rsa": [
+      "20136",
+      "20135"
+    ],
+    "pairedNo": "20107",
+    "routeStations": [
+      "CPT",
+      "SSH",
+      "NDX",
+      "MAD",
+      "GJJ",
+      "HAN",
+      "BOD",
+      "MYA",
+      "IND",
+      "Y",
+      "TU",
+      "GG",
+      "S",
+      "KLS",
+      "HBB",
+      "HNK",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "--",
+        "departure": "16:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      },
+      {
+        "code": "SSH",
+        "name": "Shettyhalli",
+        "arrival": "16:10",
+        "departure": "16:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.5,
+        "zone": "South Western Railway",
+        "address": "Shettyhalli Station"
+      },
+      {
+        "code": "NDX",
+        "name": "Nidaghatta",
+        "arrival": "16:21",
+        "departure": "16:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.3,
+        "zone": "South Western Railway",
+        "address": "Nidaghatta Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "16:33",
+        "departure": "16:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "16:43",
+        "departure": "16:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 31.6,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "16:50",
+        "departure": "16:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 34.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "BOD",
+        "name": "Boodanuru",
+        "arrival": "16:58",
+        "departure": "17:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 39.5,
+        "zone": "South Western Railway",
+        "address": "Boodanuru Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "17:09",
+        "departure": "17:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "17:20",
+        "departure": "17:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 52.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "17:32",
+        "departure": "17:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 55.6,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "17:39",
+        "departure": "17:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 59.5,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "17:49",
+        "departure": "17:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.9,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "18:03",
+        "departure": "18:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 75.4,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "18:18",
+        "departure": "18:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 82.9,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "18:32",
+        "departure": "18:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 96.6,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "18:44",
+        "departure": "18:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 101.4,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "18:55",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 108.7,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20109",
+    "trainName": "Vishweshwaraiah Express",
+    "type": "Express / Mail",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "07:00",
+    "arrival": "08:22",
+    "journeyMinutes": 82,
+    "distanceKm": 46.6,
+    "origin": "Mandya Central",
+    "destination": "Mysuru",
+    "route": "Mandya Central - Mysuru",
+    "rsa": [],
+    "pairedNo": "20110",
+    "routeStations": [
+      "MYA",
+      "IND",
+      "KTT",
+      "KOD",
+      "ARA",
+      "MHD",
+      "RMM",
+      "MYSS",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "07:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "07:11",
+        "departure": "07:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "07:27",
+        "departure": "07:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.7,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "KOD",
+        "name": "Kodiyala",
+        "arrival": "07:37",
+        "departure": "07:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 16.7,
+        "zone": "South Western Railway",
+        "address": "Kodiyala Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "07:45",
+        "departure": "07:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 23.3,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "MHD",
+        "name": "Mahadevapura",
+        "arrival": "07:54",
+        "departure": "07:56",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.1,
+        "zone": "South Western Railway",
+        "address": "Mahadevapura Station"
+      },
+      {
+        "code": "RMM",
+        "name": "Rammanahalli",
+        "arrival": "08:04",
+        "departure": "08:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 38.1,
+        "zone": "South Western Railway",
+        "address": "Rammanahalli Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "08:09",
+        "departure": "08:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 40.5,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "08:22",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.6,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20110",
+    "trainName": "Vishweshwaraiah Express",
+    "type": "Express / Mail",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "17:00",
+    "arrival": "18:21",
+    "journeyMinutes": 81,
+    "distanceKm": 46.6,
+    "origin": "Mysuru",
+    "destination": "Mandya Central",
+    "route": "Mysuru - Mandya Central",
+    "rsa": [],
+    "pairedNo": "20109",
+    "routeStations": [
+      "MYS",
+      "MYSS",
+      "RMM",
+      "MHD",
+      "ARA",
+      "KOD",
+      "KTT",
+      "IND",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "17:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "17:09",
+        "departure": "17:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.1,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "RMM",
+        "name": "Rammanahalli",
+        "arrival": "17:16",
+        "departure": "17:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 8.5,
+        "zone": "South Western Railway",
+        "address": "Rammanahalli Station"
+      },
+      {
+        "code": "MHD",
+        "name": "Mahadevapura",
+        "arrival": "17:26",
+        "departure": "17:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.5,
+        "zone": "South Western Railway",
+        "address": "Mahadevapura Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "17:33",
+        "departure": "17:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 23.3,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "KOD",
+        "name": "Kodiyala",
+        "arrival": "17:43",
+        "departure": "17:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 29.9,
+        "zone": "South Western Railway",
+        "address": "Kodiyala Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "17:51",
+        "departure": "17:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.9,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:04",
+        "departure": "18:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.2,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "18:21",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.6,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20111",
+    "trainName": "Melukote Exp",
+    "type": "Express / Mail",
+    "zone": "NW",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "08:20",
+    "arrival": "10:25",
+    "journeyMinutes": 125,
+    "distanceKm": 71.0,
+    "origin": "Mandya Central",
+    "destination": "Krishnarajapete",
+    "route": "Mandya Central - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "20112",
+    "routeStations": [
+      "MYA",
+      "MYAK",
+      "IND",
+      "CND",
+      "SH",
+      "DD",
+      "JKK",
+      "MLK",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "08:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "MYAK",
+        "name": "Kallahalli (M)",
+        "arrival": "08:24",
+        "departure": "08:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 2.7,
+        "zone": "South Western Railway",
+        "address": "Kallahalli (M) Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "08:31",
+        "departure": "08:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "CND",
+        "name": "Chandagalu",
+        "arrival": "08:46",
+        "departure": "08:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.5,
+        "zone": "South Western Railway",
+        "address": "Chandagalu Station"
+      },
+      {
+        "code": "SH",
+        "name": "Shivalli",
+        "arrival": "09:00",
+        "departure": "09:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.9,
+        "zone": "South Western Railway",
+        "address": "Shivalli Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "09:10",
+        "departure": "09:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.8,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "JKK",
+        "name": "Jakkanahalli (P)",
+        "arrival": "09:39",
+        "departure": "09:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.5,
+        "zone": "South Western Railway",
+        "address": "Jakkanahalli (P) Station"
+      },
+      {
+        "code": "MLK",
+        "name": "Melukote",
+        "arrival": "09:48",
+        "departure": "09:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 48.9,
+        "zone": "South Western Railway",
+        "address": "Melukote Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "10:25",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20112",
+    "trainName": "Melukote Exp",
+    "type": "Express / Mail",
+    "zone": "NW",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:40",
+    "arrival": "12:48",
+    "journeyMinutes": 128,
+    "distanceKm": 71.0,
+    "origin": "Krishnarajapete",
+    "destination": "Mandya Central",
+    "route": "Krishnarajapete - Mandya Central",
+    "rsa": [],
+    "pairedNo": "20111",
+    "routeStations": [
+      "KRP",
+      "MLK",
+      "JKK",
+      "DD",
+      "SH",
+      "CND",
+      "IND",
+      "MYAK",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "10:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "MLK",
+        "name": "Melukote",
+        "arrival": "11:14",
+        "departure": "11:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.1,
+        "zone": "South Western Railway",
+        "address": "Melukote Station"
+      },
+      {
+        "code": "JKK",
+        "name": "Jakkanahalli (P)",
+        "arrival": "11:24",
+        "departure": "11:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 27.5,
+        "zone": "South Western Railway",
+        "address": "Jakkanahalli (P) Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "11:52",
+        "departure": "11:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.2,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "SH",
+        "name": "Shivalli",
+        "arrival": "12:05",
+        "departure": "12:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 51.1,
+        "zone": "South Western Railway",
+        "address": "Shivalli Station"
+      },
+      {
+        "code": "CND",
+        "name": "Chandagalu",
+        "arrival": "12:18",
+        "departure": "12:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 59.5,
+        "zone": "South Western Railway",
+        "address": "Chandagalu Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "12:30",
+        "departure": "12:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYAK",
+        "name": "Kallahalli (M)",
+        "arrival": "12:40",
+        "departure": "12:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 68.3,
+        "zone": "South Western Railway",
+        "address": "Kallahalli (M) Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "12:48",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20113",
+    "trainName": "Gokula Exp",
+    "type": "Express / Mail",
+    "zone": "SE",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:00",
+    "arrival": "12:59",
+    "journeyMinutes": 239,
+    "distanceKm": 134.2,
+    "origin": "Kaveri Terminal",
+    "destination": "Krishnarajapete",
+    "route": "Kaveri Terminal - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "20114",
+    "routeStations": [
+      "KVR",
+      "SM",
+      "MLL",
+      "KMB",
+      "DDR",
+      "GTT",
+      "MYA",
+      "IND",
+      "Y",
+      "TU",
+      "BYA",
+      "CK",
+      "PDW",
+      "CN",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "--",
+        "departure": "09:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "09:10",
+        "departure": "09:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.4,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "09:48",
+        "departure": "09:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 30.2,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "10:16",
+        "departure": "10:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.3,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "10:24",
+        "departure": "10:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.2,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "10:46",
+        "departure": "10:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.3,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "10:54",
+        "departure": "11:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.4,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:10",
+        "departure": "11:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.8,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "11:20",
+        "departure": "11:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 75.8,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "11:35",
+        "departure": "11:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 84.7,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "BYA",
+        "name": "Byadarahalli",
+        "arrival": "11:40",
+        "departure": "11:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.2,
+        "zone": "South Western Railway",
+        "address": "Byadarahalli Station"
+      },
+      {
+        "code": "CK",
+        "name": "Chikkade",
+        "arrival": "11:52",
+        "departure": "11:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 96.8,
+        "zone": "South Western Railway",
+        "address": "Chikkade Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "11:59",
+        "departure": "12:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 100.5,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "12:24",
+        "departure": "12:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 114.7,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "12:59",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 134.2,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20114",
+    "trainName": "Gokula Exp",
+    "type": "Express / Mail",
+    "zone": "SE",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "13:50",
+    "arrival": "17:49",
+    "journeyMinutes": 239,
+    "distanceKm": 134.2,
+    "origin": "Krishnarajapete",
+    "destination": "Kaveri Terminal",
+    "route": "Krishnarajapete - Kaveri Terminal",
+    "rsa": [],
+    "pairedNo": "20113",
+    "routeStations": [
+      "KRP",
+      "CN",
+      "PDW",
+      "CK",
+      "BYA",
+      "TU",
+      "Y",
+      "IND",
+      "MYA",
+      "GTT",
+      "DDR",
+      "KMB",
+      "MLL",
+      "SM",
+      "KVR"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "13:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "14:23",
+        "departure": "14:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.5,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "14:47",
+        "departure": "14:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.7,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "CK",
+        "name": "Chikkade",
+        "arrival": "14:56",
+        "departure": "14:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 37.4,
+        "zone": "South Western Railway",
+        "address": "Chikkade Station"
+      },
+      {
+        "code": "BYA",
+        "name": "Byadarahalli",
+        "arrival": "15:07",
+        "departure": "15:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 44.0,
+        "zone": "South Western Railway",
+        "address": "Byadarahalli Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "15:11",
+        "departure": "14:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.5,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "15:28",
+        "departure": "15:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 58.4,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "15:34",
+        "departure": "15:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "15:49",
+        "departure": "15:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 66.8,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "16:01",
+        "departure": "16:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 69.9,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "16:34",
+        "departure": "16:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 84.0,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "16:31",
+        "departure": "16:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 87.9,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "16:58",
+        "departure": "17:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 104.0,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "17:36",
+        "departure": "17:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 127.8,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "17:49",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 134.2,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20115",
+    "trainName": "Kaveri Exp",
+    "type": "Express / Mail",
+    "zone": "SW",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:45",
+    "arrival": "14:21",
+    "journeyMinutes": 216,
+    "distanceKm": 121.3,
+    "origin": "Kaveri Terminal",
+    "destination": "Krishnarajasagara",
+    "route": "Kaveri Terminal - Krishnarajasagara",
+    "rsa": [],
+    "pairedNo": "20116",
+    "routeStations": [
+      "KVR",
+      "SM",
+      "MLL",
+      "KMB",
+      "DDR",
+      "GTT",
+      "MYA",
+      "IND",
+      "Y",
+      "TU",
+      "GG",
+      "S",
+      "R",
+      "KRS"
+    ],
+    "stops": [
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "--",
+        "departure": "10:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "10:55",
+        "departure": "10:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.4,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "11:34",
+        "departure": "11:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 30.2,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "12:01",
+        "departure": "12:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.3,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "12:09",
+        "departure": "12:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.2,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "12:31",
+        "departure": "12:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.3,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "12:39",
+        "departure": "12:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.4,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "12:53",
+        "departure": "12:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.8,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "13:03",
+        "departure": "13:04",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 75.8,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "13:17",
+        "departure": "13:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 84.7,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "13:28",
+        "departure": "13:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.1,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "13:45",
+        "departure": "13:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 100.6,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "R",
+        "name": "Ranganathittu Station",
+        "arrival": "14:00",
+        "departure": "14:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 107.8,
+        "zone": "South Western Railway",
+        "address": "Ranganathittu Station Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "14:21",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 121.3,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20116",
+    "trainName": "Kaveri Exp",
+    "type": "Express / Mail",
+    "zone": "SW",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "14:55",
+    "arrival": "18:34",
+    "journeyMinutes": 219,
+    "distanceKm": 121.3,
+    "origin": "Krishnarajasagara",
+    "destination": "Kaveri Terminal",
+    "route": "Krishnarajasagara - Kaveri Terminal",
+    "rsa": [],
+    "pairedNo": "20115",
+    "routeStations": [
+      "KRS",
+      "R",
+      "S",
+      "GG",
+      "TU",
+      "Y",
+      "IND",
+      "MYA",
+      "GTT",
+      "DDR",
+      "KMB",
+      "MLL",
+      "SM",
+      "KVR"
+    ],
+    "stops": [
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "--",
+        "departure": "14:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "R",
+        "name": "Ranganathittu Station",
+        "arrival": "15:15",
+        "departure": "15:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 13.5,
+        "zone": "South Western Railway",
+        "address": "Ranganathittu Station Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "15:27",
+        "departure": "15:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.7,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "15:47",
+        "departure": "15:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 31.2,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "15:56",
+        "departure": "15:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 36.6,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "16:15",
+        "departure": "16:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.5,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "16:21",
+        "departure": "16:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 48.5,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "16:34",
+        "departure": "16:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 53.9,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "16:45",
+        "departure": "16:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 57.0,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "17:09",
+        "departure": "17:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.1,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "17:16",
+        "departure": "17:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 75.0,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "17:42",
+        "departure": "17:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 91.1,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "18:21",
+        "departure": "18:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 114.9,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "18:34",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 121.3,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20117",
+    "trainName": "KR Pete Express",
+    "type": "Express / Mail",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:20",
+    "arrival": "13:17",
+    "journeyMinutes": 177,
+    "distanceKm": 97.9,
+    "origin": "Mandya Central",
+    "destination": "Krishnarajapete",
+    "route": "Mandya Central - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "20118",
+    "routeStations": [
+      "MYA",
+      "MYAK",
+      "IND",
+      "Y",
+      "TU",
+      "GG",
+      "S",
+      "R",
+      "KRS",
+      "GNJ",
+      "HHL",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "10:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "MYAK",
+        "name": "Kallahalli (M)",
+        "arrival": "10:25",
+        "departure": "10:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 2.7,
+        "zone": "South Western Railway",
+        "address": "Kallahalli (M) Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "10:34",
+        "departure": "10:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "10:44",
+        "departure": "10:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 8.4,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "10:58",
+        "departure": "11:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 17.3,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "11:10",
+        "departure": "11:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.7,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "11:27",
+        "departure": "11:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.2,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "R",
+        "name": "Ranganathittu Station",
+        "arrival": "11:42",
+        "departure": "11:43",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 40.4,
+        "zone": "South Western Railway",
+        "address": "Ranganathittu Station Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "12:03",
+        "departure": "12:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 53.9,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "GNJ",
+        "name": "Ganjigeri",
+        "arrival": "12:46",
+        "departure": "12:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 79.0,
+        "zone": "South Western Railway",
+        "address": "Ganjigeri Station"
+      },
+      {
+        "code": "HHL",
+        "name": "Hosaholalu",
+        "arrival": "13:11",
+        "departure": "13:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 94.7,
+        "zone": "South Western Railway",
+        "address": "Hosaholalu Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "13:17",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 97.9,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20118",
+    "trainName": "Mandya Express",
+    "type": "Express / Mail",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "13:47",
+    "arrival": "16:42",
+    "journeyMinutes": 175,
+    "distanceKm": 88.9,
+    "origin": "Krishnarajapete",
+    "destination": "Mandya Central",
+    "route": "Krishnarajapete - Mandya Central",
+    "rsa": [],
+    "pairedNo": "20117",
+    "routeStations": [
+      "KRP",
+      "HHL",
+      "GNJ",
+      "KRS",
+      "R",
+      "S",
+      "GG",
+      "TU",
+      "Y",
+      "IND",
+      "MYAK",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "13:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "HHL",
+        "name": "Hosaholalu",
+        "arrival": "13:52",
+        "departure": "13:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 3.2,
+        "zone": "South Western Railway",
+        "address": "Hosaholalu Station"
+      },
+      {
+        "code": "GNJ",
+        "name": "Ganjigeri",
+        "arrival": "14:17",
+        "departure": "14:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 18.9,
+        "zone": "South Western Railway",
+        "address": "Ganjigeri Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "14:55",
+        "departure": "15:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 44.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "R",
+        "name": "Ranganathittu Station",
+        "arrival": "15:20",
+        "departure": "15:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 57.5,
+        "zone": "South Western Railway",
+        "address": "Ranganathittu Station Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "15:31",
+        "departure": "15:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.7,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "15:51",
+        "departure": "15:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 66.2,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "16:00",
+        "departure": "16:04",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.6,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "16:17",
+        "departure": "16:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 80.5,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "16:23",
+        "departure": "16:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.5,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYAK",
+        "name": "Kallahalli (M)",
+        "arrival": "16:36",
+        "departure": "16:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 86.2,
+        "zone": "South Western Railway",
+        "address": "Kallahalli (M) Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "16:42",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 88.9,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20123",
+    "trainName": "Krishna Express",
+    "type": "Express / Mail",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:15",
+    "arrival": "12:24",
+    "journeyMinutes": 69,
+    "distanceKm": 51.8,
+    "origin": "Induvalu",
+    "destination": "Belagola",
+    "route": "Induvalu - Belagola",
+    "rsa": [],
+    "pairedNo": "20124",
+    "routeStations": [
+      "IND",
+      "TU",
+      "BBS",
+      "S",
+      "R",
+      "KRS",
+      "BAL",
+      "BLGL"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "11:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "11:22",
+        "departure": "11:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.6,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "BBS",
+        "name": "Baburayanakoppalu",
+        "arrival": "11:35",
+        "departure": "11:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 23.6,
+        "zone": "South Western Railway",
+        "address": "Baburayanakoppalu Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "11:45",
+        "departure": "11:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.5,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "R",
+        "name": "Ranganathittu Station",
+        "arrival": "12:01",
+        "departure": "12:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 32.7,
+        "zone": "South Western Railway",
+        "address": "Ranganathittu Station Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "12:13",
+        "departure": "12:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.2,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "BAL",
+        "name": "Balamuri",
+        "arrival": "12:20",
+        "departure": "12:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.0,
+        "zone": "South Western Railway",
+        "address": "Balamuri Station"
+      },
+      {
+        "code": "BLGL",
+        "name": "Belagola",
+        "arrival": "12:24",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 51.8,
+        "zone": "South Western Railway",
+        "address": "Belagola Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20124",
+    "trainName": "Krishna Express",
+    "type": "Express / Mail",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "12:54",
+    "arrival": "14:02",
+    "journeyMinutes": 68,
+    "distanceKm": 51.8,
+    "origin": "Belagola",
+    "destination": "Induvalu",
+    "route": "Belagola - Induvalu",
+    "rsa": [],
+    "pairedNo": "20123",
+    "routeStations": [
+      "BLGL",
+      "BAL",
+      "KRS",
+      "R",
+      "S",
+      "BBS",
+      "TU",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "BLGL",
+        "name": "Belagola",
+        "arrival": "--",
+        "departure": "12:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Belagola Station"
+      },
+      {
+        "code": "BAL",
+        "name": "Balamuri",
+        "arrival": "12:56",
+        "departure": "12:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 2.8,
+        "zone": "South Western Railway",
+        "address": "Balamuri Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "13:00",
+        "departure": "13:05",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.6,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "R",
+        "name": "Ranganathittu Station",
+        "arrival": "13:15",
+        "departure": "13:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.1,
+        "zone": "South Western Railway",
+        "address": "Ranganathittu Station Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "13:23",
+        "departure": "13:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "BBS",
+        "name": "Baburayanakoppalu",
+        "arrival": "13:34",
+        "departure": "13:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Baburayanakoppalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "13:47",
+        "departure": "13:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "14:02",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 51.8,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20121",
+    "trainName": "Express (via: Arakere)",
+    "type": "Express / Mail",
+    "zone": "NE",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:45",
+    "arrival": "13:17",
+    "journeyMinutes": 152,
+    "distanceKm": 117.7,
+    "origin": "Mysuru",
+    "destination": "Kowdle",
+    "route": "Mysuru - Kowdle",
+    "rsa": [],
+    "pairedNo": "20122",
+    "routeStations": [
+      "MYS",
+      "MYSS",
+      "MHD",
+      "MYKl",
+      "ARA",
+      "KOD",
+      "KTT",
+      "IND",
+      "MYA",
+      "BOD",
+      "HAN",
+      "MAD",
+      "ATG",
+      "NIL",
+      "KES",
+      "KP",
+      "HSG",
+      "KW"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "10:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "10:50",
+        "departure": "10:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.1,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "MHD",
+        "name": "Mahadevapura",
+        "arrival": "11:03",
+        "departure": "11:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.5,
+        "zone": "South Western Railway",
+        "address": "Mahadevapura Station"
+      },
+      {
+        "code": "MYKl",
+        "name": "Mandyadakoppalu",
+        "arrival": "11:09",
+        "departure": "11:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 24.4,
+        "zone": "South Western Railway",
+        "address": "Mandyadakoppalu Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "11:13",
+        "departure": "11:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 27.2,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "KOD",
+        "name": "Kodiyala",
+        "arrival": "11:21",
+        "departure": "11:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.8,
+        "zone": "South Western Railway",
+        "address": "Kodiyala Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "11:26",
+        "departure": "11:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 37.8,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:40",
+        "departure": "11:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "12:01",
+        "departure": "12:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "BOD",
+        "name": "Boodanuru",
+        "arrival": "12:12",
+        "departure": "12:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 58.2,
+        "zone": "South Western Railway",
+        "address": "Boodanuru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "12:18",
+        "departure": "12:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 63.4,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "12:26",
+        "departure": "12:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.6,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "ATG",
+        "name": "Athaguru",
+        "arrival": "12:39",
+        "departure": "12:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 82.9,
+        "zone": "South Western Railway",
+        "address": "Athaguru Station"
+      },
+      {
+        "code": "NIL",
+        "name": "Niluvagilu",
+        "arrival": "12:44",
+        "departure": "12:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 86.9,
+        "zone": "South Western Railway",
+        "address": "Niluvagilu Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "12:49",
+        "departure": "12:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.9,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "13:01",
+        "departure": "13:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 104.4,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "13:08",
+        "departure": "13:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 110.3,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "13:17",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 117.7,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20122",
+    "trainName": "Express (via: Arakere)",
+    "type": "Express / Mail",
+    "zone": "NE",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "13:57",
+    "arrival": "16:37",
+    "journeyMinutes": 160,
+    "distanceKm": 117.7,
+    "origin": "Kowdle",
+    "destination": "Mysuru",
+    "route": "Kowdle - Mysuru",
+    "rsa": [],
+    "pairedNo": "20121",
+    "routeStations": [
+      "KW",
+      "HSG",
+      "KP",
+      "KES",
+      "NIL",
+      "ATG",
+      "MAD",
+      "HAN",
+      "BOD",
+      "MYA",
+      "IND",
+      "KTT",
+      "KOD",
+      "ARA",
+      "MYKl",
+      "MHD",
+      "MYSS",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "--",
+        "departure": "13:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "14:02",
+        "departure": "14:05",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.4,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "14:15",
+        "departure": "14:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 13.3,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "14:20",
+        "departure": "14:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.8,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "NIL",
+        "name": "Niluvagilu",
+        "arrival": "14:25",
+        "departure": "14:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 30.8,
+        "zone": "South Western Railway",
+        "address": "Niluvagilu Station"
+      },
+      {
+        "code": "ATG",
+        "name": "Athaguru",
+        "arrival": "14:30",
+        "departure": "14:32",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 34.8,
+        "zone": "South Western Railway",
+        "address": "Athaguru Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "14:41",
+        "departure": "14:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "14:51",
+        "departure": "14:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 54.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "BOD",
+        "name": "Boodanuru",
+        "arrival": "14:57",
+        "departure": "14:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 59.5,
+        "zone": "South Western Railway",
+        "address": "Boodanuru Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "15:15",
+        "departure": "15:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "15:32",
+        "departure": "15:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "15:43",
+        "departure": "15:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 79.9,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "KOD",
+        "name": "Kodiyala",
+        "arrival": "15:50",
+        "departure": "15:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.9,
+        "zone": "South Western Railway",
+        "address": "Kodiyala Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "15:57",
+        "departure": "16:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.5,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "MYKl",
+        "name": "Mandyadakoppalu",
+        "arrival": "16:02",
+        "departure": "16:04",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 93.3,
+        "zone": "South Western Railway",
+        "address": "Mandyadakoppalu Station"
+      },
+      {
+        "code": "MHD",
+        "name": "Mahadevapura",
+        "arrival": "16:07",
+        "departure": "16:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 97.2,
+        "zone": "South Western Railway",
+        "address": "Mahadevapura Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "16:21",
+        "departure": "16:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 111.6,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "16:37",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 117.7,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20119",
+    "trainName": "Varuna Express",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:55",
+    "arrival": "11:16",
+    "journeyMinutes": 261,
+    "distanceKm": 163.3,
+    "origin": "Kadakola",
+    "destination": "Kowdle",
+    "route": "Kadakola - Kowdle",
+    "rsa": [],
+    "pairedNo": "20120",
+    "routeStations": [
+      "KDK",
+      "KLU",
+      "VR",
+      "BGM",
+      "ALM",
+      "MYSS",
+      "MYS",
+      "HNK",
+      "HBB",
+      "MYSE",
+      "KLS",
+      "S",
+      "GG",
+      "TU",
+      "Y",
+      "IND",
+      "MYA",
+      "HAN",
+      "GJJ",
+      "MAD",
+      "ATG",
+      "KES",
+      "KP",
+      "HSG",
+      "KW"
+    ],
+    "stops": [
+      {
+        "code": "KDK",
+        "name": "Kadakola",
+        "arrival": "--",
+        "departure": "06:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kadakola Station"
+      },
+      {
+        "code": "KLU",
+        "name": "Kiralu",
+        "arrival": "07:07",
+        "departure": "07:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.9,
+        "zone": "South Western Railway",
+        "address": "Kiralu Station"
+      },
+      {
+        "code": "VR",
+        "name": "Varuna",
+        "arrival": "07:17",
+        "departure": "07:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.4,
+        "zone": "South Western Railway",
+        "address": "Varuna Station"
+      },
+      {
+        "code": "BGM",
+        "name": "Bhugatagahalli",
+        "arrival": "07:25",
+        "departure": "07:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.0,
+        "zone": "South Western Railway",
+        "address": "Bhugatagahalli Station"
+      },
+      {
+        "code": "ALM",
+        "name": "Alanahalli",
+        "arrival": "07:30",
+        "departure": "07:32",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Alanahalli Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "07:37",
+        "departure": "07:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.4,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "07:55",
+        "departure": "08:05",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 39.5,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "08:12",
+        "departure": "08:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.8,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "08:20",
+        "departure": "08:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 51.6,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "MYSE",
+        "name": "Mysuru Exchange",
+        "arrival": "08:30",
+        "departure": "08:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 58.2,
+        "zone": "South Western Railway",
+        "address": "Mysuru Exchange Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "08:40",
+        "departure": "08:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.3,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "08:50",
+        "departure": "08:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.8,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "09:04",
+        "departure": "09:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.3,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "09:11",
+        "departure": "09:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 88.7,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "09:18",
+        "departure": "09:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 92.6,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "09:29",
+        "departure": "09:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 95.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "09:48",
+        "departure": "09:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 101.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "10:08",
+        "departure": "10:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 113.9,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "10:13",
+        "departure": "10:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 116.6,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "10:21",
+        "departure": "10:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 122.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "ATG",
+        "name": "Athaguru",
+        "arrival": "10:35",
+        "departure": "10:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 133.4,
+        "zone": "South Western Railway",
+        "address": "Athaguru Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "10:45",
+        "departure": "10:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 141.4,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "11:01",
+        "departure": "11:04",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 154.9,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "11:10",
+        "departure": "11:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 160.8,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "11:16",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 163.3,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20120",
+    "trainName": "Varuna Express",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:40",
+    "arrival": "15:53",
+    "journeyMinutes": 253,
+    "distanceKm": 163.3,
+    "origin": "Kowdle",
+    "destination": "Kadakola",
+    "route": "Kowdle - Kadakola",
+    "rsa": [],
+    "pairedNo": "20119",
+    "routeStations": [
+      "KW",
+      "HSG",
+      "KP",
+      "KES",
+      "ATG",
+      "MAD",
+      "GJJ",
+      "HAN",
+      "MYA",
+      "IND",
+      "Y",
+      "TU",
+      "GG",
+      "S",
+      "KLS",
+      "MYSE",
+      "HBB",
+      "HNK",
+      "MYS",
+      "MYSS",
+      "ALM",
+      "BGM",
+      "VR",
+      "KLU",
+      "KDK"
+    ],
+    "stops": [
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "--",
+        "departure": "11:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "11:43",
+        "departure": "11:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 2.5,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "11:52",
+        "departure": "11:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 8.4,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "12:09",
+        "departure": "12:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 21.9,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "ATG",
+        "name": "Athaguru",
+        "arrival": "12:19",
+        "departure": "12:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 29.9,
+        "zone": "South Western Railway",
+        "address": "Athaguru Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "12:32",
+        "departure": "12:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.2,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "12:41",
+        "departure": "12:43",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.7,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "12:46",
+        "departure": "12:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.4,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "13:08",
+        "departure": "13:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 62.3,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "13:28",
+        "departure": "13:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.7,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "Y",
+        "name": "Yeliyur",
+        "arrival": "13:38",
+        "departure": "13:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 70.7,
+        "zone": "South Western Railway",
+        "address": "Yeliyur Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "13:44",
+        "departure": "13:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 74.6,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "GG",
+        "name": "Ganaguru",
+        "arrival": "13:52",
+        "departure": "13:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 80.0,
+        "zone": "South Western Railway",
+        "address": "Ganaguru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "14:05",
+        "departure": "14:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.5,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "14:15",
+        "departure": "14:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 98.0,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "MYSE",
+        "name": "Mysuru Exchange",
+        "arrival": "14:24",
+        "departure": "14:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 105.1,
+        "zone": "South Western Railway",
+        "address": "Mysuru Exchange Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "14:34",
+        "departure": "14:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 111.7,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "14:41",
+        "departure": "14:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 116.5,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "14:51",
+        "departure": "15:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 123.8,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "15:05",
+        "departure": "15:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 129.9,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "ALM",
+        "name": "Alanahalli",
+        "arrival": "15:16",
+        "departure": "15:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 135.1,
+        "zone": "South Western Railway",
+        "address": "Alanahalli Station"
+      },
+      {
+        "code": "BGM",
+        "name": "Bhugatagahalli",
+        "arrival": "15:21",
+        "departure": "15:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 138.3,
+        "zone": "South Western Railway",
+        "address": "Bhugatagahalli Station"
+      },
+      {
+        "code": "VR",
+        "name": "Varuna",
+        "arrival": "15:29",
+        "departure": "15:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 143.9,
+        "zone": "South Western Railway",
+        "address": "Varuna Station"
+      },
+      {
+        "code": "KLU",
+        "name": "Kiralu",
+        "arrival": "15:39",
+        "departure": "15:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 151.4,
+        "zone": "South Western Railway",
+        "address": "Kiralu Station"
+      },
+      {
+        "code": "KDK",
+        "name": "Kadakola",
+        "arrival": "15:53",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 163.3,
+        "zone": "South Western Railway",
+        "address": "Kadakola Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20134",
+    "trainName": "Aditya Express",
+    "type": "Express / Mail",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "19:25",
+    "arrival": "21:27",
+    "journeyMinutes": 122,
+    "distanceKm": 104.6,
+    "origin": "Chunchanagiri",
+    "destination": "Induvalu",
+    "route": "Chunchanagiri - Induvalu",
+    "rsa": [
+      "20101",
+      "20102",
+      "20137",
+      "20138"
+    ],
+    "pairedNo": "20133",
+    "routeStations": [
+      "CCH",
+      "BLG",
+      "BLC",
+      "MYP",
+      "NGM",
+      "KRD",
+      "BS",
+      "MUD",
+      "DD",
+      "SH",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "--",
+        "departure": "19:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "19:34",
+        "departure": "19:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.9,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "BLC",
+        "name": "Belluru Cross",
+        "arrival": "19:40",
+        "departure": "19:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.7,
+        "zone": "South Western Railway",
+        "address": "Belluru Cross Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "19:57",
+        "departure": "19:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 32.0,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "20:08",
+        "departure": "20:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.0,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "20:22",
+        "departure": "20:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 55.7,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "20:32",
+        "departure": "20:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.7,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "MUD",
+        "name": "Muddaganduru",
+        "arrival": "20:44",
+        "departure": "20:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 75.5,
+        "zone": "South Western Railway",
+        "address": "Muddaganduru Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "20:54",
+        "departure": "20:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 84.2,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "SH",
+        "name": "Shivalli",
+        "arrival": "21:03",
+        "departure": "21:05",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.1,
+        "zone": "South Western Railway",
+        "address": "Shivalli Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "21:27",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 104.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20133",
+    "trainName": "Aditya Express",
+    "type": "Express / Mail",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "22:00",
+    "arrival": "23:52",
+    "journeyMinutes": 112,
+    "distanceKm": 104.6,
+    "origin": "Induvalu",
+    "destination": "Chunchanagiri",
+    "route": "Induvalu - Chunchanagiri",
+    "rsa": [
+      "20101",
+      "20102",
+      "20137",
+      "20138"
+    ],
+    "pairedNo": "20134",
+    "routeStations": [
+      "IND",
+      "SH",
+      "DD",
+      "MUD",
+      "BS",
+      "KRD",
+      "NGM",
+      "MYP",
+      "BLC",
+      "BLG",
+      "CCH"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "22:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "SH",
+        "name": "Shivalli",
+        "arrival": "22:12",
+        "departure": "22:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 14.5,
+        "zone": "South Western Railway",
+        "address": "Shivalli Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "22:20",
+        "departure": "22:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.4,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "MUD",
+        "name": "Muddaganduru",
+        "arrival": "22:31",
+        "departure": "22:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 29.1,
+        "zone": "South Western Railway",
+        "address": "Muddaganduru Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "22:42",
+        "departure": "22:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 39.9,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "KRD",
+        "name": "Karadahalli",
+        "arrival": "22:53",
+        "departure": "22:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 48.9,
+        "zone": "South Western Railway",
+        "address": "Karadahalli Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "23:06",
+        "departure": "23:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 62.6,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "MYP",
+        "name": "Mylarapattana",
+        "arrival": "23:18",
+        "departure": "23:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.6,
+        "zone": "South Western Railway",
+        "address": "Mylarapattana Station"
+      },
+      {
+        "code": "BLC",
+        "name": "Belluru Cross",
+        "arrival": "23:35",
+        "departure": "23:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 91.9,
+        "zone": "South Western Railway",
+        "address": "Belluru Cross Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "23:41",
+        "departure": "23:43",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 94.7,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "23:52",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 104.6,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20138",
+    "trainName": "Navayuga Express",
+    "type": "Express / Mail",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:00",
+    "arrival": "11:50",
+    "journeyMinutes": 110,
+    "distanceKm": 76.7,
+    "origin": "Kaveri Terminal",
+    "destination": "Induvalu",
+    "route": "Kaveri Terminal - Induvalu",
+    "rsa": [
+      "20101",
+      "20102",
+      "20133",
+      "20134"
+    ],
+    "pairedNo": "20137",
+    "routeStations": [
+      "KVR",
+      "SM",
+      "BLK",
+      "NRP",
+      "KLK",
+      "KIR",
+      "CMM",
+      "SKS",
+      "MYA",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "--",
+        "departure": "10:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "10:05",
+        "departure": "10:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 4.1,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "BLK",
+        "name": "Belakavadi",
+        "arrival": "10:13",
+        "departure": "10:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.2,
+        "zone": "South Western Railway",
+        "address": "Belakavadi Station"
+      },
+      {
+        "code": "NRP",
+        "name": "Nanjarayanapura",
+        "arrival": "10:21",
+        "departure": "10:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.6,
+        "zone": "South Western Railway",
+        "address": "Nanjarayanapura Station"
+      },
+      {
+        "code": "KLK",
+        "name": "Kalkuni",
+        "arrival": "10:42",
+        "departure": "10:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 36.1,
+        "zone": "South Western Railway",
+        "address": "Kalkuni Station"
+      },
+      {
+        "code": "KIR",
+        "name": "Kirugavalu",
+        "arrival": "10:50",
+        "departure": "10:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.4,
+        "zone": "South Western Railway",
+        "address": "Kirugavalu Station"
+      },
+      {
+        "code": "CMM",
+        "name": "Chikkamulugudu",
+        "arrival": "11:00",
+        "departure": "11:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.8,
+        "zone": "South Western Railway",
+        "address": "Chikkamulugudu Station"
+      },
+      {
+        "code": "SKS",
+        "name": "Santhe Kasalagere",
+        "arrival": "11:15",
+        "departure": "11:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.1,
+        "zone": "South Western Railway",
+        "address": "Santhe Kasalagere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "11:32",
+        "departure": "11:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.3,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:50",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 76.7,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20137",
+    "trainName": "Navayuga Express",
+    "type": "Express / Mail",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "12:20",
+    "arrival": "14:03",
+    "journeyMinutes": 103,
+    "distanceKm": 76.7,
+    "origin": "Induvalu",
+    "destination": "Kaveri Terminal",
+    "route": "Induvalu - Kaveri Terminal",
+    "rsa": [
+      "20101",
+      "20102",
+      "20133",
+      "20134"
+    ],
+    "pairedNo": "20138",
+    "routeStations": [
+      "IND",
+      "MYA",
+      "SKS",
+      "CMM",
+      "KIR",
+      "KLK",
+      "NRP",
+      "BLK",
+      "SM",
+      "KVR"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "12:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "12:34",
+        "departure": "12:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "SKS",
+        "name": "Santhe Kasalagere",
+        "arrival": "12:46",
+        "departure": "12:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.6,
+        "zone": "South Western Railway",
+        "address": "Santhe Kasalagere Station"
+      },
+      {
+        "code": "CMM",
+        "name": "Chikkamulugudu",
+        "arrival": "13:01",
+        "departure": "13:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.9,
+        "zone": "South Western Railway",
+        "address": "Chikkamulugudu Station"
+      },
+      {
+        "code": "KIR",
+        "name": "Kirugavalu",
+        "arrival": "13:11",
+        "departure": "13:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 35.3,
+        "zone": "South Western Railway",
+        "address": "Kirugavalu Station"
+      },
+      {
+        "code": "KLK",
+        "name": "Kalkuni",
+        "arrival": "13:19",
+        "departure": "13:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 40.6,
+        "zone": "South Western Railway",
+        "address": "Kalkuni Station"
+      },
+      {
+        "code": "NRP",
+        "name": "Nanjarayanapura",
+        "arrival": "13:40",
+        "departure": "13:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.1,
+        "zone": "South Western Railway",
+        "address": "Nanjarayanapura Station"
+      },
+      {
+        "code": "BLK",
+        "name": "Belakavadi",
+        "arrival": "13:48",
+        "departure": "13:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 70.5,
+        "zone": "South Western Railway",
+        "address": "Belakavadi Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "13:54",
+        "departure": "13:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.6,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "14:03",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 76.7,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20136",
+    "trainName": "Kanva Express",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:30",
+    "arrival": "10:49",
+    "journeyMinutes": 79,
+    "distanceKm": 52.6,
+    "origin": "Chennapattana",
+    "destination": "Induvalu",
+    "route": "Chennapattana - Induvalu",
+    "rsa": [
+      "20107",
+      "20108"
+    ],
+    "pairedNo": "20135",
+    "routeStations": [
+      "CPT",
+      "SSH",
+      "MAD",
+      "GJJ",
+      "HAN",
+      "MYA",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "--",
+        "departure": "09:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      },
+      {
+        "code": "SSH",
+        "name": "Shettyhalli",
+        "arrival": "09:39",
+        "departure": "09:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.5,
+        "zone": "South Western Railway",
+        "address": "Shettyhalli Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "09:55",
+        "departure": "09:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "10:04",
+        "departure": "10:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 31.6,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "10:10",
+        "departure": "10:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 34.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "10:31",
+        "departure": "10:36",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "10:49",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 52.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "20135",
+    "trainName": "Kanva Express",
+    "type": "Express / Mail",
+    "zone": "SD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:20",
+    "arrival": "12:32",
+    "journeyMinutes": 72,
+    "distanceKm": 52.6,
+    "origin": "Induvalu",
+    "destination": "Chennapattana",
+    "route": "Induvalu - Chennapattana",
+    "rsa": [
+      "20107",
+      "20108"
+    ],
+    "pairedNo": "20136",
+    "routeStations": [
+      "IND",
+      "MYA",
+      "HAN",
+      "GJJ",
+      "MAD",
+      "SSH",
+      "CPT"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "11:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "11:34",
+        "departure": "11:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "11:50",
+        "departure": "11:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 18.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "11:56",
+        "departure": "11:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 21.0,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "12:04",
+        "departure": "12:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.5,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "SSH",
+        "name": "Shettyhalli",
+        "arrival": "12:21",
+        "departure": "12:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.1,
+        "zone": "South Western Railway",
+        "address": "Shettyhalli Station"
+      },
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "12:32",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 52.6,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22103",
+    "trainName": "AC Express",
+    "type": "Express / Mail",
+    "zone": "SED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:30",
+    "arrival": "18:31",
+    "journeyMinutes": 121,
+    "distanceKm": 109.4,
+    "origin": "Kollegala",
+    "destination": "Srirangapattana",
+    "route": "Kollegala - Srirangapattana",
+    "rsa": [],
+    "pairedNo": "22104",
+    "routeStations": [
+      "KOL",
+      "UGN",
+      "SRZ",
+      "SM",
+      "DVP",
+      "MLL",
+      "TLW",
+      "KMB",
+      "DDR",
+      "GTT",
+      "MYA",
+      "IND",
+      "TU",
+      "BBS",
+      "S"
+    ],
+    "stops": [
+      {
+        "code": "KOL",
+        "name": "Kollegala",
+        "arrival": "--",
+        "departure": "16:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kollegala Station"
+      },
+      {
+        "code": "UGN",
+        "name": "Uganiya Road",
+        "arrival": "16:37",
+        "departure": "16:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.6,
+        "zone": "South Western Railway",
+        "address": "Uganiya Road Station"
+      },
+      {
+        "code": "SRZ",
+        "name": "Satthegala Grama",
+        "arrival": "16:41",
+        "departure": "16:43",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 14.7,
+        "zone": "South Western Railway",
+        "address": "Satthegala Grama Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "16:51",
+        "departure": "16:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.4,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "DVP",
+        "name": "Devalingapura",
+        "arrival": "17:05",
+        "departure": "17:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 38.9,
+        "zone": "South Western Railway",
+        "address": "Devalingapura Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "17:12",
+        "departure": "17:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 44.0,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "TLW",
+        "name": "Tagalavadi",
+        "arrival": "17:20",
+        "departure": "17:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 51.5,
+        "zone": "South Western Railway",
+        "address": "Tagalavadi Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "17:27",
+        "departure": "17:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 60.1,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "17:32",
+        "departure": "17:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.0,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "17:42",
+        "departure": "17:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 78.1,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "17:51",
+        "departure": "17:56",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 81.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:04",
+        "departure": "18:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 86.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "18:13",
+        "departure": "18:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 93.5,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "BBS",
+        "name": "Baburayanakoppalu",
+        "arrival": "18:24",
+        "departure": "18:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 107.5,
+        "zone": "South Western Railway",
+        "address": "Baburayanakoppalu Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "18:31",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 109.4,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22104",
+    "trainName": "AC Express",
+    "type": "Express / Mail",
+    "zone": "SED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:20",
+    "arrival": "11:17",
+    "journeyMinutes": 117,
+    "distanceKm": 109.4,
+    "origin": "Srirangapattana",
+    "destination": "Kollegala",
+    "route": "Srirangapattana - Kollegala",
+    "rsa": [],
+    "pairedNo": "22103",
+    "routeStations": [
+      "S",
+      "BBS",
+      "TU",
+      "IND",
+      "MYA",
+      "GTT",
+      "DDR",
+      "KMB",
+      "TLW",
+      "MLL",
+      "DVP",
+      "SM",
+      "SRZ",
+      "UGN",
+      "KOL"
+    ],
+    "stops": [
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "--",
+        "departure": "09:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "BBS",
+        "name": "Baburayanakoppalu",
+        "arrival": "09:22",
+        "departure": "09:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 1.9,
+        "zone": "South Western Railway",
+        "address": "Baburayanakoppalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "09:32",
+        "departure": "09:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 15.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "09:44",
+        "departure": "09:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.8,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "09:57",
+        "departure": "10:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "GTT",
+        "name": "Gutthalu",
+        "arrival": "10:04",
+        "departure": "10:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 31.3,
+        "zone": "South Western Railway",
+        "address": "Gutthalu Station"
+      },
+      {
+        "code": "DDR",
+        "name": "Doddarasinakere",
+        "arrival": "10:14",
+        "departure": "10:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.4,
+        "zone": "South Western Railway",
+        "address": "Doddarasinakere Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "10:19",
+        "departure": "10:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.3,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "TLW",
+        "name": "Tagalavadi",
+        "arrival": "10:26",
+        "departure": "10:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 57.9,
+        "zone": "South Western Railway",
+        "address": "Tagalavadi Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "10:35",
+        "departure": "10:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.4,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "DVP",
+        "name": "Devalingapura",
+        "arrival": "10:41",
+        "departure": "10:43",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 70.5,
+        "zone": "South Western Railway",
+        "address": "Devalingapura Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "10:57",
+        "departure": "11:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.0,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "SRZ",
+        "name": "Satthegala Grama",
+        "arrival": "11:04",
+        "departure": "11:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 94.7,
+        "zone": "South Western Railway",
+        "address": "Satthegala Grama Station"
+      },
+      {
+        "code": "UGN",
+        "name": "Uganiya Road",
+        "arrival": "11:08",
+        "departure": "11:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 97.8,
+        "zone": "South Western Railway",
+        "address": "Uganiya Road Station"
+      },
+      {
+        "code": "KOL",
+        "name": "Kollegala",
+        "arrival": "11:17",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 109.4,
+        "zone": "South Western Railway",
+        "address": "Kollegala Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22101",
+    "trainName": "Maharaja Express",
+    "type": "Superfast",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "07:00",
+    "arrival": "07:43",
+    "journeyMinutes": 43,
+    "distanceKm": 61.5,
+    "origin": "Mandya Central",
+    "destination": "Mysuru",
+    "route": "Mandya Central - Mysuru",
+    "rsa": [],
+    "pairedNo": "22102",
+    "routeStations": [
+      "MYA",
+      "IND",
+      "TU",
+      "S",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "07:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "07:06",
+        "departure": "07:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "07:12",
+        "departure": "07:14",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.3,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "07:22",
+        "departure": "07:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "07:43",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22102",
+    "trainName": "Maharaja Express",
+    "type": "Superfast",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "18:00",
+    "arrival": "18:43",
+    "journeyMinutes": 43,
+    "distanceKm": 61.5,
+    "origin": "Mysuru",
+    "destination": "Mandya Central",
+    "route": "Mysuru - Mandya Central",
+    "rsa": [],
+    "pairedNo": "22101",
+    "routeStations": [
+      "MYS",
+      "S",
+      "TU",
+      "IND",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "18:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "18:18",
+        "departure": "18:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "18:29",
+        "departure": "18:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.2,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:35",
+        "departure": "18:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 56.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "18:43",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22106",
+    "trainName": "Suvarna SF Express",
+    "type": "Superfast",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "08:00",
+    "arrival": "09:33",
+    "journeyMinutes": 93,
+    "distanceKm": 68.1,
+    "origin": "Induvalu",
+    "destination": "Tirumakudalu Narsipura",
+    "route": "Induvalu - Tirumakudalu Narsipura",
+    "rsa": [],
+    "pairedNo": "22107",
+    "routeStations": [
+      "IND",
+      "KTT",
+      "ARA",
+      "TUR",
+      "BNU",
+      "SOM",
+      "TNP"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "08:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "08:13",
+        "departure": "08:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.3,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "08:28",
+        "departure": "08:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 17.9,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "TUR",
+        "name": "Thuruganuru",
+        "arrival": "08:48",
+        "departure": "08:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.5,
+        "zone": "South Western Railway",
+        "address": "Thuruganuru Station"
+      },
+      {
+        "code": "BNU",
+        "name": "Bannuru",
+        "arrival": "08:59",
+        "departure": "09:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.8,
+        "zone": "South Western Railway",
+        "address": "Bannuru Station"
+      },
+      {
+        "code": "SOM",
+        "name": "Somanathapura",
+        "arrival": "09:17",
+        "departure": "09:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 56.3,
+        "zone": "South Western Railway",
+        "address": "Somanathapura Station"
+      },
+      {
+        "code": "TNP",
+        "name": "Tirumakudalu Narsipura",
+        "arrival": "09:33",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 68.1,
+        "zone": "South Western Railway",
+        "address": "Tirumakudalu Narsipura Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22107",
+    "trainName": "Induvalu - T Narsipura",
+    "type": "Superfast",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:55",
+    "arrival": "11:28",
+    "journeyMinutes": 93,
+    "distanceKm": 68.1,
+    "origin": "Tirumakudalu Narsipura",
+    "destination": "Induvalu",
+    "route": "Tirumakudalu Narsipura - Induvalu",
+    "rsa": [],
+    "pairedNo": "22106",
+    "routeStations": [
+      "TNP",
+      "SOM",
+      "BNU",
+      "TUR",
+      "ARA",
+      "KTT",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "TNP",
+        "name": "Tirumakudalu Narsipura",
+        "arrival": "--",
+        "departure": "09:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Tirumakudalu Narsipura Station"
+      },
+      {
+        "code": "SOM",
+        "name": "Somanathapura",
+        "arrival": "10:08",
+        "departure": "10:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.8,
+        "zone": "South Western Railway",
+        "address": "Somanathapura Station"
+      },
+      {
+        "code": "BNU",
+        "name": "Bannuru",
+        "arrival": "10:26",
+        "departure": "10:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.3,
+        "zone": "South Western Railway",
+        "address": "Bannuru Station"
+      },
+      {
+        "code": "TUR",
+        "name": "Thuruganuru",
+        "arrival": "10:39",
+        "departure": "10:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 34.6,
+        "zone": "South Western Railway",
+        "address": "Thuruganuru Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "10:57",
+        "departure": "11:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.2,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "11:12",
+        "departure": "11:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 60.8,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:28",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 68.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22124",
+    "trainName": "Paschima Express",
+    "type": "Superfast",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:15",
+    "arrival": "12:14",
+    "journeyMinutes": 59,
+    "distanceKm": 48.9,
+    "origin": "Mandya Central",
+    "destination": "Krishnarajasagara",
+    "route": "Mandya Central - Krishnarajasagara",
+    "rsa": [],
+    "pairedNo": "22125",
+    "routeStations": [
+      "MYA",
+      "IND",
+      "TU",
+      "S",
+      "KRS"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "11:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:28",
+        "departure": "11:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "11:41",
+        "departure": "11:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.3,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "11:55",
+        "departure": "12:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "12:14",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 48.9,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22125",
+    "trainName": "Paschima Express",
+    "type": "Superfast",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "12:45",
+    "arrival": "13:46",
+    "journeyMinutes": 61,
+    "distanceKm": 48.9,
+    "origin": "Krishnarajasagara",
+    "destination": "Mandya Central",
+    "route": "Krishnarajasagara - Mandya Central",
+    "rsa": [],
+    "pairedNo": "22124",
+    "routeStations": [
+      "KRS",
+      "S",
+      "TU",
+      "IND",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "--",
+        "departure": "12:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "12:59",
+        "departure": "13:04",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.7,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "13:15",
+        "departure": "13:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 36.6,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "13:31",
+        "departure": "13:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.5,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "13:46",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 48.9,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22126",
+    "trainName": "Prerna SF Express",
+    "type": "Superfast",
+    "zone": "NW",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "14:00",
+    "arrival": "15:08",
+    "journeyMinutes": 68,
+    "distanceKm": 66.8,
+    "origin": "Mandya Central",
+    "destination": "Krishnarajapete",
+    "route": "Mandya Central - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "22127",
+    "routeStations": [
+      "MYA",
+      "IND",
+      "TU",
+      "BYA",
+      "PDW",
+      "CN",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "14:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "14:13",
+        "departure": "14:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "14:25",
+        "departure": "14:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 17.3,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "BYA",
+        "name": "Byadarahalli",
+        "arrival": "14:30",
+        "departure": "14:32",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.8,
+        "zone": "South Western Railway",
+        "address": "Byadarahalli Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "14:38",
+        "departure": "14:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.1,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "14:49",
+        "departure": "14:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.3,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "15:08",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 66.8,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22127",
+    "trainName": "Prerna SF Express",
+    "type": "Superfast",
+    "zone": "NW",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:02",
+    "arrival": "17:12",
+    "journeyMinutes": 70,
+    "distanceKm": 66.8,
+    "origin": "Krishnarajapete",
+    "destination": "Mandya Central",
+    "route": "Krishnarajapete - Mandya Central",
+    "rsa": [],
+    "pairedNo": "22126",
+    "routeStations": [
+      "KRP",
+      "CN",
+      "PDW",
+      "BYA",
+      "TU",
+      "IND",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "16:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "16:13",
+        "departure": "16:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.5,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "16:23",
+        "departure": "16:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.7,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "BYA",
+        "name": "Byadarahalli",
+        "arrival": "16:32",
+        "departure": "16:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 44.0,
+        "zone": "South Western Railway",
+        "address": "Byadarahalli Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "16:37",
+        "departure": "16:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.5,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "16:57",
+        "departure": "17:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "17:12",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 66.8,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22128",
+    "trainName": "Chamundi SF Express",
+    "type": "Superfast",
+    "zone": "CDD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:30",
+    "arrival": "07:33",
+    "journeyMinutes": 63,
+    "distanceKm": 61.5,
+    "origin": "Mandya Central",
+    "destination": "Mysuru",
+    "route": "Mandya Central - Mysuru",
+    "rsa": [],
+    "pairedNo": "22129",
+    "routeStations": [
+      "MYA",
+      "IND",
+      "TU",
+      "S",
+      "KLS",
+      "HBB",
+      "HNK",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "06:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "06:35",
+        "departure": "06:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "06:44",
+        "departure": "06:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.3,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "06:58",
+        "departure": "07:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "07:06",
+        "departure": "07:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 35.7,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "07:16",
+        "departure": "07:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.4,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "07:22",
+        "departure": "07:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 54.2,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "07:33",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22129",
+    "trainName": "Chamundi SF Express",
+    "type": "Superfast",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "18:00",
+    "arrival": "19:05",
+    "journeyMinutes": 65,
+    "distanceKm": 61.5,
+    "origin": "Mysuru",
+    "destination": "Mandya Central",
+    "route": "Mysuru - Mandya Central",
+    "rsa": [],
+    "pairedNo": "22128",
+    "routeStations": [
+      "MYS",
+      "HNK",
+      "HBB",
+      "KLS",
+      "S",
+      "TU",
+      "IND",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "18:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "HNK",
+        "name": "Hinkal",
+        "arrival": "18:04",
+        "departure": "18:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.3,
+        "zone": "South Western Railway",
+        "address": "Hinkal Station"
+      },
+      {
+        "code": "HBB",
+        "name": "Hebbalu",
+        "arrival": "18:10",
+        "departure": "18:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.1,
+        "zone": "South Western Railway",
+        "address": "Hebbalu Station"
+      },
+      {
+        "code": "KLS",
+        "name": "Kalasthawadi",
+        "arrival": "18:21",
+        "departure": "18:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.8,
+        "zone": "South Western Railway",
+        "address": "Kalasthawadi Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "18:30",
+        "departure": "18:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "18:42",
+        "departure": "18:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.2,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:52",
+        "departure": "18:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 56.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "19:05",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22130",
+    "trainName": "Shimsha SF Express",
+    "type": "Superfast",
+    "zone": "NED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:00",
+    "arrival": "10:25",
+    "journeyMinutes": 85,
+    "distanceKm": 72.6,
+    "origin": "Induvalu",
+    "destination": "Kowdle",
+    "route": "Induvalu - Kowdle",
+    "rsa": [],
+    "pairedNo": "22131",
+    "routeStations": [
+      "IND",
+      "MYA",
+      "HAN",
+      "MAD",
+      "KES",
+      "KP",
+      "HSG",
+      "KW"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "09:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "09:10",
+        "departure": "09:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "09:25",
+        "departure": "09:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 18.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "09:37",
+        "departure": "09:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.5,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "09:54",
+        "departure": "09:56",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.8,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "10:06",
+        "departure": "10:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 59.3,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "10:13",
+        "departure": "10:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.2,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "10:25",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.6,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "22131",
+    "trainName": "Shimsha SF Express",
+    "type": "Superfast",
+    "zone": "NED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:45",
+    "arrival": "12:12",
+    "journeyMinutes": 87,
+    "distanceKm": 72.6,
+    "origin": "Kowdle",
+    "destination": "Induvalu",
+    "route": "Kowdle - Induvalu",
+    "rsa": [],
+    "pairedNo": "22130",
+    "routeStations": [
+      "KW",
+      "HSG",
+      "KP",
+      "KES",
+      "MAD",
+      "HAN",
+      "MYA",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "--",
+        "departure": "10:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "10:51",
+        "departure": "10:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.4,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "10:59",
+        "departure": "11:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 13.3,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "11:11",
+        "departure": "11:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.8,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "11:30",
+        "departure": "11:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "11:40",
+        "departure": "11:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 54.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "11:57",
+        "departure": "12:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "12:12",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14001",
+    "trainName": "Mandya - Mysuru Rajdhani Expresss ( Via: S)",
+    "type": "Rajdhani",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:00",
+    "arrival": "11:08",
+    "journeyMinutes": 68,
+    "distanceKm": 61.5,
+    "origin": "Mandya Central",
+    "destination": "Mysuru",
+    "route": "Mandya Central - Mysuru",
+    "rsa": [],
+    "pairedNo": "14002",
+    "routeStations": [
+      "MYA",
+      "IND",
+      "S",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "10:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "10:07",
+        "departure": "10:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "10:31",
+        "departure": "10:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 28.2,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "11:08",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14002",
+    "trainName": "Mysuru - Mandya Rajdhani Expresss ( Via: S)",
+    "type": "Rajdhani",
+    "zone": "CD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "14:30",
+    "arrival": "15:42",
+    "journeyMinutes": 72,
+    "distanceKm": 61.5,
+    "origin": "Mysuru",
+    "destination": "Mandya Central",
+    "route": "Mysuru - Mandya Central",
+    "rsa": [],
+    "pairedNo": "14001",
+    "routeStations": [
+      "MYS",
+      "S",
+      "IND",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "14:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "14:54",
+        "departure": "14:56",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "15:18",
+        "departure": "15:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 56.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "15:42",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14003",
+    "trainName": "Mandya - Kowdle Rajdhani Express",
+    "type": "Rajdhani",
+    "zone": "NE",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:00",
+    "arrival": "07:07",
+    "journeyMinutes": 67,
+    "distanceKm": 67.1,
+    "origin": "Mandya Central",
+    "destination": "Kowdle",
+    "route": "Mandya Central - Kowdle",
+    "rsa": [],
+    "pairedNo": "14004",
+    "routeStations": [
+      "MYA",
+      "HAN",
+      "MAD",
+      "KES",
+      "KP",
+      "HSG",
+      "KW"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "06:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "06:10",
+        "departure": "06:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.9,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "06:19",
+        "departure": "06:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 21.2,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "06:38",
+        "departure": "06:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 40.5,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "06:51",
+        "departure": "06:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 53.8,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "06:58",
+        "departure": "07:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 59.7,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "07:07",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.1,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14004",
+    "trainName": "Kowdle - Mandya Rajdhani Express",
+    "type": "Rajdhani",
+    "zone": "NE",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "07:40",
+    "arrival": "08:50",
+    "journeyMinutes": 70,
+    "distanceKm": 67.1,
+    "origin": "Kowdle",
+    "destination": "Mandya Central",
+    "route": "Kowdle - Mandya Central",
+    "rsa": [],
+    "pairedNo": "14003",
+    "routeStations": [
+      "KW",
+      "HSG",
+      "KP",
+      "KES",
+      "MAD",
+      "HAN",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "--",
+        "departure": "07:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "07:46",
+        "departure": "07:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.4,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "07:54",
+        "departure": "07:56",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 13.3,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "08:07",
+        "departure": "08:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.6,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "08:24",
+        "departure": "08:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.9,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "08:35",
+        "departure": "08:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 54.2,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "08:50",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.1,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14005",
+    "trainName": "Induvalu - Chunchanagiri Rajdhani Express",
+    "type": "Rajdhani",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:00",
+    "arrival": "07:38",
+    "journeyMinutes": 98,
+    "distanceKm": 102.7,
+    "origin": "Induvalu",
+    "destination": "Chunchanagiri",
+    "route": "Induvalu - Chunchanagiri",
+    "rsa": [],
+    "pairedNo": "14006",
+    "routeStations": [
+      "IND",
+      "KR",
+      "BS",
+      "NGM",
+      "BLG",
+      "CCH"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "06:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "06:15",
+        "departure": "06:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.1,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "06:32",
+        "departure": "06:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 37.8,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "06:57",
+        "departure": "07:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 60.5,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "07:24",
+        "departure": "07:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 92.8,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "07:38",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 102.7,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14006",
+    "trainName": "Chunchanagiri - Induvalu Rajdhani Express",
+    "type": "Rajdhani",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "18:00",
+    "arrival": "19:38",
+    "journeyMinutes": 98,
+    "distanceKm": 102.7,
+    "origin": "Chunchanagiri",
+    "destination": "Induvalu",
+    "route": "Chunchanagiri - Induvalu",
+    "rsa": [],
+    "pairedNo": "14005",
+    "routeStations": [
+      "CCH",
+      "BLG",
+      "NGM",
+      "BS",
+      "KR",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "CCH",
+        "name": "Chunchanagiri",
+        "arrival": "--",
+        "departure": "18:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chunchanagiri Station"
+      },
+      {
+        "code": "BLG",
+        "name": "Belluru Grama",
+        "arrival": "18:08",
+        "departure": "18:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 9.9,
+        "zone": "South Western Railway",
+        "address": "Belluru Grama Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "18:38",
+        "departure": "18:41",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "18:58",
+        "departure": "19:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 64.9,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "KR",
+        "name": "Keragudu",
+        "arrival": "19:15",
+        "departure": "19:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.6,
+        "zone": "South Western Railway",
+        "address": "Keragudu Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "19:38",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 102.7,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14007",
+    "trainName": "Induvalu - Mysuru Rajdhani Express (Via:ARA)",
+    "type": "Rajdhani",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "06:00",
+    "arrival": "06:42",
+    "journeyMinutes": 42,
+    "distanceKm": 41.2,
+    "origin": "Induvalu",
+    "destination": "Mysuru",
+    "route": "Induvalu - Mysuru",
+    "rsa": [],
+    "pairedNo": "14008",
+    "routeStations": [
+      "IND",
+      "KTT",
+      "ARA",
+      "MHD",
+      "MYSS",
+      "MYS"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "06:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "06:05",
+        "departure": "06:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.3,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "06:15",
+        "departure": "06:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 17.9,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "MHD",
+        "name": "Mahadevapura",
+        "arrival": "06:20",
+        "departure": "06:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.7,
+        "zone": "South Western Railway",
+        "address": "Mahadevapura Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "06:31",
+        "departure": "06:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 35.1,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "06:42",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.2,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14008",
+    "trainName": "Mysuru - Induvalu Rajdhani Express (Via: ARA)",
+    "type": "Rajdhani",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "18:00",
+    "arrival": "18:43",
+    "journeyMinutes": 43,
+    "distanceKm": 41.2,
+    "origin": "Mysuru",
+    "destination": "Induvalu",
+    "route": "Mysuru - Induvalu",
+    "rsa": [],
+    "pairedNo": "14007",
+    "routeStations": [
+      "MYS",
+      "MYSS",
+      "MHD",
+      "ARA",
+      "KTT",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "MYS",
+        "name": "Mysuru",
+        "arrival": "--",
+        "departure": "18:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mysuru Station"
+      },
+      {
+        "code": "MYSS",
+        "name": "Sathagalli",
+        "arrival": "18:04",
+        "departure": "18:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.1,
+        "zone": "South Western Railway",
+        "address": "Sathagalli Station"
+      },
+      {
+        "code": "MHD",
+        "name": "Mahadevapura",
+        "arrival": "18:15",
+        "departure": "18:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.5,
+        "zone": "South Western Railway",
+        "address": "Mahadevapura Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "18:21",
+        "departure": "18:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 23.3,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "18:31",
+        "departure": "18:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.9,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:43",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.2,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14009",
+    "trainName": "Induvalu - Krishnarajapete Rajdhani Express (Via: PDW)",
+    "type": "Rajdhani",
+    "zone": "NWCD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "08:00",
+    "arrival": "08:59",
+    "journeyMinutes": 59,
+    "distanceKm": 61.4,
+    "origin": "Induvalu",
+    "destination": "Krishnarajapete",
+    "route": "Induvalu - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "14010",
+    "routeStations": [
+      "IND",
+      "TU",
+      "PDW",
+      "CN",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "08:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "08:10",
+        "departure": "08:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "08:25",
+        "departure": "08:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 27.7,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "08:40",
+        "departure": "08:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.9,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "08:59",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.4,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14010",
+    "trainName": "Krishnarajapete - Induvalu Rajdhani Express(Via:PDW)",
+    "type": "Rajdhani",
+    "zone": "NWCD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "17:00",
+    "arrival": "18:01",
+    "journeyMinutes": 61,
+    "distanceKm": 61.4,
+    "origin": "Krishnarajapete",
+    "destination": "Induvalu",
+    "route": "Krishnarajapete - Induvalu",
+    "rsa": [],
+    "pairedNo": "14009",
+    "routeStations": [
+      "KRP",
+      "CN",
+      "PDW",
+      "TU",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "17:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "17:17",
+        "departure": "17:19",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 19.5,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "17:32",
+        "departure": "17:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.7,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "17:48",
+        "departure": "17:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.5,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:01",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 61.4,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14011",
+    "trainName": "Induvalu - Belagola Rajdhani Express",
+    "type": "Rajdhani",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:00",
+    "arrival": "09:56",
+    "journeyMinutes": 56,
+    "distanceKm": 49.1,
+    "origin": "Induvalu",
+    "destination": "Belagola",
+    "route": "Induvalu - Belagola",
+    "rsa": [],
+    "pairedNo": "14012",
+    "routeStations": [
+      "IND",
+      "TU",
+      "S",
+      "KRS",
+      "BLGL"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "09:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "09:08",
+        "departure": "09:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "09:25",
+        "departure": "09:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.8,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "09:46",
+        "departure": "09:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.5,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "BLGL",
+        "name": "Belagola",
+        "arrival": "09:56",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.1,
+        "zone": "South Western Railway",
+        "address": "Belagola Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "14012",
+    "trainName": "Belagola - Induvalu Rajdhani Express",
+    "type": "Rajdhani",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:30",
+    "arrival": "17:28",
+    "journeyMinutes": 58,
+    "distanceKm": 49.1,
+    "origin": "Belagola",
+    "destination": "Induvalu",
+    "route": "Belagola - Induvalu",
+    "rsa": [],
+    "pairedNo": "14011",
+    "routeStations": [
+      "BLGL",
+      "KRS",
+      "S",
+      "TU",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "BLGL",
+        "name": "Belagola",
+        "arrival": "--",
+        "departure": "16:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Belagola Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "16:37",
+        "departure": "16:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.6,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "16:58",
+        "departure": "17:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.3,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "17:16",
+        "departure": "17:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "17:28",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 49.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12001",
+    "trainName": "Mandya - Kaveri T Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "SED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:55",
+    "arrival": "11:00",
+    "journeyMinutes": 65,
+    "distanceKm": 67.2,
+    "origin": "Mandya Central",
+    "destination": "Kaveri Terminal",
+    "route": "Mandya Central - Kaveri Terminal",
+    "rsa": [],
+    "pairedNo": "12002",
+    "routeStations": [
+      "MYA",
+      "KMB",
+      "MLL",
+      "SM",
+      "KVR"
+    ],
+    "stops": [
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "--",
+        "departure": "09:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "10:14",
+        "departure": "10:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 21.1,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "10:29",
+        "departure": "10:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 37.2,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "10:51",
+        "departure": "10:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 60.8,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "11:00",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.2,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12002",
+    "trainName": "Kaveri T - Mandya Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "SED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "16:45",
+    "arrival": "17:50",
+    "journeyMinutes": 65,
+    "distanceKm": 67.2,
+    "origin": "Kaveri Terminal",
+    "destination": "Mandya Central",
+    "route": "Kaveri Terminal - Mandya Central",
+    "rsa": [],
+    "pairedNo": "12001",
+    "routeStations": [
+      "KVR",
+      "SM",
+      "MLL",
+      "KMB",
+      "MYA"
+    ],
+    "stops": [
+      {
+        "code": "KVR",
+        "name": "Kaveri Terminal",
+        "arrival": "--",
+        "departure": "16:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kaveri Terminal Station"
+      },
+      {
+        "code": "SM",
+        "name": "Shivanasamudra",
+        "arrival": "16:52",
+        "departure": "16:54",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.4,
+        "zone": "South Western Railway",
+        "address": "Shivanasamudra Station"
+      },
+      {
+        "code": "MLL",
+        "name": "Malavalli",
+        "arrival": "17:14",
+        "departure": "17:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 30.0,
+        "zone": "South Western Railway",
+        "address": "Malavalli Station"
+      },
+      {
+        "code": "KMB",
+        "name": "K M Doddi - Bharathi Nagar",
+        "arrival": "17:29",
+        "departure": "17:31",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 46.1,
+        "zone": "South Western Railway",
+        "address": "K M Doddi - Bharathi Nagar Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "17:50",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 67.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12008",
+    "trainName": "Induvalu - Krishnarajapete Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:45",
+    "arrival": "11:56",
+    "journeyMinutes": 71,
+    "distanceKm": 70.6,
+    "origin": "Induvalu",
+    "destination": "Krishnarajapete",
+    "route": "Induvalu - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "12009",
+    "routeStations": [
+      "IND",
+      "TU",
+      "PDW",
+      "CN",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "10:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "10:51",
+        "departure": "10:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "11:08",
+        "departure": "11:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.7,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "11:23",
+        "departure": "11:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 36.9,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "11:56",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 70.6,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12009",
+    "trainName": "Krishnarajapete - Induvalu Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "12:30",
+    "arrival": "13:47",
+    "journeyMinutes": 77,
+    "distanceKm": 70.6,
+    "origin": "Krishnarajapete",
+    "destination": "Induvalu",
+    "route": "Krishnarajapete - Induvalu",
+    "rsa": [],
+    "pairedNo": "12008",
+    "routeStations": [
+      "KRP",
+      "CN",
+      "PDW",
+      "TU",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "12:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "CN",
+        "name": "Chinakuruli",
+        "arrival": "13:04",
+        "departure": "13:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.7,
+        "zone": "South Western Railway",
+        "address": "Chinakuruli Station"
+      },
+      {
+        "code": "PDW",
+        "name": "Pandavapura",
+        "arrival": "13:20",
+        "departure": "13:22",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.9,
+        "zone": "South Western Railway",
+        "address": "Pandavapura Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "13:38",
+        "departure": "13:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 63.7,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "13:47",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 70.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12010",
+    "trainName": "Induvalu - Krishnarajasagara Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "SWD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:50",
+    "arrival": "10:31",
+    "journeyMinutes": 41,
+    "distanceKm": 43.5,
+    "origin": "Induvalu",
+    "destination": "Krishnarajasagara",
+    "route": "Induvalu - Krishnarajasagara",
+    "rsa": [],
+    "pairedNo": "12011",
+    "routeStations": [
+      "IND",
+      "TU",
+      "S",
+      "KRS"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "09:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "09:58",
+        "departure": "10:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 6.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "10:13",
+        "departure": "10:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.8,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "10:31",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.5,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12011",
+    "trainName": "Krishnarajasagara - Induvalu Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "SWD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:10",
+    "arrival": "11:54",
+    "journeyMinutes": 44,
+    "distanceKm": 43.5,
+    "origin": "Krishnarajasagara",
+    "destination": "Induvalu",
+    "route": "Krishnarajasagara - Induvalu",
+    "rsa": [],
+    "pairedNo": "12010",
+    "routeStations": [
+      "KRS",
+      "S",
+      "TU",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "--",
+        "departure": "11:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "11:27",
+        "departure": "11:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.7,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "11:43",
+        "departure": "11:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 36.6,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:54",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 43.5,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12006",
+    "trainName": "Induvalu - Melukote Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "15:00",
+    "arrival": "16:06",
+    "journeyMinutes": 66,
+    "distanceKm": 47.2,
+    "origin": "Induvalu",
+    "destination": "Melukote",
+    "route": "Induvalu - Melukote",
+    "rsa": [],
+    "pairedNo": "12007",
+    "routeStations": [
+      "IND",
+      "HUL",
+      "SKT",
+      "BSE",
+      "A",
+      "JKK",
+      "MLK"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "15:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "HUL",
+        "name": "Hulikere",
+        "arrival": "15:18",
+        "departure": "15:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 15.7,
+        "zone": "South Western Railway",
+        "address": "Hulikere Station"
+      },
+      {
+        "code": "SKT",
+        "name": "Sunkathonnuru",
+        "arrival": "15:28",
+        "departure": "15:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 23.0,
+        "zone": "South Western Railway",
+        "address": "Sunkathonnuru Station"
+      },
+      {
+        "code": "BSE",
+        "name": "Ballale - Seeranahalli",
+        "arrival": "15:42",
+        "departure": "15:43",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 34.5,
+        "zone": "South Western Railway",
+        "address": "Ballale - Seeranahalli Station"
+      },
+      {
+        "code": "A",
+        "name": "Amruthi",
+        "arrival": "15:49",
+        "departure": "15:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 39.1,
+        "zone": "South Western Railway",
+        "address": "Amruthi Station"
+      },
+      {
+        "code": "JKK",
+        "name": "Jakkanahalli (P)",
+        "arrival": "15:54",
+        "departure": "15:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 41.8,
+        "zone": "South Western Railway",
+        "address": "Jakkanahalli (P) Station"
+      },
+      {
+        "code": "MLK",
+        "name": "Melukote",
+        "arrival": "16:06",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.2,
+        "zone": "South Western Railway",
+        "address": "Melukote Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12007",
+    "trainName": "Melukote - Induvalu Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "IND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "17:00",
+    "arrival": "18:09",
+    "journeyMinutes": 69,
+    "distanceKm": 47.2,
+    "origin": "Melukote",
+    "destination": "Induvalu",
+    "route": "Melukote - Induvalu",
+    "rsa": [],
+    "pairedNo": "12006",
+    "routeStations": [
+      "MLK",
+      "JKK",
+      "A",
+      "BSE",
+      "SKT",
+      "HUL",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "MLK",
+        "name": "Melukote",
+        "arrival": "--",
+        "departure": "17:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Melukote Station"
+      },
+      {
+        "code": "JKK",
+        "name": "Jakkanahalli (P)",
+        "arrival": "17:08",
+        "departure": "17:11",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.4,
+        "zone": "South Western Railway",
+        "address": "Jakkanahalli (P) Station"
+      },
+      {
+        "code": "A",
+        "name": "Amruthi",
+        "arrival": "17:16",
+        "departure": "17:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 8.1,
+        "zone": "South Western Railway",
+        "address": "Amruthi Station"
+      },
+      {
+        "code": "BSE",
+        "name": "Ballale - Seeranahalli",
+        "arrival": "17:22",
+        "departure": "17:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 12.7,
+        "zone": "South Western Railway",
+        "address": "Ballale - Seeranahalli Station"
+      },
+      {
+        "code": "SKT",
+        "name": "Sunkathonnuru",
+        "arrival": "17:35",
+        "departure": "17:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 24.2,
+        "zone": "South Western Railway",
+        "address": "Sunkathonnuru Station"
+      },
+      {
+        "code": "HUL",
+        "name": "Hulikere",
+        "arrival": "17:45",
+        "departure": "17:47",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 31.5,
+        "zone": "South Western Railway",
+        "address": "Hulikere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "18:09",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.2,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12012",
+    "trainName": "Induval - Nagamangala Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "14:40",
+    "arrival": "15:58",
+    "journeyMinutes": 78,
+    "distanceKm": 62.6,
+    "origin": "Induvalu",
+    "destination": "Nagamangala",
+    "route": "Induvalu - Nagamangala",
+    "rsa": [],
+    "pairedNo": "12013",
+    "routeStations": [
+      "IND",
+      "DD",
+      "MUD",
+      "BS",
+      "NGM"
+    ],
+    "stops": [
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "--",
+        "departure": "14:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "15:04",
+        "departure": "15:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.4,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "MUD",
+        "name": "Muddaganduru",
+        "arrival": "15:17",
+        "departure": "15:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 29.1,
+        "zone": "South Western Railway",
+        "address": "Muddaganduru Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "15:32",
+        "departure": "15:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 39.9,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "15:58",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 62.6,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "12013",
+    "trainName": "Nagamangala - Induvalu Shatabdi Express",
+    "type": "Shatabdi",
+    "zone": "ND",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "12:50",
+    "arrival": "14:13",
+    "journeyMinutes": 83,
+    "distanceKm": 62.6,
+    "origin": "Nagamangala",
+    "destination": "Induvalu",
+    "route": "Nagamangala - Induvalu",
+    "rsa": [],
+    "pairedNo": "12012",
+    "routeStations": [
+      "NGM",
+      "BS",
+      "MUD",
+      "DD",
+      "IND"
+    ],
+    "stops": [
+      {
+        "code": "NGM",
+        "name": "Nagamangala",
+        "arrival": "--",
+        "departure": "12:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Nagamangala Station"
+      },
+      {
+        "code": "BS",
+        "name": "Basaralu",
+        "arrival": "13:16",
+        "departure": "13:18",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.7,
+        "zone": "South Western Railway",
+        "address": "Basaralu Station"
+      },
+      {
+        "code": "MUD",
+        "name": "Muddaganduru",
+        "arrival": "13:32",
+        "departure": "13:33",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 33.5,
+        "zone": "South Western Railway",
+        "address": "Muddaganduru Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "13:44",
+        "departure": "13:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.2,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "14:13",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 62.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "13001",
+    "trainName": "Kowdle - Belagola T Garib Rath Express",
+    "type": "Garib Rath",
+    "zone": "SWD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:35",
+    "arrival": "13:09",
+    "journeyMinutes": 154,
+    "distanceKm": 108.8,
+    "origin": "Kowdle",
+    "destination": "Belagola",
+    "route": "Kowdle - Belagola",
+    "rsa": [],
+    "pairedNo": "13002",
+    "routeStations": [
+      "KW",
+      "HSG",
+      "KP",
+      "KES",
+      "MAD",
+      "HAN",
+      "MYA",
+      "IND",
+      "TU",
+      "S",
+      "KRS",
+      "BLGL"
+    ],
+    "stops": [
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "--",
+        "departure": "10:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "10:43",
+        "departure": "10:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 7.4,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "10:50",
+        "departure": "10:52",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 13.3,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "11:05",
+        "departure": "11:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.8,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "11:20",
+        "departure": "11:26",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 42.5,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "11:36",
+        "departure": "11:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.7,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "11:50",
+        "departure": "12:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 63.6,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "12:14",
+        "departure": "12:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 69.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "12:22",
+        "departure": "12:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 72.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "12:36",
+        "departure": "12:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 88.8,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "13:00",
+        "departure": "13:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 103.2,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "BLGL",
+        "name": "Belagola",
+        "arrival": "13:09",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 108.8,
+        "zone": "South Western Railway",
+        "address": "Belagola Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "13002",
+    "trainName": "Belagola T - Kowdle Garib Rath Express",
+    "type": "Garib Rath",
+    "zone": "SWD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "15:00",
+    "arrival": "17:25",
+    "journeyMinutes": 145,
+    "distanceKm": 108.8,
+    "origin": "Belagola",
+    "destination": "Kowdle",
+    "route": "Belagola - Kowdle",
+    "rsa": [],
+    "pairedNo": "13001",
+    "routeStations": [
+      "BLGL",
+      "KRS",
+      "S",
+      "TU",
+      "IND",
+      "MYA",
+      "HAN",
+      "MAD",
+      "KES",
+      "KP",
+      "HSG",
+      "KW"
+    ],
+    "stops": [
+      {
+        "code": "BLGL",
+        "name": "Belagola",
+        "arrival": "--",
+        "departure": "15:00",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Belagola Station"
+      },
+      {
+        "code": "KRS",
+        "name": "Krishnarajasagara",
+        "arrival": "15:06",
+        "departure": "15:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 5.6,
+        "zone": "South Western Railway",
+        "address": "Krishnarajasagara Station"
+      },
+      {
+        "code": "S",
+        "name": "Srirangapattana",
+        "arrival": "15:23",
+        "departure": "15:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 20.0,
+        "zone": "South Western Railway",
+        "address": "Srirangapattana Station"
+      },
+      {
+        "code": "TU",
+        "name": "Tubinakere",
+        "arrival": "15:36",
+        "departure": "15:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 35.9,
+        "zone": "South Western Railway",
+        "address": "Tubinakere Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "15:43",
+        "departure": "15:45",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 39.8,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "15:58",
+        "departure": "16:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "16:22",
+        "departure": "16:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 58.1,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "16:34",
+        "departure": "16:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 66.3,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "16:53",
+        "departure": "16:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 82.0,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "17:08",
+        "departure": "17:10",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 95.5,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "17:15",
+        "departure": "17:17",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 101.4,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "17:25",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 108.8,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "15005",
+    "trainName": "Kunigal - T Narsipur Humsafar Express",
+    "type": "Humsafar",
+    "zone": "SCD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "14:25",
+    "arrival": "18:01",
+    "journeyMinutes": 216,
+    "distanceKm": 194.1,
+    "origin": "Kunigal",
+    "destination": "Tirumakudalu Narsipura",
+    "route": "Kunigal - Tirumakudalu Narsipura",
+    "rsa": [],
+    "pairedNo": "15006",
+    "routeStations": [
+      "KUN",
+      "SMT",
+      "HYD",
+      "KW",
+      "HSG",
+      "KP",
+      "KES",
+      "MAD",
+      "GJJ",
+      "HAN",
+      "MYA",
+      "IND",
+      "KTT",
+      "TGD",
+      "ARA",
+      "BNU",
+      "SOM",
+      "GGR",
+      "TNP"
+    ],
+    "stops": [
+      {
+        "code": "KUN",
+        "name": "Kunigal",
+        "arrival": "--",
+        "departure": "14:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Kunigal Station"
+      },
+      {
+        "code": "SMT",
+        "name": "Santhemavatthuru",
+        "arrival": "14:36",
+        "departure": "14:38",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 14.6,
+        "zone": "South Western Railway",
+        "address": "Santhemavatthuru Station"
+      },
+      {
+        "code": "HYD",
+        "name": "Huliyurudurga",
+        "arrival": "14:48",
+        "departure": "14:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 30.0,
+        "zone": "South Western Railway",
+        "address": "Huliyurudurga Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "15:09",
+        "departure": "15:12",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 53.4,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "15:18",
+        "departure": "15:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 60.8,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "15:25",
+        "departure": "15:27",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 66.7,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "15:37",
+        "departure": "15:39",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 80.2,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "15:53",
+        "departure": "15:57",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 99.5,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "16:01",
+        "departure": "16:03",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 105.0,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "16:05",
+        "departure": "16:07",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 107.7,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "16:24",
+        "departure": "16:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 120.6,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "16:41",
+        "departure": "16:51",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 126.0,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "16:57",
+        "departure": "17:01",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 133.3,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "TGD",
+        "name": "Thadagawadi",
+        "arrival": "17:06",
+        "departure": "17:08",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 139.6,
+        "zone": "South Western Railway",
+        "address": "Thadagawadi Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "17:11",
+        "departure": "17:15",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 143.9,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "BNU",
+        "name": "Bannuru",
+        "arrival": "17:34",
+        "departure": "17:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 168.8,
+        "zone": "South Western Railway",
+        "address": "Bannuru Station"
+      },
+      {
+        "code": "SOM",
+        "name": "Somanathapura",
+        "arrival": "17:47",
+        "departure": "17:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 182.3,
+        "zone": "South Western Railway",
+        "address": "Somanathapura Station"
+      },
+      {
+        "code": "GGR",
+        "name": "Gargeshwari",
+        "arrival": "17:56",
+        "departure": "17:58",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 190.6,
+        "zone": "South Western Railway",
+        "address": "Gargeshwari Station"
+      },
+      {
+        "code": "TNP",
+        "name": "Tirumakudalu Narsipura",
+        "arrival": "18:01",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 194.1,
+        "zone": "South Western Railway",
+        "address": "Tirumakudalu Narsipura Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "15006",
+    "trainName": "T Narsipur - Kunigal Hunsafar Express",
+    "type": "Humsafar",
+    "zone": "SCD",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "10:35",
+    "arrival": "14:31",
+    "journeyMinutes": 236,
+    "distanceKm": 194.1,
+    "origin": "Tirumakudalu Narsipura",
+    "destination": "Kunigal",
+    "route": "Tirumakudalu Narsipura - Kunigal",
+    "rsa": [],
+    "pairedNo": "15005",
+    "routeStations": [
+      "TNP",
+      "GGR",
+      "SOM",
+      "BNU",
+      "ARA",
+      "TGD",
+      "KTT",
+      "IND",
+      "MYA",
+      "HAN",
+      "GJJ",
+      "MAD",
+      "KES",
+      "KP",
+      "HSG",
+      "KW",
+      "HYD",
+      "SMT",
+      "KUN"
+    ],
+    "stops": [
+      {
+        "code": "TNP",
+        "name": "Tirumakudalu Narsipura",
+        "arrival": "--",
+        "departure": "10:35",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Tirumakudalu Narsipura Station"
+      },
+      {
+        "code": "GGR",
+        "name": "Gargeshwari",
+        "arrival": "10:38",
+        "departure": "10:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 3.5,
+        "zone": "South Western Railway",
+        "address": "Gargeshwari Station"
+      },
+      {
+        "code": "SOM",
+        "name": "Somanathapura",
+        "arrival": "10:46",
+        "departure": "10:49",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 11.8,
+        "zone": "South Western Railway",
+        "address": "Somanathapura Station"
+      },
+      {
+        "code": "BNU",
+        "name": "Bannuru",
+        "arrival": "10:59",
+        "departure": "11:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 25.3,
+        "zone": "South Western Railway",
+        "address": "Bannuru Station"
+      },
+      {
+        "code": "ARA",
+        "name": "Arakere",
+        "arrival": "11:21",
+        "departure": "11:24",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 50.2,
+        "zone": "South Western Railway",
+        "address": "Arakere Station"
+      },
+      {
+        "code": "TGD",
+        "name": "Thadagawadi",
+        "arrival": "11:27",
+        "departure": "11:29",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 54.5,
+        "zone": "South Western Railway",
+        "address": "Thadagawadi Station"
+      },
+      {
+        "code": "KTT",
+        "name": "Kothathi",
+        "arrival": "11:34",
+        "departure": "11:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 60.8,
+        "zone": "South Western Railway",
+        "address": "Kothathi Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "11:49",
+        "departure": "11:59",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 68.1,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "12:16",
+        "departure": "12:21",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 73.5,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "12:38",
+        "departure": "12:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 86.4,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "GJJ",
+        "name": "Gejjalagere",
+        "arrival": "12:42",
+        "departure": "12:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 89.1,
+        "zone": "South Western Railway",
+        "address": "Gejjalagere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "13:00",
+        "departure": "13:02",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 94.6,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "KES",
+        "name": "Kesthuru",
+        "arrival": "13:14",
+        "departure": "13:16",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 113.9,
+        "zone": "South Western Railway",
+        "address": "Kesthuru Station"
+      },
+      {
+        "code": "KP",
+        "name": "Koppa",
+        "arrival": "13:28",
+        "departure": "13:30",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 127.4,
+        "zone": "South Western Railway",
+        "address": "Koppa Station"
+      },
+      {
+        "code": "HSG",
+        "name": "Hosagavi",
+        "arrival": "13:34",
+        "departure": "13:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 133.3,
+        "zone": "South Western Railway",
+        "address": "Hosagavi Station"
+      },
+      {
+        "code": "KW",
+        "name": "Kowdle",
+        "arrival": "13:43",
+        "departure": "13:46",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 140.7,
+        "zone": "South Western Railway",
+        "address": "Kowdle Station"
+      },
+      {
+        "code": "HYD",
+        "name": "Huliyurudurga",
+        "arrival": "14:04",
+        "departure": "14:06",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 164.1,
+        "zone": "South Western Railway",
+        "address": "Huliyurudurga Station"
+      },
+      {
+        "code": "SMT",
+        "name": "Santhemavatthuru",
+        "arrival": "14:18",
+        "departure": "14:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 179.5,
+        "zone": "South Western Railway",
+        "address": "Santhemavatthuru Station"
+      },
+      {
+        "code": "KUN",
+        "name": "Kunigal",
+        "arrival": "14:31",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 194.1,
+        "zone": "South Western Railway",
+        "address": "Kunigal Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "11001",
+    "trainName": "K R Pete - Chennapattana Duronto",
+    "type": "Duronto",
+    "zone": "ED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "09:20",
+    "arrival": "10:58",
+    "journeyMinutes": 98,
+    "distanceKm": 118.2,
+    "origin": "Krishnarajapete",
+    "destination": "Chennapattana",
+    "route": "Krishnarajapete - Chennapattana",
+    "rsa": [],
+    "pairedNo": "11002",
+    "routeStations": [
+      "KRP",
+      "MLK",
+      "JKK",
+      "DD",
+      "IND",
+      "MYA",
+      "HAN",
+      "MAD",
+      "CPT"
+    ],
+    "stops": [
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "--",
+        "departure": "09:20",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      },
+      {
+        "code": "MLK",
+        "name": "Melukote",
+        "arrival": "09:32",
+        "departure": "09:34",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 22.1,
+        "zone": "South Western Railway",
+        "address": "Melukote Station"
+      },
+      {
+        "code": "JKK",
+        "name": "Jakkanahalli (P)",
+        "arrival": "09:37",
+        "departure": "09:40",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 27.5,
+        "zone": "South Western Railway",
+        "address": "Jakkanahalli (P) Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "09:50",
+        "departure": "09:53",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 45.2,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "10:08",
+        "departure": "10:13",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 65.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "10:23",
+        "departure": "10:28",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 71.0,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "10:35",
+        "departure": "10:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 83.9,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "10:41",
+        "departure": "10:44",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 92.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "10:58",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 118.2,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      }
+    ]
+  },
+  {
+    "trainNo": "11002",
+    "trainName": "Chennapattana - K R Pete Duronto",
+    "type": "Duronto",
+    "zone": "ED",
+    "runningDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departure": "11:25",
+    "arrival": "13:07",
+    "journeyMinutes": 102,
+    "distanceKm": 118.2,
+    "origin": "Chennapattana",
+    "destination": "Krishnarajapete",
+    "route": "Chennapattana - Krishnarajapete",
+    "rsa": [],
+    "pairedNo": "11001",
+    "routeStations": [
+      "CPT",
+      "MAD",
+      "HAN",
+      "MYA",
+      "IND",
+      "DD",
+      "JKK",
+      "MLK",
+      "KRP"
+    ],
+    "stops": [
+      {
+        "code": "CPT",
+        "name": "Chennapattana",
+        "arrival": "--",
+        "departure": "11:25",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 0.0,
+        "zone": "South Western Railway",
+        "address": "Chennapattana Station"
+      },
+      {
+        "code": "MAD",
+        "name": "Madduru",
+        "arrival": "11:39",
+        "departure": "11:42",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 26.1,
+        "zone": "South Western Railway",
+        "address": "Madduru Station"
+      },
+      {
+        "code": "HAN",
+        "name": "Hanakere",
+        "arrival": "11:46",
+        "departure": "11:48",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 34.3,
+        "zone": "South Western Railway",
+        "address": "Hanakere Station"
+      },
+      {
+        "code": "MYA",
+        "name": "Mandya Central",
+        "arrival": "12:04",
+        "departure": "12:09",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 47.2,
+        "zone": "South Western Railway",
+        "address": "Mandya Central Station"
+      },
+      {
+        "code": "IND",
+        "name": "Induvalu",
+        "arrival": "12:18",
+        "departure": "12:23",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 52.6,
+        "zone": "South Western Railway",
+        "address": "Induvalu Station"
+      },
+      {
+        "code": "DD",
+        "name": "Dudda",
+        "arrival": "12:34",
+        "departure": "12:37",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 73.0,
+        "zone": "South Western Railway",
+        "address": "Dudda Station"
+      },
+      {
+        "code": "JKK",
+        "name": "Jakkanahalli (P)",
+        "arrival": "12:47",
+        "departure": "12:50",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 90.7,
+        "zone": "South Western Railway",
+        "address": "Jakkanahalli (P) Station"
+      },
+      {
+        "code": "MLK",
+        "name": "Melukote",
+        "arrival": "12:53",
+        "departure": "12:55",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 96.1,
+        "zone": "South Western Railway",
+        "address": "Melukote Station"
+      },
+      {
+        "code": "KRP",
+        "name": "Krishnarajapete",
+        "arrival": "13:07",
+        "departure": "--",
+        "platform": "\u2014",
+        "day": 1,
+        "distanceKm": 118.2,
+        "zone": "South Western Railway",
+        "address": "Krishnarajapete Station"
+      }
+    ]
+  }
+].map(makeTrain);
 
 export const searchSuggestions = Array.from(new Set([
     ...trains.map(train => `${train.trainNo} - ${train.trainName}`),

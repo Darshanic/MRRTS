@@ -127,7 +127,6 @@
           <div>
             <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
               <span class="badge bg-light text-primary fw-bold" id="bannerCategory"></span>
-              <span class="portal-pill bg-white bg-opacity-25 text-white" id="bannerZone"></span>
             </div>
             <h1 class="h3 mb-1 text-white" id="bannerTitle">MYA · Mandya Central Railway Station</h1>
           </div>
@@ -168,13 +167,7 @@
             <!-- Dynamically populated cards -->
           </section>
 
-          <!-- Facilities Checklist -->
-          <div class="panel-block mb-3">
-            <div class="panel-title-row"><h2 class="panel-title">Station Passenger Facilities</h2></div>
-            <div class="row g-2" id="stationFacilitiesGrid">
-              <!-- Dynamically populated facility items -->
-            </div>
-          </div>
+
 
           <!-- Trains at this Station Table -->
           <div class="panel-block mb-3">
@@ -231,19 +224,6 @@
             </div>
           </div>
 
-          <!-- Connected Routes and Zone Info -->
-          <div class="row g-3">
-            <div class="col-12">
-              <div class="panel-block">
-                <div class="panel-title-row"><h2 class="panel-title">Connected Routes</h2></div>
-                <div class="table-responsive">
-                  <table class="table table-sm align-middle mb-0" id="connectedRoutesTable">
-                    <thead><tr><th>Route Name</th><th>Connection</th><th>Dist</th></tr></thead>
-                    <tbody id="connectedRoutesBody"></tbody>
-                  </table>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -255,7 +235,6 @@
               <h2 class="panel-title mb-2">Station Summary</h2>
               <div class="small">
                 <div class="d-flex justify-content-between mb-1"><strong>Station Code:</strong><span id="sideCode">MYA</span></div>
-                <div class="d-flex justify-content-between mb-1"><strong>Railway Zone:</strong><span id="sideZone"></span></div>
               </div>
             </div>
 
@@ -267,6 +246,14 @@
                 <div class="d-flex justify-content-between mb-1"><strong>Originating Trains:</strong><span id="sideOriginating">0</span></div>
                 <div class="d-flex justify-content-between mb-1"><strong>Terminating Trains:</strong><span id="sideTerminating">0</span></div>
                 <div class="d-flex justify-content-between mb-1"><strong>Passing Trains:</strong><span id="sidePassing">0</span></div>
+              </div>
+            </div>
+
+            <!-- Passing Railway Lines -->
+            <div class="panel-block mt-3" id="stationLinesPanel" style="display: none;">
+              <h2 class="panel-title mb-2">Passing Railway Lines</h2>
+              <div class="list-group list-group-flush" id="stationLinesList" style="gap: 5px;">
+                <!-- Clickable lines will be dynamically populated -->
               </div>
             </div>
 

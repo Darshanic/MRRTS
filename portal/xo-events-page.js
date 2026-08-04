@@ -388,8 +388,7 @@ export function initXoEventsPage() {
                 <div class="col-12 col-md-6 text-md-end">
                   <h4 class="h6 mb-2">Related actions</h4>
                   <div class="small mb-2">
-                    <a class="btn btn-outline-primary btn-sm mb-1 me-1" href="timetable.html?train=${event.train1.train.trainNo}">View Timetable ${event.train1.train.trainNo}</a>
-                    <a class="btn btn-outline-primary btn-sm mb-1" href="timetable.html?train=${event.train2.train.trainNo}">View Timetable ${event.train2.train.trainNo}</a>
+                    <a class="btn btn-outline-primary btn-sm mb-1" href="station-details.html?station=${event.train1.stop.code || station.code}">Station Info</a>
                   </div>
                   <div class="small">
                     <a class="btn btn-secondary btn-sm" href="coach-composition.html?train=${event.train1.train.trainNo}">View Coach Composition</a>
@@ -577,7 +576,8 @@ export function initXoEventsPage() {
       <a class="tool-card text-start py-2" href="passing-trains.html?station=${station.code}">Station Passing Trains Board</a>
       <a class="tool-card text-start py-2" href="originating-trains.html?station=${station.code}">Station Originating Trains Board</a>
       <a class="tool-card text-start py-2" href="terminating-trains.html?station=${station.code}">Station Terminating Trains Board</a>
-      <a class="tool-card text-start py-2" href="timetable.html?train=${dataset[0]?.train1.train.trainNo || '12006'}">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="timetable.html?train=${dataset[0]?.train1.train.trainNo || '12006'}" style="display:none;">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="station-details.html?station=${station.code}">Station Info</a>
       <a class="tool-card text-start py-2" href="coach-composition.html?train=${dataset[0]?.train1.train.trainNo || '12006'}">Coach Composition</a>
     `;
   }

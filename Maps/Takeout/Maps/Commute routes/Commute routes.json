@@ -1,0 +1,21 @@
+{"trips": [{
+  "id": "5404E2E60DF7C1F3",
+  "place_visit": [
+    {"id": "SOURCE_ID"},
+    {
+      "id": "DESTINATION_ID",
+      "place": {
+        "lat_lng": {
+          "latitude": 12.7893996,
+          "longitude": 76.9321945
+        },
+        "semantic_type": "TYPE_UNKNOWN"
+      }
+    }
+  ],
+  "transition": [{
+    "route": {"travel_mode": "DRIVE"},
+    "origin": {"visit_id": "SOURCE_ID"},
+    "destination": {"visit_id": "DESTINATION_ID"}
+  }]
+}]}

@@ -1,0 +1,844 @@
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<Placemark>
+<name>Home</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.85134029999999,12.512678099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Mysuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6538116,12.303308399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Gowdagere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1022292,12.3968742</coordinates></Point></Placemark>
+<Placemark>
+<name>Sankanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.46567739999999,12.5516366</coordinates></Point></Placemark>
+<Placemark>
+<name>Keragudu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9150085,12.6338049</coordinates></Point></Placemark>
+<Placemark>
+<name>Koppa MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9603975,12.713250799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Jayapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0324354,12.1579766</coordinates></Point></Placemark>
+<Placemark>
+<name>Yachenahalli Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8810087,12.389356399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Machanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1131308,12.319110799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Nayakanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5841507,12.7926206</coordinates></Point></Placemark>
+<Placemark>
+<name>Shivanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6917411,12.8526252</coordinates></Point></Placemark>
+<Placemark>
+<name>Mysuru Interchange MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6470588,12.3596855</coordinates></Point></Placemark>
+<Placemark>
+<name>Tirumakudalu Narasipura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9077423,12.2165051</coordinates></Point></Placemark>
+<Placemark>
+<name>Hosaholalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4767056,12.6399464</coordinates></Point></Placemark>
+<Placemark>
+<name>Karadahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8005889,12.7701864</coordinates></Point></Placemark>
+<Placemark>
+<name>Mahadevapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.77553739999999,12.3976328</coordinates></Point></Placemark>
+<Placemark>
+<name>Belluru Cross MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7416693,12.962377499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Sagarakatte MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.47839019999999,12.422327099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Bevinahalli SU</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.86867269999999,12.4850291</coordinates></Point></Placemark>
+<Placemark>
+<name>Marachakanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7865091,12.5414259</coordinates></Point></Placemark>
+<Placemark>
+<name>Chowhalli Neelasoge MRRTS#</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9325956,12.2016925</coordinates></Point></Placemark>
+<Placemark>
+<name>Naragallu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.68302,12.8653427</coordinates></Point></Placemark>
+<Placemark>
+<name>Hadanuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5480895,12.6060831</coordinates></Point></Placemark>
+<Placemark>
+<name>Devanuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6741608,12.335708499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Thoraikadanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1958623,12.4135647</coordinates></Point></Placemark>
+<Placemark>
+<name>Chandagalu KR Nagara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.385615,12.4805431</coordinates></Point></Placemark>
+<Placemark>
+<name>Hootagalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5953385,12.3225301</coordinates></Point></Placemark>
+<Placemark>
+<name>Chikkalale MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4493014,12.731386599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Saarangi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.52646109999999,12.730301299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kempanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0308831,12.9254831</coordinates></Point></Placemark>
+<Placemark>
+<name>Saligrama MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2658089,12.5595774</coordinates></Point></Placemark>
+<Placemark>
+<name>Nadanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7145247,12.2916891</coordinates></Point></Placemark>
+<Placemark>
+<name>Madduru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0393984,12.5851714</coordinates></Point></Placemark>
+<Placemark>
+<name>Saraguru Kollegala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1305828,12.1903011</coordinates></Point></Placemark>
+<Placemark>
+<name>Basaralu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8181508,12.7077452</coordinates></Point></Placemark>
+<Placemark>
+<name>Kallahalli SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8765313,12.5261563</coordinates></Point></Placemark>
+<Placemark>
+<name>Aravattige Koppalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.82405659999999,12.386786299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Soudenahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8115159,12.6229199</coordinates></Point></Placemark>
+<Placemark>
+<name>Rangasamudra MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8492,12.3246659</coordinates></Point></Placemark>
+<Placemark>
+<name>Chandagalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.83164099999999,12.5415649</coordinates></Point></Placemark>
+<Placemark>
+<name>Ummadahalli Gate SU</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9307355,12.5467275</coordinates></Point></Placemark>
+<Placemark>
+<name>Bherya MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3494022,12.588828</coordinates></Point></Placemark>
+<Placemark>
+<name>Ballale - Seeranahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6732186,12.607127499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Vadeyandahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.00551949999999,12.2079019</coordinates></Point></Placemark>
+<Placemark>
+<name>Gudigenahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.87276849999999,12.6634687</coordinates></Point></Placemark>
+<Placemark>
+<name>Hasige Hobli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.04787209999999,12.853594099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Yachegowdanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.49034379999999,12.4064631</coordinates></Point></Placemark>
+<Placemark>
+<name>Kollegala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.10733599999999,12.1520966</coordinates></Point></Placemark>
+<Placemark>
+<name>Kesthuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0598928,12.6920916</coordinates></Point></Placemark>
+<Placemark>
+<name>Swarnasandra SU</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9102407,12.5328456</coordinates></Point></Placemark>
+<Placemark>
+<name>Kodiyala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.84143159999999,12.4536838</coordinates></Point></Placemark>
+<Placemark>
+<name>Chikka Mandya SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8963667,12.544964799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Bhuvanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6075031,12.870899099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Senapathihalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8645511,12.309316599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Pura Lokasara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9285617,12.4661168</coordinates></Point></Placemark>
+<Placemark>
+<name>Atthiganahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7010878,12.5750298</coordinates></Point></Placemark>
+<Placemark>
+<name>Hosa Agrahara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.36520279999999,12.559339</coordinates></Point></Placemark>
+<Placemark>
+<name>Hanakere SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.98197189999999,12.560676299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Santhe Kasalagere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9037124,12.4896639</coordinates></Point></Placemark>
+<Placemark>
+<name>Talakadu Temple MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.02645989999999,12.1814775</coordinates></Point></Placemark>
+<Placemark>
+<name>Mylarapattana MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8029443,12.8848035</coordinates></Point></Placemark>
+<Placemark>
+<name>Somanathapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8837812,12.278311299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Bilideglu ROad MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.88369469999999,12.629685499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Sankarahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.31342149999999,12.5912037</coordinates></Point></Placemark>
+<Placemark>
+<name>Karakanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5297765,12.369110599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Ukkada Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6723399,12.437777299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kumbrahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7119189,12.2107382</coordinates></Point></Placemark>
+<Placemark>
+<name>Shambhoonahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.70655839999999,12.6391391</coordinates></Point></Placemark>
+<Placemark>
+<name>Hosagavi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.923465,12.7348061</coordinates></Point></Placemark>
+<Placemark>
+<name>K Kommenahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4574447,12.6280334</coordinates></Point></Placemark>
+<Placemark>
+<name>Kalenahalli, Kanaganamardi Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7453884,12.5684677</coordinates></Point></Placemark>
+<Placemark>
+<name>Kirugavalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9502205,12.3733937</coordinates></Point></Placemark>
+<Placemark>
+<name>Sathegala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1507469,12.241831</coordinates></Point></Placemark>
+<Placemark>
+<name>Hampapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7271526,12.3493172</coordinates></Point></Placemark>
+<Placemark>
+<name>Gananguru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7560235,12.4694647</coordinates></Point></Placemark>
+<Placemark>
+<name>Chillapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.2148866,12.4230921</coordinates></Point></Placemark>
+<Placemark>
+<name>Basavanapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1469218,12.4087281</coordinates></Point></Placemark>
+<Placemark>
+<name>Vaddarahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6315152,12.516858899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Shivalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.82483119999999,12.5865495</coordinates></Point></Placemark>
+<Placemark>
+<name>Yadahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8874132,12.362308899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kodi Hosuru</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6587516,12.8764249</coordinates></Point></Placemark>
+<Placemark>
+<name>Honnenahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2359341,12.5581129</coordinates></Point></Placemark>
+<Placemark>
+<name>Kalenahalli Mandya SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8197579,12.4998094</coordinates></Point></Placemark>
+<Placemark>
+<name>Yaraganahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6935395,12.305787599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Siddhaiyanapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1240241,12.1584452</coordinates></Point></Placemark>
+<Placemark>
+<name>Hatna MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.76932149999999,12.625890799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Singapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.58900539999999,12.6772616</coordinates></Point></Placemark>
+<Placemark>
+<name>Hariharapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.42802089999999,12.616900699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kodawatthi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.99216419999999,12.814573099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Nelligere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7585308,12.9600508</coordinates></Point></Placemark>
+<Placemark>
+<name>Naguvanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6872423,12.387465599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Pashuoathi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2055431,12.5562259</coordinates></Point></Placemark>
+<Placemark>
+<name>Madapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9675106,12.2129029</coordinates></Point></Placemark>
+<Placemark>
+<name>Gandhi Nagar MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8910252,12.521187</coordinates></Point></Placemark>
+<Placemark>
+<name>Baby MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8492704,12.682992899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Meluru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2954221,12.5850916</coordinates></Point></Placemark>
+<Placemark>
+<name>D Hosahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0407961,12.873899699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Saraguru Malavallii MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0417923,12.2624784</coordinates></Point></Placemark>
+<Placemark>
+<name>Baburayanakopplau MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7006945,12.4312861</coordinates></Point></Placemark>
+<Placemark>
+<name>Yarahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8232168,12.517002699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Satthegala Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.17329269999999,12.2570289</coordinates></Point></Placemark>
+<Placemark>
+<name>Chennapattana MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.2024101,12.6556313</coordinates></Point></Placemark>
+<Placemark>
+<name>Dattagalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6100191,12.283891599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Sunkathonnuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7180131,12.570280499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Makanakoppalu MRRTS#</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3784038,12.6237578</coordinates></Point></Placemark>
+<Placemark>
+<name>MAliyuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.99824799999999,12.2904894</coordinates></Point></Placemark>
+<Placemark>
+<name>Alalakuppe MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2856403,12.5872969</coordinates></Point></Placemark>
+<Placemark>
+<name>Srirangapattana MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6925212,12.4213875</coordinates></Point></Placemark>
+<Placemark>
+<name>Amruthi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6796268,12.6349226</coordinates></Point></Placemark>
+<Placemark>
+<name>Gummanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2165445,12.5646793</coordinates></Point></Placemark>
+<Placemark>
+<name>Shyadanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.63627749999999,12.375232599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Nidhaghatta MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.09329559999999,12.619430999999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Devarayapattana MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.80406119999999,12.6001037</coordinates></Point></Placemark>
+<Placemark>
+<name>Shettyhalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1469563,12.6402187</coordinates></Point></Placemark>
+<Placemark>
+<name>Abalawadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9408275,12.7200771</coordinates></Point></Placemark>
+<Placemark>
+<name>Dudda MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7960468,12.6064068</coordinates></Point></Placemark>
+<Placemark>
+<name>Nyamanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6796604,12.6463618</coordinates></Point></Placemark>
+<Placemark>
+<name>Narayanapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4248932,12.446641999999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kalasthavadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.66768259999999,12.380305799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Belagola MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6111981,12.3938282</coordinates></Point></Placemark>
+<Placemark>
+<name>Margonahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5023385,12.7161587</coordinates></Point></Placemark>
+<Placemark>
+<name>Tadimalangi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.02062839999999,12.167068599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Chunchanagiri MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.74423349999999,13.027116699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Rammanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7099381,12.346644099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>K Shettyhalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.71382659999999,12.4385049</coordinates></Point></Placemark>
+<Placemark>
+<name>Kadakola MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6670819,12.1942215</coordinates></Point></Placemark>
+<Placemark>
+<name>Chamalapura SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.92322229999999,12.5967826</coordinates></Point></Placemark>
+<Placemark>
+<name>Nidhaghatta Malavalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0777434,12.384199599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Veeranagere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6658743,12.3187816</coordinates></Point></Placemark>
+<Placemark>
+<name>Nagamangala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7590908,12.825825499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Chikkabanasawadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.92412709999999,12.6181828</coordinates></Point></Placemark>
+<Placemark>
+<name>Kanaganahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5853958,12.558000199999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Banasamudra MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1800379,12.4068627</coordinates></Point></Placemark>
+<Placemark>
+<name>Jakkanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6826037,12.6553691</coordinates></Point></Placemark>
+<Placemark>
+<name>Thuruganuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8980997,12.3816647</coordinates></Point></Placemark>
+<Placemark>
+<name>Kaggalibore Kaval MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3816432,12.5267763</coordinates></Point></Placemark>
+<Placemark>
+<name>Yaladahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2447796,12.565135699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Dadadahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.64819539999999,12.207752699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Hinkal MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5982094,12.3334786</coordinates></Point></Placemark>
+<Placemark>
+<name>Ilawala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5435935,12.357069</coordinates></Point></Placemark>
+<Placemark>
+<name>Bogadhi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6010404,12.304841099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Santhemavatturu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0286856,12.936784399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Hanuganahalli SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9027205,12.5791139</coordinates></Point></Placemark>
+<Placemark>
+<name>Belakere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.133646,12.628064499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Pura B MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6475207,12.8875168</coordinates></Point></Placemark>
+<Placemark>
+<name>Belavadi, Huyilalu Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5672306,12.347864399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Somanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.326559,12.589392499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Lingambudhi Palya MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6191599,12.2743196</coordinates></Point></Placemark>
+<Placemark>
+<name>Yadawani MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9441082,12.8120827</coordinates></Point></Placemark>
+<Placemark>
+<name>Hemmanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0573965,12.6275771</coordinates></Point></Placemark>
+<Placemark>
+<name>Kamalapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0308991,12.8184493</coordinates></Point></Placemark>
+<Placemark>
+<name>Lalamdevanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4268816,12.4308006</coordinates></Point></Placemark>
+<Placemark>
+<name>Shambruvalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3616304,12.5936775</coordinates></Point></Placemark>
+<Placemark>
+<name>Paduvarahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6259036,12.317424899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Gururu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6343603,12.2454098</coordinates></Point></Placemark>
+<Placemark>
+<name>Huliyurudurga MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0336055,12.830784699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Karasavadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8908889,12.500479799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Mandyadakoppalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8010657,12.3940822</coordinates></Point></Placemark>
+<Placemark>
+<name>Induvalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.85254599999999,12.513408</coordinates></Point></Placemark>
+<Placemark>
+<name>Hanumapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.02287849999999,12.998218399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Akkihebbalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3916292,12.62252</coordinates></Point></Placemark>
+<Placemark>
+<name>Krishnarajapete MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4872797,12.6626319</coordinates></Point></Placemark>
+<Placemark>
+<name>Billenahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5558009,12.7638409</coordinates></Point></Placemark>
+<Placemark>
+<name>Krishnarajasagara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.5802077,12.420784099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Devalinganapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.08404,12.3485591</coordinates></Point></Placemark>
+<Placemark>
+<name>Sosali MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9082169,12.240359999999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Doddarasinakere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0208371,12.504590199999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kiralu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7409784,12.2265281</coordinates></Point></Placemark>
+<Placemark>
+<name>Uttamballi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.07554739999999,12.140196399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Mudaganduru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8079664,12.6495728</coordinates></Point></Placemark>
+<Placemark>
+<name>Thuppadamadu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.72387379999999,12.838349899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Singanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3720003,12.6007451</coordinates></Point></Placemark>
+<Placemark>
+<name>Hebbakavadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9215141,12.4448787</coordinates></Point></Placemark>
+<Placemark>
+<name>Balamuri MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6034791,12.4115111</coordinates></Point></Placemark>
+<Placemark>
+<name>Hampapura KR Nagara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.396192,12.4913052</coordinates></Point></Placemark>
+<Placemark>
+<name>Najarayanapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0829564,12.2593503</coordinates></Point></Placemark>
+<Placemark>
+<name>Talakadu Grama MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0294117,12.190391799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Mudigere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.738638,12.997859499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Komanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4837155,12.7027425</coordinates></Point></Placemark>
+<Placemark>
+<name>Kothathi SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.86663589999999,12.4744472</coordinates></Point></Placemark>
+<Placemark>
+<name>Sathnuru Layout SU</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.89882539999999,12.561650499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Doranahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4334664,12.7455274</coordinates></Point></Placemark>
+<Placemark>
+<name>Rudrakshipura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0783766,12.6134414</coordinates></Point></Placemark>
+<Placemark>
+<name>Maluru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.18155759999999,12.649337599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Megalapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1313861,12.3996499</coordinates></Point></Placemark>
+<Placemark>
+<name>Talakadu Kaveri River MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0258963,12.1686103</coordinates></Point></Placemark>
+<Placemark>
+<name>Malavalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.05569729999999,12.3844538</coordinates></Point></Placemark>
+<Placemark>
+<name>Belakavadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1200978,12.2548484</coordinates></Point></Placemark>
+<Placemark>
+<name>Dandikere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7498284,12.253413799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Hosapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.94828629999999,12.2050285</coordinates></Point></Placemark>
+<Placemark>
+<name>Murukanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.518463,12.6362089</coordinates></Point></Placemark>
+<Placemark>
+<name>Shivanasamudra MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.164947,12.265731599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Naganahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6532532,12.3773964</coordinates></Point></Placemark>
+<Placemark>
+<name>Kadakola MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.66697429999999,12.194224199999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Chikkamulugudu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.93665589999999,12.424799499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Santhebachahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.58252,12.8109636</coordinates></Point></Placemark>
+<Placemark>
+<name>Neelanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6628841,12.5812416</coordinates></Point></Placemark>
+<Placemark>
+<name>Mosambaiyanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7447035,12.2341897</coordinates></Point></Placemark>
+<Placemark>
+<name>Pandavapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6735808,12.4978585</coordinates></Point></Placemark>
+<Placemark>
+<name>Chikkavaddaragudi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3759068,12.5380244</coordinates></Point></Placemark>
+<Placemark>
+<name>Seethapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6137945,12.441458899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Katteri MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.59326879999999,12.4489518</coordinates></Point></Placemark>
+<Placemark>
+<name>Hodaghatta MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.827974,12.6660101</coordinates></Point></Placemark>
+<Placemark>
+<name>Someshwarapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6966995,12.205608999999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Bannangadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.56305569999999,12.476350199999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Thalagavadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0237132,12.427821199999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Belavattha MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6514238,12.3534133</coordinates></Point></Placemark>
+<Placemark>
+<name>Bannuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8665158,12.334664499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Alanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.70252719999999,12.2968342</coordinates></Point></Placemark>
+<Placemark>
+<name>Bevakallu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7718738,12.613537599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Doddamavathuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.042116,12.900123299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>K M Doddi - Bharathi Nagara</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0367661,12.484908599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Metagalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.63069949999999,12.3533165</coordinates></Point></Placemark>
+<Placemark>
+<name>Hulivana Road SU</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9152469,12.585604799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Boodanuru SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9550175,12.5455834</coordinates></Point></Placemark>
+<Placemark>
+<name>Melukote MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6492827,12.6802827</coordinates></Point></Placemark>
+<Placemark>
+<name>Tadagavadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8302843,12.441551899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Sathagalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6938787,12.333114199999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Mahadeshwarapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.67004709999999,12.5715408</coordinates></Point></Placemark>
+<Placemark>
+<name>Chikkade MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7012182,12.498569</coordinates></Point></Placemark>
+<Placemark>
+<name>Hunasanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8592302,12.3954021</coordinates></Point></Placemark>
+<Placemark>
+<name>Gargeshvari MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9003767,12.2345735</coordinates></Point></Placemark>
+<Placemark>
+<name>Thirumalapura MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8211027,12.698105799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Varuna MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7421964,12.265096</coordinates></Point></Placemark>
+<Placemark>
+<name>Honnavara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6038555,12.8590862</coordinates></Point></Placemark>
+<Placemark>
+<name>Dhanagere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.14223059999999,12.210173099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kunigal MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0265481,13.025401299999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Yadavanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9525709,12.7917411</coordinates></Point></Placemark>
+<Placemark>
+<name>Kesare MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6673871,12.3439821</coordinates></Point></Placemark>
+<Placemark>
+<name>Mandya MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8934709,12.5279615</coordinates></Point></Placemark>
+<Placemark>
+<name>Gandalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.82704729999999,12.562224899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Halaguru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.2232849,12.4242831</coordinates></Point></Placemark>
+<Placemark>
+<name>Jail Colony SU</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8805055,12.5147646</coordinates></Point></Placemark>
+<Placemark>
+<name>Kowdle MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9313343,12.7896377</coordinates></Point></Placemark>
+<Placemark>
+<name>Keelaghatta MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0054976,12.702490599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Hebbal MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6051939,12.352996099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kikkeri MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.42602409999999,12.7597407</coordinates></Point></Placemark>
+<Placemark>
+<name>Bindiganavile MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6308644,12.8836474</coordinates></Point></Placemark>
+<Placemark>
+<name>Hebbadi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7333283,12.3623111</coordinates></Point></Placemark>
+<Placemark>
+<name>Moodalabeedu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.2747866,12.572618499999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Theeramballi MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.05666169999999,12.1437093</coordinates></Point></Placemark>
+<Placemark>
+<name>Yeliyur SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8283008,12.5095882</coordinates></Point></Placemark>
+<Placemark>
+<name>Madarahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9771451,12.4928843</coordinates></Point></Placemark>
+<Placemark>
+<name>Tarikere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0199935,12.956057399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Belluru Grama MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7355637,12.981365</coordinates></Point></Placemark>
+<Placemark>
+<name>Abbigere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.805615,12.913942599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Choranahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.72817719999999,12.2676228</coordinates></Point></Placemark>
+<Placemark>
+<name>Niluvagilu Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0545267,12.670064799999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kaveri Terminal MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.1885454,12.2850363</coordinates></Point></Placemark>
+<Placemark>
+<name>Kakanahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3703048,12.547146999999999</coordinates></Point></Placemark>
+<Placemark>
+<name>M Shettyhalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6746047,12.6167935</coordinates></Point></Placemark>
+<Placemark>
+<name>Arakere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.81551759999999,12.4132158</coordinates></Point></Placemark>
+<Placemark>
+<name>Hanasoge MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.1837831,12.5472481</coordinates></Point></Placemark>
+<Placemark>
+<name>Moodalakoppalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3940964,12.445278</coordinates></Point></Placemark>
+<Placemark>
+<name>Tubinakere SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.79463319999999,12.4942981</coordinates></Point></Placemark>
+<Placemark>
+<name>Krishnarajanagara MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.38697239999999,12.4485467</coordinates></Point></Placemark>
+<Placemark>
+<name>Sagganahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.35686989999999,12.578897099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Vaddarahalli S MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6093436,12.8413542</coordinates></Point></Placemark>
+<Placemark>
+<name>Manigere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.03486889999999,12.4609165</coordinates></Point></Placemark>
+<Placemark>
+<name>Gejjalagere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9996141,12.5681774</coordinates></Point></Placemark>
+<Placemark>
+<name>Avverahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8105308,12.5176616</coordinates></Point></Placemark>
+<Placemark>
+<name>Machaholalu MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.3783186,12.6106001</coordinates></Point></Placemark>
+<Placemark>
+<name>Kalkuni MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9465469,12.3359176</coordinates></Point></Placemark>
+<Placemark>
+<name>Uganiya Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.14469439999999,12.222014399999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Yachaghatta MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0129429,12.9725174</coordinates></Point></Placemark>
+<Placemark>
+<name>Ranganathittu Station MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.6501706,12.4326759</coordinates></Point></Placemark>
+<Placemark>
+<name>Hulikere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7735916,12.569073699999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Gutthalu SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9111829,12.5276775</coordinates></Point></Placemark>
+<Placemark id="268">
+<name>Srirampura Road MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.63211199999999,12.2528246</coordinates></Point></Placemark>
+<Placemark>
+<name>Ganjigere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4753142,12.522469899999999</coordinates></Point></Placemark>
+<Placemark id="270">
+<name>Mangala MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.903984,12.4730524</coordinates></Point></Placemark>
+<Placemark>
+<name>Athaguru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>77.0675376,12.6618719</coordinates></Point></Placemark>
+<Placemark>
+<name>Chandahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9860077,12.214294899999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Neralekere MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7662457,12.7828029</coordinates></Point></Placemark>
+<Placemark>
+<name>Kyathumgere SU MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.8770294,12.506668099999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Kallahalli K R Pete</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.51364439999999,12.6694889</coordinates></Point></Placemark>
+<Placemark>
+<name>Chinakuruli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.59965729999999,12.5400116</coordinates></Point></Placemark>
+<Placemark>
+<name>Byadarahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7495945,12.5018792</coordinates></Point></Placemark>
+<Placemark>
+<name>Hirekalale MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.4587968,12.7152364</coordinates></Point></Placemark>
+<Placemark>
+<name>Bettada Mallenahalli MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.7299685,12.816439599999999</coordinates></Point></Placemark>
+<Placemark>
+<name>Bhootanahosuru MRRTS</name><ExtendedData></ExtendedData>
+  <Point><coordinates>76.9401677,12.512770399999999</coordinates></Point></Placemark></Document></kml>

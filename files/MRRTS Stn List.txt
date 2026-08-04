@@ -1,269 +1,299 @@
-Sl. No.	Station Name	Code	Division	Type
-				
-1	Chunchanagiri	CCH	Chunchanagiri	Terminal
-2	Mudigere	MDG	Chunchanagiri	Halt
-3	Belluru Grama	BLG	Chunchanagiri	Regular
-4	Belluru Cross	BLC	Chunchanagiri	Regular
-5	Nelligere	NLL	Chunchanagiri	Regular
-6	Abbigere	ABG	Chunchanagiri	Regular
-7	Mylarapattana	MYP	Chunchanagiri	Halt
-8	Nagamangala	NGM	Chunchanagiri	Junction
-9	Neralekere	NRK	Chunchanagiri	Regular
-10	Karadahalli	KRD	Chunchanagiri	Regular
-11	Basaralu	BS	Mandya		Junction
-12	Baby		BB	Mandya		Regular
-13	Gudigenahalli	GDG	Mandya		Halt
-14	Bilideglu Road	BLR	Mandya		Regular
-15	Keragudu	KR	Mandya		Regualr
-16	ChikkabanasawadiCBN	Mandya		Regular
-17	Chamalapura	CHM	Mandya		Regular
-18	Hanuganahalli	HNG	Mandya		Halt
-19	Chikkamandya	MYAC	Mandya		Regular - SU
-20	Mandya Central	MYA	Mandya		Central JN
-21	Kallahalli (M)	MYAK	Induvalu	Regular - SU
-22	Induvalu	IND	Induvalu	Junction
-23	Yeliyur	Y	Induvalu	Regular - SU
-24	Kalenahalli (M)	KLL	Induvalu	Regular - SU
-25	Tubinakere	TU	Induvalu	Junction
-26	Ganaguru	GG	K R S		Regular
-27	K Shettyhalli	KSS	K R S		Halt
-28	Baburayanakoppalu	BBS		K R S	Regular
-29	Srirangapattana	S	K R S		Junction
-30	Naguvanahalli	NG	K R S		Regular
-31	Kalasthawadi	KLS	K R S		Regular
-32	Naganahalli	NGN	K R S		Regular
-33	Mysuru Exchange	MYSE	K R S		Regular - SU
-34	Metagalli	MET	K R S		Regular - SU
-35	Hebbalu		HBB	K R S		Regular - SU
-36	Hinkal		HNK	K R S		Junction
-37	Paduvarahalli	PAD	K R S		Regular - SU
-38	Mysuru		MYS	Mysuru		Terminal
-39	Sathagalli	MYSS	Mysuru		Junction
-40	Rammanahalli	RMM	T Narasipura	Regular - SU
-41	Hampapura	HMP	T Narasipura	Halt
-42	Hebbadi		HBX	T Narasipura	Regular
-43	Mahadevapura	MHD	T Narasipura	Regular
-44	Mandyadakoppalu	MYKl	T Narasipura	Regular
-45	Arakere		ARA	Induvalu	Junction
-46	Thadagawadi	TGD	Induvalu	Regular
-47	Kodiyala	KOD	Induvalu	Regular
-48	Kothathi	KTT	Mandya		Junction
-49	Kyatumgere	KYT	Mandya		Regular - SU
-50	Boodanuru	BOD	Mandya		Regular
-51	Hanakere	HAN	Mandya		Regular
-52	Gejjalagere	GJJ	Mandya		Regular
-53	Goravanahalli	GOR	Mandya		Halt
-54	Madduru		MAD	Hosagavi	Junction
-55	Rudrakshipura	RDS	Hosagavi	Regular
-56	Nidaghatta	NDX	Hosagavi	Regular
-57	Belakere	BLE	Hosagavi	Halt
-58	Shettyhalli	SSH	Hosagavi	Regular
-59	Maluru		MLR	Hosagavi	Halt
-60	Chennapattana	CPT	Hosagavi	Terminal
-61	Hemmanahalli	HMM	Hosagavi	Regular
-62	Athaguru	ATG	Hosagavi	Regular
-63	Niluvagilu	NIL	Hosagavi	Regular
-64	Kesthuru	KES	Hosagavi	Regular
-65	Kelaghatta	KLG	Hosagavi	Halt
-66	Koppa		KP	Hosagavi	Regular
-67	Abalawadi	AB	Hosagavi	Regular
-68	Hosagavi	HSG	Hosagavi	Regular
-69	Kowdle		KW	Hosagavi	Regular-Terminal
-70	Yadavanahalli	YDW	Hosagavi	Halt
-71	Yadawani	YXW	Hosagavi	Regular
-72	Kodawatthi	KOW	Hosagavi	Halt
-73	Kamalapura	KML	Hosagavi	Halt
-74	Huliyurudurga	HYD	Hosagavi	Regular
-75	Hasige Hobli	HSH	Hosagavi	Regular
-76	Hosahalli (H)	HOS	Hosagavi	Halt
-77	Doddamavatthuru	DDM	Hosagavi	Regular
-78	Kempanahalli	KMP	Hosagavi	Halt
-79	SanthemavatthuruSMT	Hosagavi	Regular
-80	Tarikere	TRI	Hosagavi	Regular
-81	Yachaghatta	YCH	Hosagavi	Halt
-82	Hanumapura	HNP	Hosagavi	Halt
-83	Kunigal		KUN	Hosagavi	Terminal
-84	Chandagalu	CND	Induvalu	Regular
-85	Gandalu		GD	Induvalu	Halt
-86	Shivalli	SH	Induvalu	Regular
-87	Devarayapattana	DEV	Induvalu	Halt
-88	Dudda		DD	Induvalu	Junction
-89	Soudenahalli	SOD	Induvalu	Halt
-90	Muddaganduru	MUD	Induvalu	Regular
-91	Hodaghatta	HDG	Induvalu	Regular
-92	Thirumalapura	TIR	Induvalu	Halt
-93	Hatna		HT	Induvalu	Regular
-94	Shambhoonahalli	SHM	Induvalu	Halt
-95	Jakkanahalli (P)JKK	Induvalu	Regular
-96	Melukote	MLK	K R Pete	Regular
-97	Singapura	SG	K R Pete	Halt
-98	Kallahalli (P)	PKLL	K R Pete	Halt
-99	Krishnarajapete	KRP	K R Pete	Junction - Terminal
-100	Hirekalale	HIR	K R Pete	Halt
-101	Chikkahalli	CHK	K R Pete	Regular
-102	Doranahalli	DOR	K R Pete	Halt
-103	Kikkeri		KKI	K R Pete	Terminal
-104	Yarahalli	YRH	Induvalu	Halt
-105	Avverahalli	AVV	Induvalu	Regular
-106	MarachakanahalliMCH	Induvalu	Regular
-107	Hulikere	HUL	Induvalu	Regular
-108	Kalenahalli (P) Kanaganamaradi Road	KKR	Induvalu	Regular
-109	Sunkathonnuru	SKT	Induvalu	Regular
-110	Atthiganahalli	ATT	Induvalu	Halt
-111	MahadeshwarapuraMHX	Induvalu	Halt
-112	Neelanahalli	NEE	Induvalu	Regular
-113	Ballale - Seeranahalli	BSE	Induvalu	Regular
-114	M Shettyhalli	MSH	Induvalu	Halt
-115	Amruthi		A	Induvalu	Regular
-116	Nyamanahalli	NY	Induvalu	Halt
-117	Byadarahalli	BYA	K R Pete	Regular
-118	Chikkade	CK	K R Pete	Rgular
-119	Pandavapura	PDW	K R Pete	Regular
-120	Vaddarahalli (P)VDP	K R Pete	Halt
-121	Chinakuruli	CN	K R Pete	Regular
-122	Kannaganahalli	KNZ	K R Pete	Halt
-123	Hadhanuru	HDZ	K R Pete	Regular
-124	Murukanahalli	MRU	K R Pete	Halt
-125	Ranganathittu Station	R	K R Pete	Regular
-126	Ukkada Road	UKR	K R Pete	Halt
-127	Seethapura	SET	K R Pete	Regular
-128	Krishnarajasagara	KRS	K R Pete	Junction
-129	Katteri		KTR	K R Pete	Halt
-130	Bannamgadi	BNG	K R Pete	Halt
-131	Ganjigeri	GNJ	K R Pete	Regular
-132	Sankanahalli	SKL	K R Pete	Halt
-133	Hosaholalu	HHL	K R Pete	Regular
-134	K Kommenahalli	KKM	Chunchanagiri	Regular
-135	Hariharapura	HHP	Chunchanagiri	Halt
-136	Akkihebbalu	AKH	Chunchanagiri	Terminal
-137	Kommenahalli	KMH	Chunchanagiri	Halt
-138	Maragonahalli	MRG	Chunchanagiri	Regular
-139	Sarangi		SARG	Chunchanagiri	Regular
-140	Billenahalli	BILL	Chunchanagiri	Halt
-141	Nayakanahalli	NAY	Chunchanagiri	Regular
-142	SanthebachahalliSBH	Chunchanagiri	Regular
-143	Vaddarahalli (S)VDS	Chunchanagiri	Halt
-144	Honnavara	HNV	Chunchanagiri	Regular
-145	Bhuvanahalli	BZV	Chunchanagiri	Halt
-146	Bindiganavile	BDN	Chunchanagiri	Regular
-147	Pura (B)	PURA	Chunchanagiri	Regular
-148	Kodi Hosuru	KODH	Chunchanagiri	Halt
-149	Naragallu	NRG	Chunchanagiri	Regular
-150	Shivanahalli	SHV	Chunchanagiri	Halt
-151	Thuppadamadu	TP	Chunchanagiri	Regular
-152	Bettada Mallenahalli	BTM	Chunchanagiri	
-153	Balamuri	BAL	K R S	Regular
-154	Belagola	BLGL	K R S	Terminal
-155	Belavattha	BLV	K R S	Regular - SU
-156	Shyadanahalli	SY	K R S	
-157	Kesare		KESM	K R S	Regular - SU
-158	Devanuru	DEVM	K R S	Regular - SU
-159	Veerangere	VEEM	K R S	Regular - SU
-160	Aravattigekkoppalu	AVK	T Narasipura	Halt
-161	Hunasanahalli	HUN	T Narasipura	Regular
-162	Yachenahalli Road	YCR	T Narasipura	Regular
-163	Thuruganuru	TUR	T Narasipura	Regular
-164	Yadahalli	YDZ	T Narasipura	Halt
-165	Bannuru		BNU	T Narasipura	Regular
-166	Rangasamudra	RGS	T Narasipura	Regular
-167	Senapathihalli	SPH	T Narasipura	Halt
-168	Somanathapura	SOM	T Narasipura	Regular
-169	Sosali		SOSL	T Narasipura	Regular
-170	Gargeshwari	GGR	T Narasipura	Regular
-171	Tirumakudalu Narsipura	TNP	T Narasipura	Regular - Terminal
-172	Chowhalli Neelasoge	CNI	T Narasipura	Halt
-173	Hosapura	HPR	T Narasipura	Regular
-174	Madapura	MRP	T Narasipura	Halt
-175	Chandahalli	CDH	T Narasipura	Halt
-176	Vadeyandahalli	VYH	T Narasipura	Regular
-177	Talakadu Grama	TLG	T Narasipura	Regular
-178	Talakadu Temple	TLT	T Narasipura	Terminal
-179	Gutthalu	GTT	Mandya	Regular - SU
-180	Bhootanahosuru	BOTH	Mandya	Regular
-181	Madarahalli	MDL	Mandya	Halt
-182	Doddarasinakere	DDR	Mandya	Regular
-183	K M Doddi - Bharathi Nagar	KMB	Mandya	Regular
-184	Manigere	MNI	Kaveri	Halt
-185	Tagalavadi	TLW	Kaveri	Regular
-186	Malavalli	MLL	Kaveri	Junction
-187	Nidaghatta (M)	NDM	Kaveri	Halt
-188	Gowdagere	GDW	Kaveri	Regular
-189	Megalapura	MGL	Kaveri	Regular
-190	Basavanapura	BSV	Kaveri	Halt
-191	Banasamudra	BNS	Kaveri	Regular
-192	Thoraikadanahalli	TRK	Kaveri	Regular
-193	Chillapura	CZL	Kaveri	Halt
-194	Halaguru	HLG	Kaveri	Terminal
-195	Devalingapura	DVP	Kaveri	Halt
-196	Manchanahalli	MCN	Kaveri	Halt
-197	Shivanasamudra	SM	Kaveri	Junction
-198	Satthegala Road	SRX	Kaveri	Halt
-199	Kaveri Terminal	KVR	Kaveri	Terminal
-200	Belakavadi	BLK	Kaveri	Regular
-201	Nanjarayanapura	NRP	Kaveri	Halt
-202	Saraguru (M)	SRM	Kaveri	Regular
-203	Maliyuru	MLY	Kaveri	Regular
-204	Kalkuni	KLK	Kaveri	Regular
-205	Kirugavalu	KIR	Kaveri	Regular
-206	Chikkamulugudu	CMM	Mandya	Regular - SU
-207	Pura (M)	PURM	Mandya	Regular - SU
-208	Mangala	MNG	Mandya	Regular - SU
-209	Santhe Kasalagere	SKS	Mandya	Regular - SU
-210	Satthegala Grama	SRZ	Kaveri	Halt
-211	Uganiya Road	UGN	Kaveri	Halt
-212	Dhanagere	DHN	Kaveri	Regular
-213	Saraguru (K)	SRQ	Kaveri	Halt
-214	Siddhainapura	SQD	Kaveri	Regular
-215	Kollegala	KOL	Kaveri	Regular
-216	Utthamballi	UTM	Kaveri	Halt
-217	Teeramballi	TEER	Kaveri	Halt
-218	Jayapura	JUR	Kaveri	Regular
-219	Tadimalangi	TDM	Kaveri	Regular
-220	Talakadu Kaveri River	TKK	Kaveri	Terminal
-221	Yaraganahalli	YRM	Mysuru	Regular - SU
-222	Alanahalli	ALM	Mysuru	Regular - SU
-223	Nadanahalli	NDAM	Mysuru	Regular - SU
-224	Bhugatagahalli	BGM	Mysuru	Regular - SU
-225	Choranahalli	CHRM	Mysuru	Regular - SU
-226	Varuna		VR	Mysuru	Regular
-227	Dandikere	DDK	Mysuru	Halt
-228	Mosambaiyanahalli	MOSM	Mysuru	Regular
-229	Kiralu		KLU	Mysuru	Regular
-230	Kumbrahalli	KHI	Mysuru	Halt
-231	Someshwarapura	SMQ	Mysuru	Halt
-232	Kadakola	KDK	Mysuru	Regular (JN)
-233	Dhadadahalli	DDZ	Mysuru	Halt
-234	Goruru	GRR	Mysuru	Regular
-235	Shrirampura Road	SRRO	Mysuru	Regular - SU
-236	Lingambudhi Palya	LIP	Mysuru	Regular - SU
-237	Dattagalli	DTT	Mysuru	Regular - SU
-238	Bogadhi		BOG	Mysuru	Regular - SU
-239	Hootagalli	HOO	Mysuru	Regular - SU
-240	Belavadi Huyilalu Road	BHR	Bherya	Regular - SU
-241	Ilawala		ILW	Bherya	Regular
-242	Karakanahalli	KRKN	Bherya	Halt
-243	Yachegowdanahalli	YCHG	Bherya	Regular
-244	Sagarakatte	SGK	Bherya	Regular
-245	Lalandevanahalli	LLD	Bherya	Halt
-246	Narayanapura	NZP	Bherya	Halt
-247	Moodalakoppalu	MOO	Bherya	Regular
-248	Krishnarajanagara	KRN	Bherya	Regular
-249	Chandagalu (K)	CDK	Bherya	Halt
-250	Hampapura (K)	HMPK	Bherya	Regular
-251	Kaggalibore Kaval	KGGK	Bherya	Halt
-252	Chikkavaddaradoddi	CV	Bherya	Halt
-253	Kakanahalli	KKZ	Bherya	Regular
-254	Hosa Agrahara	HAS	Bherya	Regular
-255	Sagganahalli	SGH	Bherya	Halt
-256	Bherya		BHY	Bherya	Regular
-257	Somanahalli	SMO	Bherya	Halt
-258	Sankarahalli	SNK	Bherya	Halt
-259	Meluru		MER	Bherya	Halt
-260	Alalakuppe	ALL	Bherya	Regular
-261	Moodalabeedu	MOE	Bherya	Regualr
-262	Saligrama	SALI	Bherya	Regular
-263	Yaladahalli	YLH	Bherya	Halt
-264	Honnenahalli	HNHI	Bherya	Halt
-265	Gummanahalli	GML	Bherya	Regular
-266	Pashupathi	PSU	Bherya	Halt
-267	Hanasoge	HANA	Bherya	Terminal
+Sl.No  Station Name                             Code   Division                     Type            PF
+-----  ---------------------------------------  -----  ---------------------------  --------------  --
+1      Chunchanagiri                            CCH    Northern Division            Terminal        3
+2      Mudigere                                 MDG    Northern Division            Halt            2
+3      Belluru Grama                            BLG    Northern Division            Regular         3
+4      Belluru Cross                            BLC    Northern Division            Regular         3
+5      Nelligere                                NLL    Northern Division            Regular         2
+6      Abbigere                                 ABG    Northern Division            Regular         2
+7      Mylarapattana                            MYP    Northern Division            Halt            2
+8      Nagamangala                              NGM    Northern Division            Junction        3
+9      Neralekere                               NRK    Northern Division            Regular         2
+10     Karadahalli                              KRD    Northern Division            Regular         2
+11     Basaralu                                 BS     Northern Division            Junction        3
+12     Baby                                     BB     Northern Division            Regular         2
+13     Gudigenahalli                            GDG    Northern Division            Halt            2
+14     Bilideglu Road                           BLR    Northern Division            Regular         2
+15     Keragudu                                 KR     Northern Division            Regular         3
+16     Chikkabanasawadi                         CBN    Northern Division            Regular         2
+17     Chamalapura                              CHM    Northern Division            Regular         2
+18     Hanuganahalli                            HNG    Central Division             Halt            2
+19     Chikkamandya                             MYAC   Central Division             Regular-SU      2
+20     Mandya Central                           MYA    Central Division             Central JN      5
+21     Kallahalli (M)                           MYAK   Central Division             Regular-SU      2
+22     Induvalu                                 IND    Induvalu Division            Junction        4
+23     Yeliyuru                                 Y      Induvalu Division            Regular-SU      2
+24     Kalenahalli Mandya                       KLL    Induvalu Division            Regular-SU      2
+25     Tubinakere                               TU     Induvalu Division            Junction        3
+26     Gananguru                                GG     Induvalu Division            Regular         2
+27     K Shettyhalli                            KSS    Induvalu Division            Halt            2
+28     Baburayanakoppalu                        BBS    Induvalu Division            Regular         2
+29     Srirangapattana                          S      Southern Division            Junction        3
+30     Naguvanahalli                            NG     Southern Division            Regular         2
+31     Kalasthawadi                             KLS    Southern Division            Regular         2
+32     Naganahalli                              NGN    Southern Division            Regular         2
+33     Mysuru Exchange                          MYSE   Southern Division            Regular-SU      4
+34     Metagalli                                MET    Southern Division            Regular-SU      2
+35     Hebbalu                                  HBB    Southern Division            Regular-SU      3
+36     Hinkal                                   HNK    Southern Division            Junction        3
+37     Paduvarahalli                            PAD    Southern Division            Regular-SU      2
+38     Mysuru                                   MYS    Southern Division            Terminal        4
+39     Sathagalli                               MYSS   Southern Division            Junction        3
+40     Rammanahalli                             RMM    Southern Division            Regular-SU      2
+41     Hampapura                                HMP    Southern Division            Halt            2
+42     Hebbadi                                  HBX    Southern Division            Regular         2
+43     Mahadevapura                             MHD    Southern Division            Regular         3
+44     Mandyadakoppalu                          MYKL   Southern Division            Regular         2
+45     Arakere                                  ARA    Induvalu Division            Junction        3
+46     Thadagawadi                              TGD    Induvalu Division            Regular         2
+47     Kodiyala                                 KOD    Induvalu Division            Regular         2
+48     Kothathi                                 KTT    Induvalu Division            Junction        3
+49     Kyatumgere                               KYT    Central Division             Regular-SU      2
+50     Boodanuru                                BOD    Central Division             Regular         2
+
+Sl.No  Station Name                          Code   Division             Type          PF
+-----  ------------------------------------  -----  -------------------  ------------  --
+51     Hanakere                              HAN    Central Division     Regular       3
+52     Gejjalagere                           GJJ    Central Division     Regular       2
+53     Goravanahalli                         GOR    Central Division     Halt          2
+54     Madduru                               MAD    Eastern Division     Junction      3
+55     Rudrakshipura                         RDS    Eastern Division     Regular       2
+56     Nidaghatta                            NDX    Eastern Division     Regular       2
+57     Belakere                              BLE    Eastern Division     Halt          2
+58     Shettyhalli                           SSH    Eastern Division     Regular       2
+59     Maluru                                MLR    Eastern Division     Halt          2
+60     Chennapattana                         CPT    Eastern Division     Terminal      3
+61     Hemmanahalli                          HMM    Eastern Division     Regular       2
+62     Athaguru                              ATG    Eastern Division     Regular       2
+63     Niluvagilu                            NIL    Eastern Division     Regular       2
+64     Kesthuru                              KES    Eastern Division     Regular       3
+65     Kelaghatta                            KLG    Eastern Division     Halt          2
+66     Koppa                                 KP     Eastern Division     Regular       3
+67     Abalawadi                             AB     Eastern Division     Regular       2
+68     Hosagavi                              HSG    Eastern Division     Regular       3
+69     Kowdle                                KW     Northeast Division   Regular       3
+70     Yadavanahalli                         YDW    Northeast Division   Halt          2
+71     Yadawani                              YXW    Northeast Division   Regular       2
+72     Kodawatthi                            KOW    Northeast Division   Halt          2
+73     Kamalapura                            KML    Northeast Division   Halt          2
+74     Huliyurudurga                         HYD    Northeast Division   Regular       3
+75     Hasige Hobli                          HSH    Northeast Division   Regular       2
+76     Hosahalli Kunigal                     HOS    Northeast Division   Halt          2
+77     Doddamavatthuru                       DDM    Northeast Division   Regular       3
+78     Kempanahalli                          KMP    Northeast Division   Halt          2
+79     Santhemavatthuru                      SMT    Northeast Division   Regular       2
+80     Tarikere                              TRI    Northeast Division   Regular       2
+81     Yachaghatta                           YCH    Northeast Division   Halt          2
+82     Hanumapura                            HNP    Northeast Division   Halt          2
+83     Kunigal                               KUN    Northeast Division   Terminal      3
+84     Chandagalu                            CND    Induvalu Division    Regular       2
+85     Gandalu                               GD     Induvalu Division    Halt          2
+86     Shivalli                              SH     Induvalu Division    Regular       2
+87     Devarayapattana                       DEV    Induvalu Division    Halt          2
+88     Dudda                                 DD     Induvalu Division    Junction      3
+89     Soudenahalli                          SOD    Induvalu Division    Halt          2
+90     Muddaganduru                          MUD    Induvalu Division    Regular       2
+91     Hodaghatta                            HDG    Induvalu Division    Regular       2
+92     Thirumalapura                         TIR    Induvalu Division    Halt          2
+93     Hatna                                 HT     North Central Division  Regular    2
+94     Shambhoonahalli                       SHM    North Central Division  Halt       2
+95     Jakkanahalli                          JKK    North Central Division  Junction   3
+96     Melukote                              MLK    North Central Division  Regular    3
+97     Singapura                             SG     North Western Division  Halt       2
+98     Kallahalli K R Pete                   PKLL   North Western Division  Halt       2
+99     Krishnarajapete                       KRP    North Western Division  Junction   3
+100    Hirekalale                            HIR    North Western Division  Halt       2
+
+Sl.No  Station Name                              Code   Division                      Type          PF
+-----  ----------------------------------------  -----  ----------------------------  ------------  --
+101    Chikkahalli                               CHK    North Western Division        Regular       2
+102    Doranahalli                               DOR    North Western Division        Halt          2
+103    Kikkeri                                   KKI    North Western Division        Terminal      2
+104    Yarahalli                                 YRH    Induvalu Division             Halt          2
+105    Avverahalli                               AVV    Induvalu Division             Regular       2
+106    Marachakanahalli                          MCH    Induvalu Division             Regular       2
+107    Hulikere                                  HUL    Induvalu Division             Regular       3
+108    Kalenahalli (P) Kanaganamaradi Road       KKR    North Central Division        Regular       2
+109    Sunkathonnuru                             SKT    North Central Division        Regular       3
+110    Atthiganahalli                            ATT    North Central Division        Halt          2
+111    Mahadeshwarapura                          MHX    North Central Division        Halt          2
+112    Neelanahalli                              NEE    North Central Division        Regular       2
+113    Ballale - Seeranahalli                    BSE    North Central Division        Regular       2
+114    M Shettyhalli                             MSH    North Central Division        Halt          2
+115    Amruthi                                   A      North Central Division        Regular       2
+116    Nyamanahalli                              NY     North Central Division        Halt          2
+117    Byadarahalli                              BYA    Induvalu Division             Regular       2
+118    Chikkade                                  CK     Induvalu Division             Regular       2
+119    Pandavapura                               PDW    Induvalu Division             Regular       3
+120    Vaddarahalli Pandavapura                  VDP    Induvalu Division             Halt          2
+121    Chinakuruli                               CN     North West Central Division   Regular       2
+122    Kannaganahalli                            KNZ    North West Central Division   Halt          2
+123    Hadhanuru                                 HDZ    North West Central Division   Regular       2
+124    Murukanahalli                             MRU    North West Central Division   Halt          2
+125    Ranganathittu Station                     R      South Western Division        Regular       2
+126    Ukkada Road                               UKR    South Western Division        Halt          2
+127    Seethapura                                SET    South Western Division        Regular       2
+128    Krishnarajasagara                         KRS    South Western Division        Junction      3
+129    Katteri                                   KTR    South Western Division        Halt          2
+130    Bannamgadi                                BNG    South Western Division        Halt          2
+131    Ganjigeri                                 GNJ    South Western Division        Regular       2
+132    Sankanahalli                              SKL    North West Central Division   Halt          2
+133    Hosaholalu                                HHL    North West Central Division   Regular       2
+134    K Kommenahalli                            KKM    North West Central Division   Regular       2
+135    Hariharapura                              HHP    North West Central Division   Halt          2
+136    Akkihebbalu                               AKH    North West Central Division   Terminal      2
+137    Kommenahalli                              KMH    North Western Division        Halt          2
+138    Maragonahalli                             MRG    North Western Division        Regular       2
+139    Sarangi                                   SARG   North Western Division        Regular       2
+140    Billenahalli                              BILL   North Western Division        Halt          2
+141    Nayakanahalli                             NAY    North Western Division        Regular       2
+142    Santhebachahalli                          SBH    North Western Division        Regular       3
+143    Vaddarahalli Santhebachahalli             VDS    North Western Division        Halt          2
+144    Honnavara                                 HNV    North Western Division        Regular       2
+145    Bhuvanahalli                              BZV    North Western Division        Halt          2
+146    Bindiganavile                             BDN    North Western Division        Regular       3
+147    Pura Nagamangala                          PURA   North Western Division        Regular       2
+148    Kodi Hosuru                               KODH   North Western Division        Halt          2
+149    Naragallu                                 NRG    North Western Division        Regular       2
+150    Shivanahalli                              SHV    North Western Division        Halt          2
+
+Sl.No  Station Name                           Code   Division                  Type          PF
+-----  -------------------------------------  -----  ------------------------  ------------  --
+151    Thuppadamadu                           TP     North Western Division    Regular       2
+152    Bettada Mallenahalli                   BTM    North Western Division    Halt          2
+153    Balamuri                               BAL    South Western Division    Regular       2
+154    Belagola                               BLGL   South Western Division    Terminal      3
+155    Belavattha                             BLV    South Western Division    Regular-SU    2
+156    Shyadanahalli                          SY     South Western Division    Regular-SU    2
+157    Kesare                                 KESM   South Western Division    Regular-SU    2
+158    Devanuru                               DEVM   Southern Division         Regular-SU    2
+159    Veerangere                             VEEM   Southern Division         Regular-SU    2
+160    Aravattigekkoppalu                     AVK    South Central Division    Halt          2
+161    Hunasanahalli                          HUN    South Central Division    Regular       2
+162    Yachenahalli Road                      YCR    South Central Division    Regular       2
+163    Thuruganuru                            TUR    South Central Division    Regular       2
+164    Yadahalli                              YDZ    South Central Division    Halt          2
+165    Bannuru                                BNU    South Central Division    Regular       3
+166    Rangasamudra                           RGS    South Central Division    Regular       2
+167    Senapathihalli                         SPH    South Central Division    Halt          2
+168    Somanathapura                          SOM    South Central Division    Regular       3
+169    Sosali                                 SOSL   South Central Division    Regular       2
+170    Gargeshwari                            GGR    South Central Division    Regular       2
+171    Tirumakudalu Narsipura                 TNP    South Central Division    Regular       3
+172    Chowhalli Neelasoge                    CNI    South Central Division    Halt          2
+173    Hosapura                               HPR    South Central Division    Regular       2
+174    Madapura                               MRP    South Central Division    Halt          2
+175    Chandahalli                            CDH    South Central Division    Halt          2
+176    Vadeyandahalli                         VYH    South Central Division    Regular       2
+177    Talakadu Grama                         TLG    South Central Division    Regular       3
+178    Talakadu Temple                        TLT    South Central Division    Terminal      2
+179    Gutthalu                               GTT    Central Division          Regular-SU    2
+180    Bhootanahosuru                         BOTH   Central Division          Regular       2
+181    Madarahalli                            MDL    Central Division          Halt          2
+182    Doddarasinakere                        DDR    Central Division          Regular       2
+183    K M Doddi - Bharathi Nagar             KMB    Central Division          Regular       3
+184    Manigere                               MNI    Central Division          Halt          2
+185    Thalagavadi                            TLW    Central Division          Regular       2
+186    Malavalli                              MLL    South Eastern Division    Junction      3
+187    Nidaghatta Malavalli                   NDM    South Eastern Division    Halt          2
+188    Gowdagere                              GDW    South Eastern Division    Regular       2
+189    Megalapura                             MGL    South Eastern Division    Regular       2
+190    Basavanapura                           BSV    South Eastern Division    Halt          2
+191    Banasamudra                            BNS    South Eastern Division    Regular       2
+192    Thoraikadanahalli                      TRK    South Eastern Division    Regular       2
+193    Chillapura                             CZL    South Eastern Division    Halt          2
+194    Halaguru                               HLG    South Eastern Division    Terminal      2
+195    Devalingapura                          DVP    South Eastern Division    Halt          2
+196    Machanahalli                           MCN    South Eastern Division    Halt          2
+197    Shivanasamudra                         SM     South Eastern Division    Junction      3
+198    Satthegala Road                        SRX    South Eastern Division    Halt          2
+199    Kaveri Terminal                        KVR    South Eastern Division    Terminal      3
+200    Belakavadi                             BLK    South Eastern Division    Regular       2
+201    Nanjarayanapura                        NRP    South Eastern Division    Halt          2
+202    Saraguru Malavalli                     SRM    South Eastern Division    Regular       2
+203    Maliyuru                               MLY    South Eastern Division    Regular       2
+204    Kalkuni                                KLK    South Eastern Division    Regular       2
+205    Kirugavalu                             KIR    Central Division          Regular       3
+206    Chikkamulugudu                         CMM    Central Division          Regular-SU    2
+207    Pura Mandya                            PURM   Central Division          Regular-SU    2
+208    Mangala                                MNG    Central Division          Regular-SU    2
+209    Santhe Kasalagere                      SKS    Central Division          Regular-SU    2
+210    Satthegala Grama                       SRZ    South Eastern Division    Halt          2
+211    Uganiya Road                           UGN    South Eastern Division    Halt          2
+212    Dhanagere                              DHN    South Eastern Division    Regular       2
+213    Saraguru Kollegala                     SRQ    South Eastern Division    Halt          2
+214    Siddhainapura                          SQD    South Eastern Division    Regular       2
+215    Kollegala                              KOL    South Eastern Division    Regular       3
+216    Utthamballi                            UTM    South Eastern Division    Halt          2
+217    Teeramballi                            TEER   South Eastern Division    Halt          2
+218    Jayapura                               JUR    South Eastern Division    Regular       2
+219    Tadimalangi                            TDM    South Eastern Division    Regular       2
+220    Talakadu Kaveri River                  TKK    South Eastern Division    Terminal      2
+221    Yaraganahalli                          YRM    Southern Division         Regular-SU    2
+222    Alanahalli                             ALM    Southern Division         Regular-SU    2
+223    Nadanahalli                            NDAM   Southern Division         Regular-SU    2
+224    Bhugatagahalli                         BGM    Southern Division         Regular-SU    2
+225    Choranahalli                           CHRM   Southern Division         Regular-SU    2
+226    Varuna                                 VR     Southern Division         Regular       3
+227    Dandikere                              DDK    Southern Division         Halt          2
+228    Mosambaiyanahalli                      MOSM   Southern Division         Regular       2
+229    Kiralu                                 KLU    Southern Division         Regular       2
+230    Kumbrahalli                            KHI    Southern Division         Halt          2
+231    Someshwarapura                         SMQ    Southern Division         Halt          2
+232    Kadakola                               KDK    Southern Division         Regular (JN)  3
+233    Dhadadahalli                           DDZ    Southern Division         Halt          2
+234    Goruru                                 GRR    Southern Division         Regular       2
+235    Shrirampura Road                       SRRO   Southern Division         Regular-SU    2
+236    Lingambudhi Palya                      LIP    Southern Division         Regular-SU    2
+237    Dattagalli                             DTT    Southern Division         Regular-SU    2
+238    Bogadhi                                BOG    Southern Division         Regular-SU    3
+239    Hootagalli                             HOO    Southern Division         Regular-SU    2
+240    Belavadi Huyilalu Road                 BHR    Southern Division         Regular-SU    2
+241    Ilawala                                ILW    Southern Division         Regular       3
+242    Karakanahalli                          KRKN   Southern Division         Halt          2
+243    Yachegowdanahalli                      YCHG   Southern Division         Regular       2
+244    Sagarakatte                            SGK    Western Division          Regular       2
+245    Lalandevanahalli                       LLD    Western Division          Halt          2
+246    Narayanapura                           NZP    Western Division          Halt          2
+247    Moodalakoppalu                         MOO    Western Division          Regular       2
+248    Krishnarajanagara                      KRN    Western Division          Regular       3
+249    Chandagalu K R Nagara                  CDK    Western Division          Halt          2
+250    Hampapura K R Nagara                   HMPK   Western Division          Regular       2
+
+Sl.No  Station Name                           Code   Division                      Type        PF
+-----  -------------------------------------  -----  ----------------------------  ----------  --
+251    Kaggalibore Kaval                      KGGK   Western Division              Halt        2
+252    Chikkavaddaradoddi                     CV     Western Division              Halt        2
+253    Kakanahalli                            KKZ    Western Division              Regular     2
+254    Hosa Agrahara                          HAS    Western Division              Regular     2
+255    Sagganahalli                           SGH    Western Division              Halt        2
+256    Bherya                                 BHY    Western Division              Regular     3
+257    Somanahalli                            SMO    Western Division              Halt        2
+258    Sankarahalli                           SNK    Western Division              Halt        2
+259    Meluru                                 MER    Western Division              Halt        2
+260    Alalakuppe                             ALL    Western Division              Regular     2
+261    Moodalabeedu                           MOE    Western Division              Regular     2
+262    Saligrama                              SALI   Western Division              Regular     3
+263    Yaladahalli                            YLH    Western Division              Halt        2
+264    Honnenahalli                           HNHI   Western Division              Halt        2
+265    Gummanahalli                           GML    Western Division              Regular     2
+266    Pashupathi                             PSU    Western Division              Halt        2
+267    Hanasoge                               HANA   Western Division              Terminal    2
+268    Jail Colony Mandya                     JAIL   Central Division              SU          2
+269    Karasavadi                             KVD    Central Division              SU          2
+270    Hosahalli Mandya                       HOSM   Central Division              SU          2
+271    Swarnasandra Mandya                    SWSM   Central Division              SU          2
+272    Ummadahalli Gate Mandya                UDGM   Central Division              SU          2
+273    Hyderahalli Gate Mandya                HDGM   Central Division              SU          2
+274    Sathanuru Mandya                       STNM   Central Division              SU          2
+275    Hulivana Road Mandya                   HLRM   Northern Division             SU          2
+276    Konanahalli Mandya                     KONM   Induvalu Division             SU          2
+277    Chandagiridoddi Mandya                 CGDM   Induvalu Division             SU          2
+278    Biliguli Mandya                        BLLM   Induvalu Division             SU          2
+279    V C Farm Mandya                        VCFM   Induvalu Division             SU          2
+280    Hebbakavadi Mandya                     HBBM   Central Division              SU          2
+281    Kabbanahalli Mandya                    KBBM   Central Division              SU          2
+282    Makanakoppalu                          MK     North West Central Division   Halt        2
+283    Machaholalu                            MCL    North West Central Division   Regular     2
+284    Singanahalli                           SIG    North West Central Division   Regular     2
+285    Shambruvalli                           SML    North West Central Division   Halt        2

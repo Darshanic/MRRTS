@@ -35,7 +35,7 @@ export function initArrivalsDeparturesPage() {
   document.getElementById('bannerTitle').textContent = `${station.code} · ${station.name}`;
   const isJunction = ['MYA', 'IND', 'MYS', 'SBC', 'HASS', 'TPT'].includes(station.code);
   const platformCount = isJunction ? 6 : 2;
-  document.getElementById('bannerMeta').textContent = `${station.zone} | Division: Mysuru | Platforms: ${platformCount}`;
+  document.getElementById('bannerMeta').textContent = `Division: ${station.division} | Platforms: ${station.platforms}`;
 
   // breadcrumbs setup
   const stnBreadcrumb = document.getElementById('breadcrumbStation');
@@ -535,7 +535,8 @@ export function initArrivalsDeparturesPage() {
       <a class="tool-card text-start py-2" href="arrivals-departures.html?station=${station.code}&mode=departures">Live Station Departures Board</a>
       <a class="tool-card text-start py-2" href="passing-trains.html?station=${station.code}">Station Passing Trains Board</a>
       <a class="tool-card text-start py-2" href="originating-trains.html?station=${station.code}">Station Originating Trains Board</a>
-      <a class="tool-card text-start py-2" href="timetable.html?train=${dataset[0]?.trainNo || '12006'}">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="timetable.html?train=${dataset[0]?.trainNo || '12006'}" style="display:none;">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="station-details.html?station=${station.code}">Station Info</a>
       <a class="tool-card text-start py-2" href="coach-composition.html?train=${dataset[0]?.trainNo || '12006'}">Coach Composition</a>
     `;
   }

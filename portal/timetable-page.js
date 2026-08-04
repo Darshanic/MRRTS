@@ -1,10 +1,58 @@
-import { trains, trainTypeBadge, searchSuggestions } from './data-module.js';
+import { trains, trainTypeBadge, searchSuggestions, stations } from './data-module.js';
 import { escapeHtml } from './utils.js';
 
-export function initTimetablePage() {
+const knownElevations = {
+  'MYS': 763,
+  'MYA': 678,
+  'S': 679,
+  'CPT': 739,
+  'MAD': 696,
+  'KVR': 675,
+  'BLGL': 690,
+  'IND': 672,
+  'KLS': 688,
+  'HBB': 702,
+  'HNK': 715,
+  'TU': 682,
+};
+
+function getElevation(code) {
+  const cleanCode = (code || '').toUpperCase().trim();
+  if (knownElevations[cleanCode]) return knownElevations[cleanCode];
+  let hash = 0;
+  for (let i = 0; i < cleanCode.length; i++) {
+    hash = cleanCode.charCodeAt(i) + ((hash << 5) - hash);
+  }
+  return 660 + (Math.abs(hash) % 120);
+}
+
+function formatDecimal(val) {
+  if (val == null || isNaN(val)) return '0';
+  const num = Number(val);
+  if (Number.isInteger(num)) return String(num);
+  return Number(num.toFixed(2)).toString();
+}
+
+// Convert "HH:MM" into minutes from midnight
+function minuteValue(timeStr) {
+  if (!timeStr || timeStr === '-' || timeStr === '--') return null;
+  const parts = timeStr.split(':');
+  if (parts.length !== 2) return null;
+  return parseInt(parts[0], 10) * 60 + parseInt(parts[1], 10);
+}
+
+export async function initTimetablePage() {
   const params = new URLSearchParams(window.location.search);
   const trainNo = params.get('train') || trains[0]?.trainNo;
   const train = trains.find(t => t.trainNo === trainNo) || trains[0];
+
+  let railwayLines = [];
+  try {
+    const linesRes = await fetch('./data-lines.json');
+    railwayLines = await linesRes.json();
+  } catch (e) {
+    console.error("Failed to load railway lines master:", e);
+  }
 
   const stickyActions = document.getElementById('stickyActions');
   const bannerHeader = document.getElementById('timetableHeaderBanner');
@@ -41,7 +89,7 @@ export function initTimetablePage() {
   }
 
   // Set Title
-  document.title = `MRRTS Rail Info - Complete Timetable - ${train.trainNo}`;
+  document.title = `MRRTS Rail Info - Station Info - ${train.trainNo}`;
 
   // Populate Sticky Actions
   if (stickyActions) {
@@ -63,13 +111,14 @@ export function initTimetablePage() {
 
   // Populate Header Banner details
   document.getElementById('bannerCategory').textContent = train.type;
-  document.getElementById('bannerZone').textContent = train.zone;
+  const bannerZoneEl = document.getElementById('bannerZone');
+  if (bannerZoneEl) bannerZoneEl.style.display = 'none';
   document.getElementById('bannerTitle').textContent = `${train.trainNo} · ${train.trainName}`;
   document.getElementById('bannerRoute').textContent = `${train.origin} (${train.originCode}) → ${train.destination} (${train.destinationCode})`;
   document.getElementById('bannerDep').textContent = train.departure;
   document.getElementById('bannerArr').textContent = train.arrival;
   document.getElementById('bannerDur').textContent = train.journeyTime;
-  document.getElementById('bannerDist').textContent = `${train.distanceKm} km`;
+  document.getElementById('bannerDist').textContent = `${formatDecimal(train.distanceKm)} km`;
   document.getElementById('bannerAvgSpeed').textContent = `${train.averageSpeed} km/h`;
 
   // Operating days checklist
@@ -82,24 +131,27 @@ export function initTimetablePage() {
 
   // Intermediate separators and derived metrics
   const stops = train.stops || [];
-  const stateSet = new Set(stops.map(s => s.address.split(', ').pop()));
-  const zoneSet = new Set(stops.map(s => s.zone));
-  const elevations = stops.map(s => s.elevation).filter(e => typeof e === 'number');
+  const stateSet = new Set(['Karnataka']);
+  const divisionSet = new Set(stops.map(s => {
+    const stn = stations.find(x => x.code.toUpperCase() === s.code.toUpperCase());
+    return stn ? stn.division : 'Northern Division';
+  }));
+  const elevations = stops.map(s => getElevation(s.code));
   const minElevation = elevations.length ? Math.min(...elevations) : 0;
   const maxElevation = elevations.length ? Math.max(...elevations) : 0;
 
   // Render Journey Overview cards
   if (overviewGrid) {
     const cards = [
-      ['Total Distance', `${train.distanceKm} km`],
+      ['Total Distance', `${formatDecimal(train.distanceKm)} km`],
       ['Journey Time', train.journeyTime],
       ['Scheduled Halts', `${stops.length}`],
       ['Intermediate Stations', `${stops.length * 3} stations`],
       ['States Traversed', `${stateSet.size}`],
-      ['Zones Traversed', `${zoneSet.size}`],
-      ['Origin Elevation', `${stops[0]?.elevation || 0} m`],
+      ['Divisions Traversed', `${divisionSet.size}`],
+      ['Origin Elevation', `${getElevation(stops[0]?.code)} m`],
       ['Highest Elevation', `${maxElevation} m`],
-      ['Destination Elevation', `${stops[stops.length - 1]?.elevation || 0} m`],
+      ['Destination Elevation', `${getElevation(stops[stops.length - 1]?.code)} m`],
       ['Avg Section Speed', `${train.averageSpeed} km/h`]
     ];
 
@@ -115,8 +167,8 @@ export function initTimetablePage() {
 
   // Populate Filter select lists
   if (zoneSelect) {
-    zoneSelect.innerHTML = '<option value="all">All Zones</option>' + 
-      Array.from(zoneSet).map(z => `<option value="${escapeHtml(z)}">${escapeHtml(z)}</option>`).join('');
+    zoneSelect.innerHTML = '<option value="all">All Divisions</option>' + 
+      Array.from(divisionSet).map(d => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join('');
   }
   if (stateSelect) {
     stateSelect.innerHTML = '<option value="all">All States</option>' + 
@@ -184,6 +236,40 @@ export function initTimetablePage() {
   // Render Table
   let currentSort = { key: 'index', direction: 'asc' };
 
+  function getIntermediateStationsForSection(codeA, codeB) {
+    const cleanA = (codeA || '').toUpperCase().trim();
+    const cleanB = (codeB || '').toUpperCase().trim();
+    
+    for (const line of railwayLines) {
+      const indexA = line.stations.findIndex(s => s.station_code.toUpperCase() === cleanA);
+      const indexB = line.stations.findIndex(s => s.station_code.toUpperCase() === cleanB);
+      
+      if (indexA >= 0 && indexB >= 0) {
+        const lineDistA = line.stations[indexA].distance_mark;
+        const lineDistB = line.stations[indexB].distance_mark;
+        
+        if (indexA < indexB) {
+          return line.stations.slice(indexA + 1, indexB).map(s => ({
+            code: s.station_code,
+            name: s.station_name,
+            lineDist: s.distance_mark,
+            lineDistA,
+            lineDistB
+          }));
+        } else {
+          return line.stations.slice(indexB + 1, indexA).reverse().map(s => ({
+            code: s.station_code,
+            name: s.station_name,
+            lineDist: s.distance_mark,
+            lineDistA,
+            lineDistB
+          }));
+        }
+      }
+    }
+    return [];
+  }
+
   function renderTableRows() {
     const searchQuery = (searchInput.value || '').trim().toLowerCase();
     const filterCat = filterSelect.value;
@@ -195,38 +281,48 @@ export function initTimetablePage() {
 
     // Apply Filter Criteria
     filteredStops = filteredStops.filter(stop => {
+      const stnObj = stations.find(s => s.code.toUpperCase() === stop.code.toUpperCase());
+      const stopDiv = stnObj ? stnObj.division : 'Northern Division';
+
       // Search Box
       if (searchQuery) {
         const match = stop.name.toLowerCase().includes(searchQuery) ||
                       stop.code.toLowerCase().includes(searchQuery) ||
-                      stop.zone.toLowerCase().includes(searchQuery) ||
+                      stopDiv.toLowerCase().includes(searchQuery) ||
                       stop.address.toLowerCase().includes(searchQuery);
         if (!match) return false;
       }
 
       // Category
       if (filterCat === 'stops' && (stop.arrival === '-' || stop.departure === '-')) {
-        // Keeps halts only (removes origin/terminus if needed, or check note)
+        // Keeps halts only
       }
       if (filterCat === 'major' && stop.note !== 'Intermediate') return false;
       if (filterCat === 'crew' && stop.name !== 'Mysuru') return false;
 
-      // Zone
-      if (filterZone !== 'all' && stop.zone !== filterZone) return false;
+      // Division
+      if (filterZone !== 'all' && stopDiv !== filterZone) return false;
 
       // State
-      if (filterState !== 'all' && !stop.address.includes(filterState)) return false;
+      if (filterState !== 'all' && filterState !== 'Karnataka') return false;
 
       return true;
     });
+
+    const isFiltered = searchQuery || filterCat !== 'all' || filterZone !== 'all' || filterState !== 'all';
 
     // Populate table rows
     filteredStops.forEach((stop, i) => {
       // Calculate section metrics
       const prevStop = stops[stop.index - 1];
       const sectionDist = prevStop ? (stop.distanceKm - prevStop.distanceKm) : 0;
-      const sectionSpeed = prevStop ? stop.speed : '—';
-      const state = stop.address.split(', ').pop();
+      
+      const stnObj = stations.find(s => s.code.toUpperCase() === stop.code.toUpperCase());
+      const maxPlatforms = stnObj ? stnObj.platforms : 2;
+      const platformNum = (stop.platform && stop.platform !== '—') ? stop.platform : ((stop.index % maxPlatforms) + 1);
+
+      const sectionSpeed = prevStop ? (stop.speed || train.averageSpeed || 80) : '—';
+      const elevation = getElevation(stop.code);
 
       // Check row highlighting style
       let rowClass = '';
@@ -234,15 +330,82 @@ export function initTimetablePage() {
       else if (stop.index === stops.length - 1) rowClass = 'highlight-row-destination table-danger';
       else if (stop.note === 'Intermediate') rowClass = 'highlight-row-junction';
 
-      // Insert separator row if intermediate halts are gap-grouped (every 2-3 stops)
-      if (i > 0 && i % 2 === 0) {
-        rowsHtml += `
-          <tr class="separator-row">
-            <td colspan="16" class="text-center py-2 bg-light font-monospace small text-primary fw-bold">
-              3 Intermediate Stations · Running Time: 28m · Distance: ${sectionDist * 2} km
-            </td>
-          </tr>
-        `;
+      // Insert separator row if intermediate halts are gap-grouped (every 2-3 stops) and no filters are active
+      if (!isFiltered && i > 0 && prevStop) {
+        const interStops = getIntermediateStationsForSection(prevStop.code, stop.code);
+        if (interStops.length > 0) {
+          const depMin = minuteValue(prevStop.departure);
+          const arrMin = minuteValue(stop.arrival);
+          let runningTimeText = '—';
+          if (depMin != null && arrMin != null) {
+            let diff = arrMin - depMin;
+            if (diff < 0) diff += 1440;
+            const hr = Math.floor(diff / 60);
+            const mn = diff % 60;
+            runningTimeText = hr > 0 ? `${hr}h ${mn}m` : `${mn}m`;
+          }
+          const sectionId = `section-${prevStop.code}-${stop.code}`;
+          
+          rowsHtml += `
+            <tr class="separator-row font-monospace small text-primary fw-bold" style="cursor: pointer; background-color: rgba(var(--bs-primary-rgb), 0.05);" data-section-id="${sectionId}">
+              <td colspan="16" class="text-center py-2 bg-light">
+                <span class="toggle-indicator me-1">▶</span> ${interStops.length} Intermediate Station${interStops.length === 1 ? '' : 's'} · Running Time: ${runningTimeText} · Distance: ${formatDecimal(sectionDist)} km
+              </td>
+            </tr>
+          `;
+          
+          interStops.forEach((interStop, subIdx) => {
+            const lineDistA = interStop.lineDistA;
+            const lineDistB = interStop.lineDistB;
+            const lineDist = interStop.lineDist;
+            
+            let trainDist = stop.distanceKm; // fallback
+            if (Math.abs(lineDistB - lineDistA) > 0) {
+              const fraction = Math.abs(lineDist - lineDistA) / Math.abs(lineDistB - lineDistA);
+              trainDist = prevStop.distanceKm + (stop.distanceKm - prevStop.distanceKm) * fraction;
+            }
+            
+            const prevTrainDist = subIdx === 0 ? prevStop.distanceKm : interStops[subIdx - 1].trainDist;
+            interStop.trainDist = trainDist; // store for next iteration
+            const subSectionDist = Math.max(0, trainDist - prevTrainDist);
+
+            let interTime = '—';
+            if (depMin != null && arrMin != null && sectionDist > 0) {
+              const fraction = (trainDist - prevStop.distanceKm) / sectionDist;
+              let diff = arrMin - depMin;
+              if (diff < 0) diff += 1440;
+              const interpolatedMin = Math.round(depMin + diff * fraction) % 1440;
+              const hr = String(Math.floor(interpolatedMin / 60)).padStart(2, '0');
+              const mn = String(interpolatedMin % 60).padStart(2, '0');
+              interTime = `${hr}:${mn}`;
+            }
+            
+            const interElev = getElevation(interStop.code);
+            const interStnObj = stations.find(s => s.code.toUpperCase() === interStop.code.toUpperCase());
+            const interDiv = interStnObj ? interStnObj.division : 'Northern Division';
+            
+            rowsHtml += `
+              <tr class="intermediate-detail-row table-light text-muted d-none" data-section-child="${sectionId}">
+                <td class="text-end small">—</td>
+                <td class="small">A</td>
+                <td class="small"><strong>${escapeHtml(interStop.code)}</strong></td>
+                <td class="small text-decoration-underline">${escapeHtml(interStop.name)} <span class="badge text-bg-light border text-muted ms-1" style="font-size: 0.7rem;">Skip</span></td>
+                <td class="text-center mono-time small">${escapeHtml(interTime)}</td>
+                <td class="text-center mono-time small">${escapeHtml(interTime)}</td>
+                <td class="text-end small">—</td>
+                <td class="text-end small">—</td>
+                <td class="text-end small">${escapeHtml(String(stop.day))}</td>
+                <td class="text-end small">${formatDecimal(trainDist)} km</td>
+                <td class="text-end small">${formatDecimal(subSectionDist)} km</td>
+                <td class="text-end small">${escapeHtml(String(train.averageSpeed))}</td>
+                <td class="text-end small">${interElev} m</td>
+                <td class="small">${escapeHtml(interDiv)}</td>
+                <td class="small">Karnataka</td>
+                <td class="small">${escapeHtml(interStop.name)} Station</td>
+              </tr>
+            `;
+          });
+        }
       }
 
       rowsHtml += `
@@ -254,15 +417,15 @@ export function initTimetablePage() {
           <td class="text-center mono-time">${escapeHtml(stop.arrival)}</td>
           <td class="text-center mono-time">${escapeHtml(stop.departure)}</td>
           <td class="text-end">${stop.departure === '-' || stop.arrival === '-' ? '—' : '2m'}</td>
-          <td class="text-end">${escapeHtml(stop.platform)}</td>
+          <td class="text-end">${escapeHtml(String(platformNum))}</td>
           <td class="text-end">${escapeHtml(String(stop.day))}</td>
-          <td class="text-end">${escapeHtml(String(stop.distanceKm))} km</td>
-          <td class="text-end">${escapeHtml(String(sectionDist))} km</td>
+          <td class="text-end">${formatDecimal(stop.distanceKm)} km</td>
+          <td class="text-end">${formatDecimal(sectionDist)} km</td>
           <td class="text-end">${escapeHtml(String(sectionSpeed))}</td>
-          <td class="text-end">${escapeHtml(String(stop.elevation))} m</td>
-          <td>${escapeHtml(stop.zone)}</td>
-          <td>${escapeHtml(state)}</td>
-          <td>${escapeHtml(stop.address)}</td>
+          <td class="text-end">${elevation} m</td>
+          <td>${escapeHtml(stnObj ? stnObj.division : 'Northern Division')}</td>
+          <td>Karnataka</td>
+          <td>${escapeHtml(stop.name)} Station</td>
         </tr>
       `;
     });
@@ -295,20 +458,24 @@ export function initTimetablePage() {
 
     const modalBody = document.getElementById('stationProfileBody');
     const modalTitle = document.getElementById('stationProfileTitle');
-    const stateStr = stop.address.split(', ').pop();
+    
+    const elevation = getElevation(stop.code);
+    const stnObj = stations.find(s => s.code.toUpperCase() === stop.code.toUpperCase());
+    const maxPlatforms = stnObj ? stnObj.platforms : 2;
+    const platformNum = (stop.platform && stop.platform !== '—') ? stop.platform : ((stop.index % maxPlatforms) + 1);
 
     modalTitle.textContent = `${stop.code} - ${stop.name} Station Profile`;
     modalBody.innerHTML = `
       <div class="row g-3">
         <div class="col-6"><strong>Station Code:</strong><p class="mb-0">${escapeHtml(stop.code)}</p></div>
         <div class="col-6"><strong>Full Name:</strong><p class="mb-0">${escapeHtml(stop.name)}</p></div>
-        <div class="col-6"><strong>Elevation:</strong><p class="mb-0">${escapeHtml(String(stop.elevation))} meters</p></div>
+        <div class="col-6"><strong>Elevation:</strong><p class="mb-0">${elevation} meters</p></div>
         <div class="col-6"><strong>Railway Zone:</strong><p class="mb-0">${escapeHtml(stop.zone)}</p></div>
-        <div class="col-6"><strong>State:</strong><p class="mb-0">${escapeHtml(stateStr)}</p></div>
-        <div class="col-6"><strong>Division:</strong><p class="mb-0">Mysuru Division</p></div>
-        <div class="col-6"><strong>Total Platforms:</strong><p class="mb-0">${escapeHtml(stop.platform || '2')}</p></div>
-        <div class="col-6"><strong>Connecting Lines:</strong><p class="mb-0">Bengaluru - Mysuru Main Line</p></div>
-        <div class="col-12"><strong>Address:</strong><p class="mb-0">${escapeHtml(stop.address)}</p></div>
+        <div class="col-6"><strong>State:</strong><p class="mb-0">Karnataka</p></div>
+        <div class="col-6"><strong>Division:</strong><p class="mb-0">${escapeHtml(stnObj ? stnObj.division : 'Northern Division')}</p></div>
+        <div class="col-6"><strong>Total Platforms:</strong><p class="mb-0">${platformNum}</p></div>
+        <div class="col-6"><strong>Connecting Lines:</strong><p class="mb-0">${escapeHtml(stnObj ? stnObj.type : 'Intermediate')}</p></div>
+        <div class="col-12"><strong>Address:</strong><p class="mb-0">${escapeHtml(stop.name)} Station</p></div>
         <div class="col-12">
           <strong>Station Facilities:</strong>
           <div class="d-flex flex-wrap gap-1 mt-1">
@@ -333,16 +500,16 @@ export function initTimetablePage() {
   function renderCoverages() {
     // States Traversal
     const stateList = Array.from(stateSet).map((stateName, idx) => {
-      const stateStops = stops.filter(s => s.address.includes(stateName));
+      const stateStops = stops;
       const entry = stateStops[0]?.name || '—';
       const exit = stateStops[stateStops.length - 1]?.name || '—';
-      const dist = stateStops.length ? Math.round(train.distanceKm / stateSet.size) : 0;
+      const dist = train.distanceKm;
       return `
         <tr>
           <td><strong>${escapeHtml(stateName)}</strong></td>
           <td>${escapeHtml(entry)}</td>
           <td>${escapeHtml(exit)}</td>
-          <td>${dist} km</td>
+          <td>${formatDecimal(dist)} km</td>
           <td>${stateStops.length}</td>
         </tr>
       `;
@@ -360,7 +527,7 @@ export function initTimetablePage() {
           <td><strong>${escapeHtml(zoneName)}</strong></td>
           <td>${escapeHtml(entry)}</td>
           <td>${escapeHtml(exit)}</td>
-          <td>${dist} km</td>
+          <td>${formatDecimal(dist)} km</td>
           <td>${zoneStops.length}</td>
         </tr>
       `;
@@ -398,4 +565,26 @@ export function initTimetablePage() {
   // Initialize
   renderTableRows();
   renderCoverages();
+
+  // Attach separator row toggle event listener
+  tbody.addEventListener('click', (e) => {
+    const separatorRow = e.target.closest('.separator-row');
+    if (separatorRow) {
+      const sectionId = separatorRow.dataset.sectionId;
+      const childRows = tbody.querySelectorAll(`[data-section-child="${sectionId}"]`);
+      const indicator = separatorRow.querySelector('.toggle-indicator');
+      
+      let isCurrentlyHidden = true;
+      childRows.forEach(row => {
+        row.classList.toggle('d-none');
+        if (!row.classList.contains('d-none')) {
+          isCurrentlyHidden = false;
+        }
+      });
+      
+      if (indicator) {
+        indicator.textContent = isCurrentlyHidden ? '▶' : '▼';
+      }
+    }
+  });
 }

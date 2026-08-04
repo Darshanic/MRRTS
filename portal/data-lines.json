@@ -1,0 +1,2433 @@
+[
+  {
+    "line_id": 1,
+    "line_code": "CPT-MYS",
+    "line_name": "Chennapattana – Mysuru Main Line",
+    "origin_station_code": "CPT",
+    "destination_station_code": "MYS",
+    "total_distance": 108.7,
+    "total_stations": 29,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "CPT",
+        "station_name": "Chennapattana",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "MLR",
+        "station_name": "Maluru",
+        "distance_mark": 3.6,
+        "section_distance": 3.6,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "SSH",
+        "station_name": "Shettyhalli",
+        "distance_mark": 9.5,
+        "section_distance": 5.9,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "BLE",
+        "station_name": "Belakere",
+        "distance_mark": 13.1,
+        "section_distance": 3.6,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "NDX",
+        "station_name": "Nidaghatta",
+        "distance_mark": 19.3,
+        "section_distance": 6.2,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "RDS",
+        "station_name": "Rudrakshipura",
+        "distance_mark": 21.1,
+        "section_distance": 1.8,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "MAD",
+        "station_name": "Madduru",
+        "distance_mark": 26.1,
+        "section_distance": 5,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "GJJ",
+        "station_name": "Gejjalagere",
+        "distance_mark": 31.6,
+        "section_distance": 5.5,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "HAN",
+        "station_name": "Hanakere",
+        "distance_mark": 34.3,
+        "section_distance": 2.7,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "BOD",
+        "station_name": "Boodanuru",
+        "distance_mark": 39.5,
+        "section_distance": 5.2,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 47.2,
+        "section_distance": 7.7,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "MYAK",
+        "station_name": "Kallahalli (M)",
+        "distance_mark": 49.9,
+        "section_distance": 2.7,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 52.6,
+        "section_distance": 2.7,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "Y",
+        "station_name": "Yeliyur",
+        "distance_mark": 55.6,
+        "section_distance": 3,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "KLL",
+        "station_name": "Kalenahalli (M)",
+        "distance_mark": 56.5,
+        "section_distance": 0.9,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "TU",
+        "station_name": "Tubinakere",
+        "distance_mark": 59.5,
+        "section_distance": 3,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "GG",
+        "station_name": "Ganaguru",
+        "distance_mark": 64.9,
+        "section_distance": 5.4,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "KSS",
+        "station_name": "K Shettyhalli",
+        "distance_mark": 71.5,
+        "section_distance": 6.6,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "BBS",
+        "station_name": "Baburayanakoppalu",
+        "distance_mark": 73.5,
+        "section_distance": 2,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "S",
+        "station_name": "Srirangapattana",
+        "distance_mark": 75.4,
+        "section_distance": 1.9,
+        "sequence_number": 20
+      },
+      {
+        "station_code": "NG",
+        "station_name": "Naguvanahalli",
+        "distance_mark": 80.2,
+        "section_distance": 4.8,
+        "sequence_number": 21
+      },
+      {
+        "station_code": "KLS",
+        "station_name": "Kalasthawadi",
+        "distance_mark": 82.9,
+        "section_distance": 2.7,
+        "sequence_number": 22
+      },
+      {
+        "station_code": "NGN",
+        "station_name": "Naganahalli",
+        "distance_mark": 86.3,
+        "section_distance": 3.4,
+        "sequence_number": 23
+      },
+      {
+        "station_code": "MYSE",
+        "station_name": "Mysuru Exchange",
+        "distance_mark": 90,
+        "section_distance": 3.7,
+        "sequence_number": 24
+      },
+      {
+        "station_code": "MET",
+        "station_name": "Metagalli",
+        "distance_mark": 92.5,
+        "section_distance": 2.5,
+        "sequence_number": 25
+      },
+      {
+        "station_code": "HBB",
+        "station_name": "Hebbalu",
+        "distance_mark": 96.6,
+        "section_distance": 4.1,
+        "sequence_number": 26
+      },
+      {
+        "station_code": "HNK",
+        "station_name": "Hinkal",
+        "distance_mark": 101.4,
+        "section_distance": 4.8,
+        "sequence_number": 27
+      },
+      {
+        "station_code": "PAD",
+        "station_name": "Paduvarahalli",
+        "distance_mark": 105,
+        "section_distance": 3.6,
+        "sequence_number": 28
+      },
+      {
+        "station_code": "MYS",
+        "station_name": "Mysuru",
+        "distance_mark": 108.7,
+        "section_distance": 3.7,
+        "sequence_number": 29
+      }
+    ]
+  },
+  {
+    "line_id": 2,
+    "line_code": "NGM-AKH",
+    "line_name": "Nagamangala – Akkihebbalu Line",
+    "origin_station_code": "NGM",
+    "destination_station_code": "AKH",
+    "total_distance": 92,
+    "total_stations": 22,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "NGM",
+        "station_name": "Nagamangala",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "BTM",
+        "station_name": "Bettada Mallenahalli",
+        "distance_mark": 4.9,
+        "section_distance": 4.9,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "PDP",
+        "station_name": "Padavalapattana",
+        "distance_mark": 8.2,
+        "section_distance": 3.3,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "SHV",
+        "station_name": "Shivanahalli",
+        "distance_mark": 15.1,
+        "section_distance": 6.9,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "NRG",
+        "station_name": "Naragallu",
+        "distance_mark": 18.3,
+        "section_distance": 3.2,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "KODH",
+        "station_name": "Kodi Hosuru",
+        "distance_mark": 22.9,
+        "section_distance": 4.6,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "PURA",
+        "station_name": "Pura (B)",
+        "distance_mark": 24.1,
+        "section_distance": 1.2,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "BDN",
+        "station_name": "Bindiganavile",
+        "distance_mark": 26.2,
+        "section_distance": 2.1,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "BZV",
+        "station_name": "Bhuvanahalli",
+        "distance_mark": 30.2,
+        "section_distance": 4,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "HNV",
+        "station_name": "Honnavara",
+        "distance_mark": 32.7,
+        "section_distance": 2.5,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "VDS",
+        "station_name": "Vaddarahalli (S)",
+        "distance_mark": 40.5,
+        "section_distance": 7.8,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "SBH",
+        "station_name": "Santhebachahalli",
+        "distance_mark": 45.5,
+        "section_distance": 5,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "NAY",
+        "station_name": "Nayakanahalli",
+        "distance_mark": 48.9,
+        "section_distance": 3.4,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "BILL",
+        "station_name": "Billenahalli",
+        "distance_mark": 54.8,
+        "section_distance": 5.9,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "SARG",
+        "station_name": "Sarangi",
+        "distance_mark": 62.6,
+        "section_distance": 7.8,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "MRG",
+        "station_name": "Maragonahalli",
+        "distance_mark": 67.5,
+        "section_distance": 4.9,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "RMM",
+        "station_name": "Rammanahalli",
+        "distance_mark": 72.5,
+        "section_distance": 5,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "KRP",
+        "station_name": "Krishnarajapete",
+        "distance_mark": 76.9,
+        "section_distance": 4.4,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "HHL",
+        "station_name": "Hosaholalu",
+        "distance_mark": 80.1,
+        "section_distance": 3.2,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "KKM",
+        "station_name": "K Kommenahalli",
+        "distance_mark": 83.2,
+        "section_distance": 3.1,
+        "sequence_number": 20
+      },
+      {
+        "station_code": "HHP",
+        "station_name": "Hariharapura",
+        "distance_mark": 87,
+        "section_distance": 3.8,
+        "sequence_number": 21
+      },
+      {
+        "station_code": "AKH",
+        "station_name": "Akkihebbalu",
+        "distance_mark": 92,
+        "section_distance": 5,
+        "sequence_number": 22
+      }
+    ]
+  },
+  {
+    "line_id": 3,
+    "line_code": "S-BLGL",
+    "line_name": "Srirangapattana – Belagola Line",
+    "origin_station_code": "S",
+    "destination_station_code": "BLGL",
+    "total_distance": 26.3,
+    "total_stations": 7,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "S",
+        "station_name": "Srirangapattana",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "R",
+        "station_name": "Ranganathittu Station",
+        "distance_mark": 7.2,
+        "section_distance": 7.2,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "UKR",
+        "station_name": "Ukkada Road",
+        "distance_mark": 11,
+        "section_distance": 3.8,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "SET",
+        "station_name": "Seethapura",
+        "distance_mark": 14.4,
+        "section_distance": 3.4,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "KRS",
+        "station_name": "Krishnarajasagara",
+        "distance_mark": 20.7,
+        "section_distance": 6.3,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "BAL",
+        "station_name": "Balamuri",
+        "distance_mark": 23.5,
+        "section_distance": 2.8,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "BLGL",
+        "station_name": "Belagola",
+        "distance_mark": 26.3,
+        "section_distance": 2.8,
+        "sequence_number": 7
+      }
+    ]
+  },
+  {
+    "line_id": 4,
+    "line_code": "MYS-KRP",
+    "line_name": "Mysuru – Krishnarajapete Line",
+    "origin_station_code": "MYS",
+    "destination_station_code": "KRP",
+    "total_distance": 66.2,
+    "total_stations": 14,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYS",
+        "station_name": "Mysuru",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "VEEM",
+        "station_name": "Veerangere",
+        "distance_mark": 2.5,
+        "section_distance": 2.5,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "DEVM",
+        "station_name": "Devanuru",
+        "distance_mark": 4.3,
+        "section_distance": 1.8,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "KESM",
+        "station_name": "Kesare",
+        "distance_mark": 6.5,
+        "section_distance": 2.2,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "BLV",
+        "station_name": "Belavattha",
+        "distance_mark": 9,
+        "section_distance": 2.5,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "MYSE",
+        "station_name": "Mysuru Exchange",
+        "distance_mark": 12.3,
+        "section_distance": 3.3,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "BAL",
+        "station_name": "Balamuri",
+        "distance_mark": 19.4,
+        "section_distance": 7.1,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "KRS",
+        "station_name": "Krishnarajasagara",
+        "distance_mark": 22.2,
+        "section_distance": 2.8,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "KTR",
+        "station_name": "Katteri",
+        "distance_mark": 26.9,
+        "section_distance": 4.7,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "BNG",
+        "station_name": "Bannamgadi",
+        "distance_mark": 33,
+        "section_distance": 6.1,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "GNJ",
+        "station_name": "Ganjigeri",
+        "distance_mark": 47.3,
+        "section_distance": 14.3,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "SKL",
+        "station_name": "Sankanahalli",
+        "distance_mark": 51.1,
+        "section_distance": 3.8,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "HHL",
+        "station_name": "Hosaholalu",
+        "distance_mark": 63,
+        "section_distance": 11.9,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "KRP",
+        "station_name": "Krishnarajapete",
+        "distance_mark": 66.2,
+        "section_distance": 3.2,
+        "sequence_number": 14
+      }
+    ]
+  },
+  {
+    "line_id": 5,
+    "line_code": "KVR-TKK",
+    "line_name": "Kaveri Terminal – Talakadu Kaveri River Line",
+    "origin_station_code": "KVR",
+    "destination_station_code": "TKK",
+    "total_distance": 40.4,
+    "total_stations": 14,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "KVR",
+        "station_name": "Kaveri Terminal",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "SRX",
+        "station_name": "Satthegala Road",
+        "distance_mark": 4.1,
+        "section_distance": 4.1,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "SM",
+        "station_name": "Shivanasamudra",
+        "distance_mark": 6.4,
+        "section_distance": 2.3,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "SRZ",
+        "station_name": "Satthegala Grama",
+        "distance_mark": 12.1,
+        "section_distance": 5.7,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "UGN",
+        "station_name": "Uganiya Road",
+        "distance_mark": 15.2,
+        "section_distance": 3.1,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "DHN",
+        "station_name": "Dhanagere",
+        "distance_mark": 16.7,
+        "section_distance": 1.5,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "SRM",
+        "station_name": "Saraguru (M)",
+        "distance_mark": 19.2,
+        "section_distance": 2.5,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "SQD",
+        "station_name": "Siddhainapura",
+        "distance_mark": 23.7,
+        "section_distance": 4.5,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "KOL",
+        "station_name": "Kollegala",
+        "distance_mark": 26.8,
+        "section_distance": 3.1,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "UTM",
+        "station_name": "Utthamballi",
+        "distance_mark": 30.4,
+        "section_distance": 3.6,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "TEER",
+        "station_name": "Teeramballi",
+        "distance_mark": 32.5,
+        "section_distance": 2.1,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "KNT",
+        "station_name": "Kanthooru",
+        "distance_mark": 36.9,
+        "section_distance": 4.4,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "TDM",
+        "station_name": "Tadimalangi",
+        "distance_mark": 39.6,
+        "section_distance": 2.7,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "TKK",
+        "station_name": "Talakadu Kaveri River",
+        "distance_mark": 40.4,
+        "section_distance": 0.8,
+        "sequence_number": 14
+      }
+    ]
+  },
+  {
+    "line_id": 6,
+    "line_code": "MYA-CCH",
+    "line_name": "Mandya Central – Chunchanagiri Line",
+    "origin_station_code": "MYA",
+    "destination_station_code": "CCH",
+    "total_distance": 100,
+    "total_stations": 20,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "MYAC",
+        "station_name": "Chikkamandya",
+        "distance_mark": 2.5,
+        "section_distance": 2.5,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "HNG",
+        "station_name": "Hanuganahalli",
+        "distance_mark": 6.5,
+        "section_distance": 4,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "CHM",
+        "station_name": "Chamalapura",
+        "distance_mark": 10.6,
+        "section_distance": 4.1,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "Mandya",
+        "station_name": "ChikkabanasawadiCBN",
+        "distance_mark": 13.2,
+        "section_distance": 2.6,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "KR",
+        "station_name": "Keragudu",
+        "distance_mark": 16.4,
+        "section_distance": 3.2,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "BLR",
+        "station_name": "Bilideglu Road",
+        "distance_mark": 20.1,
+        "section_distance": 3.7,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "GDG",
+        "station_name": "Gudigenahalli",
+        "distance_mark": 23.7,
+        "section_distance": 3.6,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "BB",
+        "station_name": "Baby",
+        "distance_mark": 29,
+        "section_distance": 5.3,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "BS",
+        "station_name": "Basaralu",
+        "distance_mark": 35.1,
+        "section_distance": 6.1,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "KRD",
+        "station_name": "Karadahalli",
+        "distance_mark": 44.1,
+        "section_distance": 9,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "NRK",
+        "station_name": "Neralekere",
+        "distance_mark": 50.2,
+        "section_distance": 6.1,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "NGM",
+        "station_name": "Nagamangala",
+        "distance_mark": 57.8,
+        "section_distance": 7.6,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "MYP",
+        "station_name": "Mylarapattana",
+        "distance_mark": 67.8,
+        "section_distance": 10,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "ABG",
+        "station_name": "Abbigere",
+        "distance_mark": 74,
+        "section_distance": 6.2,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "NLL",
+        "station_name": "Nelligere",
+        "distance_mark": 84.5,
+        "section_distance": 10.5,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "BLC",
+        "station_name": "Belluru Cross",
+        "distance_mark": 87.3,
+        "section_distance": 2.8,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "BLG",
+        "station_name": "Belluru Grama",
+        "distance_mark": 90.1,
+        "section_distance": 2.8,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "MDG",
+        "station_name": "Mudigere",
+        "distance_mark": 95.5,
+        "section_distance": 5.4,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "CCH",
+        "station_name": "Chunchanagiri",
+        "distance_mark": 100,
+        "section_distance": 4.5,
+        "sequence_number": 20
+      }
+    ]
+  },
+  {
+    "line_id": 7,
+    "line_code": "IND-KKI",
+    "line_name": "Induvalu – Kikkeri Line",
+    "origin_station_code": "IND",
+    "destination_station_code": "KKI",
+    "total_distance": 80.5,
+    "total_stations": 17,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "CND",
+        "station_name": "Chandagalu",
+        "distance_mark": 6.1,
+        "section_distance": 6.1,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "GD",
+        "station_name": "Gandalu",
+        "distance_mark": 10.8,
+        "section_distance": 4.7,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "SH",
+        "station_name": "Shivalli",
+        "distance_mark": 14.5,
+        "section_distance": 3.7,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "DEV",
+        "station_name": "Devarayapattana",
+        "distance_mark": 18,
+        "section_distance": 3.5,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "DD",
+        "station_name": "Dudda",
+        "distance_mark": 20.4,
+        "section_distance": 2.4,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "HT",
+        "station_name": "Hatna",
+        "distance_mark": 25,
+        "section_distance": 4.6,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "SHM",
+        "station_name": "Shambhoonahalli",
+        "distance_mark": 34.1,
+        "section_distance": 9.1,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "JKK",
+        "station_name": "Jakkanahalli (P)",
+        "distance_mark": 38.1,
+        "section_distance": 4,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "MLK",
+        "station_name": "Melukote",
+        "distance_mark": 43.5,
+        "section_distance": 5.4,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "SG",
+        "station_name": "Singapura",
+        "distance_mark": 49,
+        "section_distance": 5.5,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "PKLL",
+        "station_name": "Kallahalli (P)",
+        "distance_mark": 59.6,
+        "section_distance": 10.6,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "KRP",
+        "station_name": "Krishnarajapete",
+        "distance_mark": 65.6,
+        "section_distance": 6,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "NRK",
+        "station_name": "Neralekere",
+        "distance_mark": 72.7,
+        "section_distance": 7.1,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "CHK",
+        "station_name": "Chikkahalli",
+        "distance_mark": 74.9,
+        "section_distance": 2.2,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "KDM",
+        "station_name": "Kodimaranahalli",
+        "distance_mark": 77.8,
+        "section_distance": 2.9,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "KKI",
+        "station_name": "Kikkeri",
+        "distance_mark": 80.5,
+        "section_distance": 2.7,
+        "sequence_number": 17
+      }
+    ]
+  },
+  {
+    "line_id": 8,
+    "line_code": "IND-HXNI",
+    "line_name": "Induvalu – Hanuganahalli Line",
+    "origin_station_code": "IND",
+    "destination_station_code": "HNG",
+    "total_distance": 11.4,
+    "total_stations": 3,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 8.1,
+        "section_distance": 8.1,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "HNG",
+        "station_name": "Hanuganahalli",
+        "distance_mark": 11.4,
+        "section_distance": 3.3,
+        "sequence_number": 3
+      }
+    ]
+  },
+  {
+    "line_id": 9,
+    "line_code": "IND-KTT",
+    "line_name": "Induvalu – Kothathi Line",
+    "origin_station_code": "IND",
+    "destination_station_code": "KTT",
+    "total_distance": 7.3,
+    "total_stations": 3,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "BVN",
+        "station_name": "Bevinahalli",
+        "distance_mark": 4.5,
+        "section_distance": 4.5,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "KTT",
+        "station_name": "Kothathi",
+        "distance_mark": 7.3,
+        "section_distance": 2.8,
+        "sequence_number": 3
+      }
+    ]
+  },
+  {
+    "line_id": 10,
+    "line_code": "MYA-KRP",
+    "line_name": "Mandya Central – Krishnarajapete Line",
+    "origin_station_code": "MYA",
+    "destination_station_code": "KRP",
+    "total_distance": 66.8,
+    "total_stations": 15,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "MYAK",
+        "station_name": "Kallahalli (M)",
+        "distance_mark": 2.7,
+        "section_distance": 2.7,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 5.4,
+        "section_distance": 2.7,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "Y",
+        "station_name": "Yeliyur",
+        "distance_mark": 8.4,
+        "section_distance": 3,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "KLL",
+        "station_name": "Kalenahalli (M)",
+        "distance_mark": 9.3,
+        "section_distance": 0.9,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "TU",
+        "station_name": "Tubinakere",
+        "distance_mark": 17.3,
+        "section_distance": 8,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "BYA",
+        "station_name": "Byadarahalli",
+        "distance_mark": 22.8,
+        "section_distance": 5.5,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "CK",
+        "station_name": "Chikkade",
+        "distance_mark": 29.4,
+        "section_distance": 6.6,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "PDW",
+        "station_name": "Pandavapura",
+        "distance_mark": 33.1,
+        "section_distance": 3.7,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "VDP",
+        "station_name": "Vaddarahalli (P)",
+        "distance_mark": 41.4,
+        "section_distance": 8.3,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "CN",
+        "station_name": "Chinakuruli",
+        "distance_mark": 47.3,
+        "section_distance": 5.9,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "KNZ",
+        "station_name": "Kannaganahalli",
+        "distance_mark": 50,
+        "section_distance": 2.7,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "HDZ",
+        "station_name": "Hadhanuru",
+        "distance_mark": 57.3,
+        "section_distance": 7.3,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "MRU",
+        "station_name": "Murukanahalli",
+        "distance_mark": 62.3,
+        "section_distance": 5,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "KRP",
+        "station_name": "Krishnarajapete",
+        "distance_mark": 66.8,
+        "section_distance": 4.5,
+        "sequence_number": 15
+      }
+    ]
+  },
+  {
+    "line_id": 11,
+    "line_code": "MYA-HLG",
+    "line_name": "Mandya Central – Halaguru Line",
+    "origin_station_code": "MYA",
+    "destination_station_code": "HLG",
+    "total_distance": 67.6,
+    "total_stations": 22,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "GTT",
+        "station_name": "Gutthalu",
+        "distance_mark": 3.1,
+        "section_distance": 3.1,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "BOTH",
+        "station_name": "Bhootanahosuru",
+        "distance_mark": 5.7,
+        "section_distance": 2.6,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "MDL",
+        "station_name": "Madarahalli",
+        "distance_mark": 11.8,
+        "section_distance": 6.1,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "DDR",
+        "station_name": "Doddarasinakere",
+        "distance_mark": 17.2,
+        "section_distance": 5.4,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "KMB",
+        "station_name": "K M Doddi - Bharathi Nagar",
+        "distance_mark": 21.1,
+        "section_distance": 3.9,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "MNI",
+        "station_name": "Manigere",
+        "distance_mark": 24.5,
+        "section_distance": 3.4,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "TLW",
+        "station_name": "Tagalavadi",
+        "distance_mark": 29.7,
+        "section_distance": 5.2,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "MLL",
+        "station_name": "Malavalli",
+        "distance_mark": 37.2,
+        "section_distance": 7.5,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "DVP",
+        "station_name": "Devalingapura",
+        "distance_mark": 42.3,
+        "section_distance": 5.1,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "MCN",
+        "station_name": "Manchanahalli",
+        "distance_mark": 50.3,
+        "section_distance": 8,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "SM",
+        "station_name": "Shivanasamudra",
+        "distance_mark": 60.8,
+        "section_distance": 10.5,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "SRX",
+        "station_name": "Satthegala Road",
+        "distance_mark": 63.1,
+        "section_distance": 2.3,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "KVR",
+        "station_name": "Kaveri Terminal",
+        "distance_mark": 67.2,
+        "section_distance": 4.1,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "NDM",
+        "station_name": "Nidaghatta (M)",
+        "distance_mark": 40.4,
+        "section_distance": 3.2,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "GDW",
+        "station_name": "Gowdagere",
+        "distance_mark": 44.9,
+        "section_distance": 4.5,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "MGL",
+        "station_name": "Megalapura",
+        "distance_mark": 49.9,
+        "section_distance": 5,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "BSV",
+        "station_name": "Basavanapura",
+        "distance_mark": 53.7,
+        "section_distance": 3.8,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "BNS",
+        "station_name": "Banasamudra",
+        "distance_mark": 60.5,
+        "section_distance": 6.8,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "TRK",
+        "station_name": "Thoraikadanahalli",
+        "distance_mark": 63.9,
+        "section_distance": 3.4,
+        "sequence_number": 20
+      },
+      {
+        "station_code": "CZL",
+        "station_name": "Chillapura",
+        "distance_mark": 66.4,
+        "section_distance": 2.5,
+        "sequence_number": 21
+      },
+      {
+        "station_code": "HLG",
+        "station_name": "Halaguru",
+        "distance_mark": 67.6,
+        "section_distance": 1.2,
+        "sequence_number": 22
+      }
+    ]
+  },
+  {
+    "line_id": 12,
+    "line_code": "MYA-KLK",
+    "line_name": "Mandya Central – Kalkuni Line",
+    "origin_station_code": "MYA",
+    "destination_station_code": "KLK",
+    "total_distance": 35.2,
+    "total_stations": 7,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "SKS",
+        "station_name": "Santhe Kasalagere",
+        "distance_mark": 6.2,
+        "section_distance": 6.2,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "MNG",
+        "station_name": "Mangala",
+        "distance_mark": 9.3,
+        "section_distance": 3.1,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "PURM",
+        "station_name": "Pura (M)",
+        "distance_mark": 13.8,
+        "section_distance": 4.5,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "CMM",
+        "station_name": "Chikkamulugudu",
+        "distance_mark": 21.5,
+        "section_distance": 7.7,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "KIR",
+        "station_name": "Kirugavalu",
+        "distance_mark": 29.9,
+        "section_distance": 8.4,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "KLK",
+        "station_name": "Kalkuni",
+        "distance_mark": 35.2,
+        "section_distance": 5.3,
+        "sequence_number": 7
+      }
+    ]
+  },
+  {
+    "line_id": 13,
+    "line_code": "MLY-KVR",
+    "line_name": "Maliyuru – Kaveri Terminal Line",
+    "origin_station_code": "MLY",
+    "destination_station_code": "KVR",
+    "total_distance": 77.6,
+    "total_stations": 7,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MLY",
+        "station_name": "Maliyuru",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "SRM",
+        "station_name": "Saraguru (M)",
+        "distance_mark": 54.2,
+        "section_distance": 8.1,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "NRP",
+        "station_name": "Nanjarayanapura",
+        "distance_mark": 59.7,
+        "section_distance": 5.5,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "BLK",
+        "station_name": "Belakavadi",
+        "distance_mark": 65.1,
+        "section_distance": 5.4,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "SM",
+        "station_name": "Shivanasamudra",
+        "distance_mark": 71.4,
+        "section_distance": 6.3,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "SRX",
+        "station_name": "Satthegala Road",
+        "distance_mark": 73.5,
+        "section_distance": 2.1,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "KVR",
+        "station_name": "Kaveri Terminal",
+        "distance_mark": 77.6,
+        "section_distance": 4.1,
+        "sequence_number": 7
+      }
+    ]
+  },
+  {
+    "line_id": 14,
+    "line_code": "MYA-TLT",
+    "line_name": "Mandya Central – Talakadu Temple Line",
+    "origin_station_code": "MYA",
+    "destination_station_code": "TLT",
+    "total_distance": 88.9,
+    "total_stations": 32,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYA",
+        "station_name": "Mandya Central",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "KYT",
+        "station_name": "Kyatumgere",
+        "distance_mark": 3.2,
+        "section_distance": 3.2,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "KTT",
+        "station_name": "Kothathi",
+        "distance_mark": 7.4,
+        "section_distance": 4.2,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "KOD",
+        "station_name": "Kodiyala",
+        "distance_mark": 11.4,
+        "section_distance": 4,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "TGD",
+        "station_name": "Thadagawadi",
+        "distance_mark": 13.7,
+        "section_distance": 2.3,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "ARA",
+        "station_name": "Arakere",
+        "distance_mark": 18,
+        "section_distance": 4.3,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "MYKl",
+        "station_name": "Mandyadakoppalu",
+        "distance_mark": 20.8,
+        "section_distance": 2.8,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "MHD",
+        "station_name": "Mahadevapura",
+        "distance_mark": 24.7,
+        "section_distance": 3.9,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "HBX",
+        "station_name": "Hebbadi",
+        "distance_mark": 31,
+        "section_distance": 6.3,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "HMP",
+        "station_name": "Hampapura",
+        "distance_mark": 34.4,
+        "section_distance": 3.4,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "RMM",
+        "station_name": "Rammanahalli",
+        "distance_mark": 36.7,
+        "section_distance": 2.3,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "MYSS",
+        "station_name": "Sathagalli",
+        "distance_mark": 39.1,
+        "section_distance": 2.4,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "MYS",
+        "station_name": "Mysuru",
+        "distance_mark": 45.2,
+        "section_distance": 6.1,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "AVK",
+        "station_name": "Aravattigekkoppalu",
+        "distance_mark": 23.1,
+        "section_distance": 5.1,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "HUN",
+        "station_name": "Hunasanahalli",
+        "distance_mark": 28.8,
+        "section_distance": 5.7,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "YCR",
+        "station_name": "Yachenahalli Road",
+        "distance_mark": 31.4,
+        "section_distance": 2.6,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "TUR",
+        "station_name": "Thuruganuru",
+        "distance_mark": 33.6,
+        "section_distance": 2.2,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "YDZ",
+        "station_name": "Yadahalli",
+        "distance_mark": 37.7,
+        "section_distance": 4.1,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "BNU",
+        "station_name": "Bannuru",
+        "distance_mark": 42.9,
+        "section_distance": 5.2,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "RGS",
+        "station_name": "Rangasamudra",
+        "distance_mark": 45,
+        "section_distance": 2.1,
+        "sequence_number": 20
+      },
+      {
+        "station_code": "SPH",
+        "station_name": "Senapathihalli",
+        "distance_mark": 49.1,
+        "section_distance": 4.1,
+        "sequence_number": 21
+      },
+      {
+        "station_code": "SOM",
+        "station_name": "Somanathapura",
+        "distance_mark": 56.4,
+        "section_distance": 7.3,
+        "sequence_number": 22
+      },
+      {
+        "station_code": "SOSL",
+        "station_name": "Sosali",
+        "distance_mark": 62.6,
+        "section_distance": 6.2,
+        "sequence_number": 23
+      },
+      {
+        "station_code": "GGR",
+        "station_name": "Gargeshwari",
+        "distance_mark": 64.7,
+        "section_distance": 2.1,
+        "sequence_number": 24
+      },
+      {
+        "station_code": "TNP",
+        "station_name": "Tirumakudalu Narsipura",
+        "distance_mark": 68.2,
+        "section_distance": 3.5,
+        "sequence_number": 25
+      },
+      {
+        "station_code": "CNI",
+        "station_name": "Chowhalli Neelasoge",
+        "distance_mark": 71.1,
+        "section_distance": 2.9,
+        "sequence_number": 26
+      },
+      {
+        "station_code": "HPR",
+        "station_name": "Hosapura",
+        "distance_mark": 74.2,
+        "section_distance": 3.1,
+        "sequence_number": 27
+      },
+      {
+        "station_code": "MRDH",
+        "station_name": "Maradahalli",
+        "distance_mark": 77.9,
+        "section_distance": 3.7,
+        "sequence_number": 28
+      },
+      {
+        "station_code": "CDH",
+        "station_name": "Chandahalli",
+        "distance_mark": 79.7,
+        "section_distance": 1.8,
+        "sequence_number": 29
+      },
+      {
+        "station_code": "VYH",
+        "station_name": "Vadeyandahalli",
+        "distance_mark": 85.7,
+        "section_distance": 6,
+        "sequence_number": 30
+      },
+      {
+        "station_code": "TLG",
+        "station_name": "Talakadu Grama",
+        "distance_mark": 87.5,
+        "section_distance": 1.8,
+        "sequence_number": 31
+      },
+      {
+        "station_code": "TLT",
+        "station_name": "Talakadu Temple",
+        "distance_mark": 88.9,
+        "section_distance": 1.4,
+        "sequence_number": 32
+      }
+    ]
+  },
+  {
+    "line_id": 15,
+    "line_code": "IND-BS",
+    "line_name": "Induvalu – Basaralu Line",
+    "origin_station_code": "IND",
+    "destination_station_code": "BS",
+    "total_distance": 39.9,
+    "total_stations": 12,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "CND",
+        "station_name": "Chandagalu",
+        "distance_mark": 6.2,
+        "section_distance": 6.2,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "GD",
+        "station_name": "Gandalu",
+        "distance_mark": 10.8,
+        "section_distance": 4.6,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "SH",
+        "station_name": "Shivalli",
+        "distance_mark": 14.5,
+        "section_distance": 3.7,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "DEV",
+        "station_name": "Devarayapattana",
+        "distance_mark": 18,
+        "section_distance": 3.5,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "DD",
+        "station_name": "Dudda",
+        "distance_mark": 20.4,
+        "section_distance": 2.4,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "SOD",
+        "station_name": "Soudenahalli",
+        "distance_mark": 25.7,
+        "section_distance": 5.3,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "MUD",
+        "station_name": "Muddaganduru",
+        "distance_mark": 29.1,
+        "section_distance": 3.4,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "HDG",
+        "station_name": "Hodaghatta",
+        "distance_mark": 32.9,
+        "section_distance": 3.8,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "HNG",
+        "station_name": "Hanuganahalli",
+        "distance_mark": 34.9,
+        "section_distance": 2,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "TIR",
+        "station_name": "Thirumalapura",
+        "distance_mark": 38.3,
+        "section_distance": 3.4,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "BS",
+        "station_name": "Basaralu",
+        "distance_mark": 39.9,
+        "section_distance": 1.6,
+        "sequence_number": 12
+      }
+    ]
+  },
+  {
+    "line_id": 16,
+    "line_code": "IND-JKK",
+    "line_name": "Induvalu – Jakkanahalli (P) Line",
+    "origin_station_code": "IND",
+    "destination_station_code": "JKK",
+    "total_distance": 41.8,
+    "total_stations": 15,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "IND",
+        "station_name": "Induvalu",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "YRH",
+        "station_name": "Yarahalli",
+        "distance_mark": 4.7,
+        "section_distance": 4.7,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "AVV",
+        "station_name": "Avverahalli",
+        "distance_mark": 6.6,
+        "section_distance": 1.9,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "MCH",
+        "station_name": "Marachakanahalli",
+        "distance_mark": 11,
+        "section_distance": 4.4,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "HUL",
+        "station_name": "Hulikere",
+        "distance_mark": 15.7,
+        "section_distance": 4.7,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "KLL",
+        "station_name": "Kalenahalli (M)",
+        "distance_mark": 18.9,
+        "section_distance": 3.2,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "SKT",
+        "station_name": "Sunkathonnuru",
+        "distance_mark": 23,
+        "section_distance": 4.1,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "ATT",
+        "station_name": "Atthiganahalli",
+        "distance_mark": 26.2,
+        "section_distance": 3.2,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "MHD",
+        "station_name": "Mahadevapura",
+        "distance_mark": 30.8,
+        "section_distance": 4.6,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "NEE",
+        "station_name": "Neelanahalli",
+        "distance_mark": 32.8,
+        "section_distance": 2,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "BSE",
+        "station_name": "Ballale - Seeranahalli",
+        "distance_mark": 34.5,
+        "section_distance": 1.7,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "MSH",
+        "station_name": "M Shettyhalli",
+        "distance_mark": 35.5,
+        "section_distance": 1,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "A",
+        "station_name": "Amruthi",
+        "distance_mark": 39.1,
+        "section_distance": 3.6,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "NY",
+        "station_name": "Nyamanahalli",
+        "distance_mark": 40.7,
+        "section_distance": 1.6,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "JKK",
+        "station_name": "Jakkanahalli (P)",
+        "distance_mark": 41.8,
+        "section_distance": 1.1,
+        "sequence_number": 15
+      }
+    ]
+  },
+  {
+    "line_id": 17,
+    "line_code": "MYSS-HNK",
+    "line_name": "Sathagalli – Hinkal Line",
+    "origin_station_code": "MYSS",
+    "destination_station_code": "HNK",
+    "total_distance": 55.7,
+    "total_stations": 20,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MYSS",
+        "station_name": "Sathagalli",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "YRM",
+        "station_name": "Yaraganahalli",
+        "distance_mark": 2.5,
+        "section_distance": 2.5,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "ALM",
+        "station_name": "Alanahalli",
+        "distance_mark": 5.2,
+        "section_distance": 2.7,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "NDAM",
+        "station_name": "Nadanahalli",
+        "distance_mark": 6.8,
+        "section_distance": 1.6,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "BGM",
+        "station_name": "Bhugatagahalli",
+        "distance_mark": 8.4,
+        "section_distance": 1.6,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "CHRM",
+        "station_name": "Choranahalli",
+        "distance_mark": 11.6,
+        "section_distance": 3.2,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "VR",
+        "station_name": "Varuna",
+        "distance_mark": 14,
+        "section_distance": 2.4,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "DDK",
+        "station_name": "Dandikere",
+        "distance_mark": 16.5,
+        "section_distance": 2.5,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "MOSM",
+        "station_name": "Mosambaiyanahalli",
+        "distance_mark": 20.4,
+        "section_distance": 3.9,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "KLU",
+        "station_name": "Kiralu",
+        "distance_mark": 21.5,
+        "section_distance": 1.1,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "KHI",
+        "station_name": "Kumbrahalli",
+        "distance_mark": 26.4,
+        "section_distance": 4.9,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "SMQ",
+        "station_name": "Someshwarapura",
+        "distance_mark": 28.4,
+        "section_distance": 2,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "KDK",
+        "station_name": "Kadakola",
+        "distance_mark": 33.4,
+        "section_distance": 5,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "DDZ",
+        "station_name": "Dhadadahalli",
+        "distance_mark": 37.8,
+        "section_distance": 4.4,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "GRR",
+        "station_name": "Goruru",
+        "distance_mark": 42.7,
+        "section_distance": 4.9,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "SRRO",
+        "station_name": "Shrirampura Road",
+        "distance_mark": 45.4,
+        "section_distance": 2.7,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "LIP",
+        "station_name": "Lingambudhi Palya",
+        "distance_mark": 47.8,
+        "section_distance": 2.4,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "DTT",
+        "station_name": "Dattagalli",
+        "distance_mark": 49.8,
+        "section_distance": 2,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "BOG",
+        "station_name": "Bogadhi",
+        "distance_mark": 52.6,
+        "section_distance": 2.8,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "HNK",
+        "station_name": "Hinkal",
+        "distance_mark": 55.7,
+        "section_distance": 3.1,
+        "sequence_number": 20
+      }
+    ]
+  },
+  {
+    "line_id": 18,
+    "line_code": "HBB-HANA",
+    "line_name": "Hebbalu – Hanasoge Line",
+    "origin_station_code": "HBB",
+    "destination_station_code": "HANA",
+    "total_distance": 96.9,
+    "total_stations": 29,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "HBB",
+        "station_name": "Hebbalu",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "HOO",
+        "station_name": "Hootagalli",
+        "distance_mark": 4,
+        "section_distance": 4,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "BHR",
+        "station_name": "Belavadi Huyilalu Road",
+        "distance_mark": 5.8,
+        "section_distance": 1.8,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "ILW",
+        "station_name": "Ilawala",
+        "distance_mark": 10.7,
+        "section_distance": 4.9,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "KRKN",
+        "station_name": "Karakanahalli",
+        "distance_mark": 12.8,
+        "section_distance": 2.1,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "YCHG",
+        "station_name": "Yachegowdanahalli",
+        "distance_mark": 19.8,
+        "section_distance": 7,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "SGK",
+        "station_name": "Sagarakatte",
+        "distance_mark": 23.2,
+        "section_distance": 3.4,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "LLD",
+        "station_name": "Lalandevanahalli",
+        "distance_mark": 32.2,
+        "section_distance": 9,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "NZP",
+        "station_name": "Narayanapura",
+        "distance_mark": 36.2,
+        "section_distance": 4,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "MOO",
+        "station_name": "Moodalakoppalu",
+        "distance_mark": 38,
+        "section_distance": 1.8,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "KRN",
+        "station_name": "Krishnarajanagara",
+        "distance_mark": 40.6,
+        "section_distance": 2.6,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "CDK",
+        "station_name": "Chandagalu (K)",
+        "distance_mark": 45.8,
+        "section_distance": 5.2,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "HMPK",
+        "station_name": "Hampapura (K)",
+        "distance_mark": 53.6,
+        "section_distance": 7.8,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "KGGK",
+        "station_name": "Kaggalibore Kaval",
+        "distance_mark": 58.8,
+        "section_distance": 5.2,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "CV",
+        "station_name": "Chikkavaddaradoddi",
+        "distance_mark": 60.5,
+        "section_distance": 1.7,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "KRKN",
+        "station_name": "Karakanahalli",
+        "distance_mark": 61.3,
+        "section_distance": 0.8,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "HAS",
+        "station_name": "Hosa Agrahara",
+        "distance_mark": 62.8,
+        "section_distance": 1.5,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "SGH",
+        "station_name": "Sagganahalli",
+        "distance_mark": 65.1,
+        "section_distance": 2.3,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "BHY",
+        "station_name": "Bherya",
+        "distance_mark": 66.6,
+        "section_distance": 1.5,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "SMO",
+        "station_name": "Somanahalli",
+        "distance_mark": 70.1,
+        "section_distance": 3.5,
+        "sequence_number": 20
+      },
+      {
+        "station_code": "MER",
+        "station_name": "Meluru",
+        "distance_mark": 75.9,
+        "section_distance": 5.8,
+        "sequence_number": 21
+      },
+      {
+        "station_code": "ALL",
+        "station_name": "Alalakuppe",
+        "distance_mark": 77.2,
+        "section_distance": 1.3,
+        "sequence_number": 22
+      },
+      {
+        "station_code": "MOE",
+        "station_name": "Moodalabeedu",
+        "distance_mark": 80.2,
+        "section_distance": 3,
+        "sequence_number": 23
+      },
+      {
+        "station_code": "SALI",
+        "station_name": "Saligrama",
+        "distance_mark": 82.6,
+        "section_distance": 2.4,
+        "sequence_number": 24
+      },
+      {
+        "station_code": "YLH",
+        "station_name": "Yaladahalli",
+        "distance_mark": 85.1,
+        "section_distance": 2.5,
+        "sequence_number": 25
+      },
+      {
+        "station_code": "HNHI",
+        "station_name": "Honnenahalli",
+        "distance_mark": 87.3,
+        "section_distance": 2.2,
+        "sequence_number": 26
+      },
+      {
+        "station_code": "GML",
+        "station_name": "Gummanahalli",
+        "distance_mark": 90.1,
+        "section_distance": 2.8,
+        "sequence_number": 27
+      },
+      {
+        "station_code": "PSU",
+        "station_name": "Pashupathi",
+        "distance_mark": 94.1,
+        "section_distance": 4,
+        "sequence_number": 28
+      },
+      {
+        "station_code": "HANA",
+        "station_name": "Hanasoge",
+        "distance_mark": 96.9,
+        "section_distance": 2.8,
+        "sequence_number": 29
+      }
+    ]
+  },
+  {
+    "line_id": 19,
+    "line_code": "MAD-KUN",
+    "line_name": "Madduru – Kunigal Line",
+    "origin_station_code": "MAD",
+    "destination_station_code": "KUN",
+    "total_distance": 99.5,
+    "total_stations": 24,
+    "status": "Active",
+    "gauge": "Broad Gauge",
+    "stations": [
+      {
+        "station_code": "MAD",
+        "station_name": "Madduru",
+        "distance_mark": 0,
+        "section_distance": 0,
+        "sequence_number": 1
+      },
+      {
+        "station_code": "HMM",
+        "station_name": "Hemmanahalli",
+        "distance_mark": 7.2,
+        "section_distance": 7.2,
+        "sequence_number": 2
+      },
+      {
+        "station_code": "ATG",
+        "station_name": "Athaguru",
+        "distance_mark": 11.3,
+        "section_distance": 4.1,
+        "sequence_number": 3
+      },
+      {
+        "station_code": "NIL",
+        "station_name": "Niluvagilu",
+        "distance_mark": 15.3,
+        "section_distance": 4,
+        "sequence_number": 4
+      },
+      {
+        "station_code": "KES",
+        "station_name": "Kesthuru",
+        "distance_mark": 19.3,
+        "section_distance": 4,
+        "sequence_number": 5
+      },
+      {
+        "station_code": "KLG",
+        "station_name": "Kelaghatta",
+        "distance_mark": 26.7,
+        "section_distance": 7.4,
+        "sequence_number": 6
+      },
+      {
+        "station_code": "KP",
+        "station_name": "Koppa",
+        "distance_mark": 32.8,
+        "section_distance": 6.1,
+        "sequence_number": 7
+      },
+      {
+        "station_code": "AB",
+        "station_name": "Abalawadi",
+        "distance_mark": 35.7,
+        "section_distance": 2.9,
+        "sequence_number": 8
+      },
+      {
+        "station_code": "HSG",
+        "station_name": "Hosagavi",
+        "distance_mark": 38.7,
+        "section_distance": 3,
+        "sequence_number": 9
+      },
+      {
+        "station_code": "KW",
+        "station_name": "Kowdle",
+        "distance_mark": 46.1,
+        "section_distance": 7.4,
+        "sequence_number": 10
+      },
+      {
+        "station_code": "YDW",
+        "station_name": "Yadavanahalli",
+        "distance_mark": 48.6,
+        "section_distance": 2.5,
+        "sequence_number": 11
+      },
+      {
+        "station_code": "YXW",
+        "station_name": "Yadawani",
+        "distance_mark": 53,
+        "section_distance": 4.4,
+        "sequence_number": 12
+      },
+      {
+        "station_code": "KOW",
+        "station_name": "Kodawatthi",
+        "distance_mark": 60.8,
+        "section_distance": 7.8,
+        "sequence_number": 13
+      },
+      {
+        "station_code": "KML",
+        "station_name": "Kamalapura",
+        "distance_mark": 68.3,
+        "section_distance": 7.5,
+        "sequence_number": 14
+      },
+      {
+        "station_code": "HYD",
+        "station_name": "Huliyurudurga",
+        "distance_mark": 69.5,
+        "section_distance": 1.2,
+        "sequence_number": 15
+      },
+      {
+        "station_code": "HSH",
+        "station_name": "Hasige Hobli",
+        "distance_mark": 74.6,
+        "section_distance": 5.1,
+        "sequence_number": 16
+      },
+      {
+        "station_code": "HOS",
+        "station_name": "Hosahalli (H)",
+        "distance_mark": 77.4,
+        "section_distance": 2.8,
+        "sequence_number": 17
+      },
+      {
+        "station_code": "DDM",
+        "station_name": "Doddamavatthuru",
+        "distance_mark": 80.5,
+        "section_distance": 3.1,
+        "sequence_number": 18
+      },
+      {
+        "station_code": "KMP",
+        "station_name": "Kempanahalli",
+        "distance_mark": 83.7,
+        "section_distance": 3.2,
+        "sequence_number": 19
+      },
+      {
+        "station_code": "SMT",
+        "station_name": "Santhemavatthuru",
+        "distance_mark": 84.9,
+        "section_distance": 1.2,
+        "sequence_number": 20
+      },
+      {
+        "station_code": "TRI",
+        "station_name": "Tarikere",
+        "distance_mark": 88,
+        "section_distance": 3.1,
+        "sequence_number": 21
+      },
+      {
+        "station_code": "YCH",
+        "station_name": "Yachaghatta",
+        "distance_mark": 91.8,
+        "section_distance": 3.8,
+        "sequence_number": 22
+      },
+      {
+        "station_code": "HNP",
+        "station_name": "Hanumapura",
+        "distance_mark": 96.4,
+        "section_distance": 4.6,
+        "sequence_number": 23
+      },
+      {
+        "station_code": "KUN",
+        "station_name": "Kunigal",
+        "distance_mark": 99.5,
+        "section_distance": 3.1,
+        "sequence_number": 24
+      }
+    ]
+  }
+]

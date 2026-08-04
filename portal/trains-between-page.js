@@ -194,6 +194,24 @@ function renderDetails(train, fromStation, toStation, index) {
   const { stops } = getRouteSummary(train, fromStation, toStation);
   const stats = routeStats(train, fromStation, toStation);
   const rowId = `between-detail-${train.trainNo}-${index}`;
+  
+  // Safe fallbacks for missing properties
+  const zoneNames = stats.zoneNames || [];
+  const stateNames = stats.stateNames || [];
+  const stopsCount = stats.stopsCount || stops.length;
+  const intermediateCount = Math.max(0, stopsCount - 2);
+  
+  const importantHalts = train.importantHalts || stops.slice(1, -1).filter(s => s.name.toLowerCase().includes('jn') || s.name.toLowerCase().includes('junction')).map(s => s.name);
+  const coachSummary = train.coachSummary || ['1A', '2A', '3A', 'SL', 'GEN'];
+  const status = train.status || 'Active';
+  const maxPermissibleSpeed = train.maxPermissibleSpeed || train.maxSpeed || (['Rajdhani', 'Shatabdi', 'Duronto'].includes(train.type) ? '130 km/h' : (['Passenger', 'MEMU', 'EMU'].includes(train.type) ? '80 km/h' : '110 km/h'));
+  
+  const loco = train.loco || 'WAP-7';
+  const locoShed = train.locoShed || train.zone || 'Mysuru (MYS)';
+  const tractionType = train.tractionType || 'Electric';
+  const locoChange = train.locoChange || 'Not applicable';
+  const eog = train.eog || train.endOnGenerator || 'As per rake';
+
   return `
     <tr class="result-row" data-train-no="${escapeHtml(train.trainNo)}">
       <td><a class="train-link" href="train-details.html?train=${escapeHtml(train.trainNo)}">${escapeHtml(train.trainNo)}</a></td>
@@ -215,7 +233,7 @@ function renderDetails(train, fromStation, toStation, index) {
               <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
                 <span class="train-type-pill ${trainTypeBadge[train.type]}">${escapeHtml(train.type)}</span>
                 <span class="portal-pill">${escapeHtml(train.zone)}</span>
-                <span class="portal-pill">${escapeHtml(train.status)}</span>
+                <span class="portal-pill">${escapeHtml(status)}</span>
                 <span class="portal-pill">${escapeHtml(fromStation.code)} → ${escapeHtml(toStation.code)}</span>
               </div>
               <h3 class="h5 mb-1">${escapeHtml(train.trainName)}</h3>
@@ -229,8 +247,8 @@ function renderDetails(train, fromStation, toStation, index) {
             <div class="detail-card"><span class="detail-label">Journey Duration</span><span class="detail-value">${escapeHtml(train.journeyTime)}</span></div>
             <div class="detail-card"><span class="detail-label">Average Speed</span><span class="detail-value">${escapeHtml(String(train.averageSpeed))}</span></div>
             <div class="detail-card"><span class="detail-label">Stops</span><span class="detail-value">${escapeHtml(String(train.stops.length))}</span></div>
-            <div class="detail-card"><span class="detail-label">Maximum Permissible Speed</span><span class="detail-value">${escapeHtml(String(train.maxPermissibleSpeed || train.maxSpeed || '—'))}</span></div>
-            <div class="detail-card"><span class="detail-label">Railway Zones</span><span class="detail-value">${escapeHtml(stats.zones.join(', '))}</span></div>
+            <div class="detail-card"><span class="detail-label">Maximum Permissible Speed</span><span class="detail-value">${escapeHtml(String(maxPermissibleSpeed))}</span></div>
+            <div class="detail-card"><span class="detail-label">Railway Zones</span><span class="detail-value">${escapeHtml(zoneNames.join(', '))}</span></div>
           </div>
 
           <div class="row g-3 mb-3">
@@ -248,10 +266,10 @@ function renderDetails(train, fromStation, toStation, index) {
             <div class="col-12 col-lg-5">
               <div class="panel-block h-100">
                 <div class="panel-title-row"><h4 class="panel-title">Important Halts</h4></div>
-                <ul class="mb-3">${train.importantHalts.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
-                <div class="small portal-muted mb-2"><strong>Coach Summary:</strong> ${escapeHtml(train.coachSummary.join(', '))}</div>
-                <div class="d-flex flex-wrap gap-2 mb-2">${train.coachSummary.map(item => `<span class="portal-pill">${escapeHtml(item)}</span>`).join('')}</div>
-                <div class="small portal-muted"><strong>Route Statistics:</strong> ${escapeHtml(String(stats.intermediateCount))} intermediate stations · ${escapeHtml(stats.states.join(', ') || '—')}</div>
+                <ul class="mb-3">${importantHalts.length > 0 ? importantHalts.map(item => `<li>${escapeHtml(item)}</li>`).join('') : '<li>No major halts</li>'}</ul>
+                <div class="small portal-muted mb-2"><strong>Coach Summary:</strong> ${escapeHtml(coachSummary.join(', '))}</div>
+                <div class="d-flex flex-wrap gap-2 mb-2">${coachSummary.map(item => `<span class="portal-pill">${escapeHtml(item)}</span>`).join('')}</div>
+                <div class="small portal-muted"><strong>Route Statistics:</strong> ${escapeHtml(String(intermediateCount))} intermediate stations · ${escapeHtml(stateNames.join(', ') || '—')}</div>
               </div>
             </div>
           </div>
@@ -260,20 +278,20 @@ function renderDetails(train, fromStation, toStation, index) {
             <div class="col-12 col-lg-6">
               <div class="panel-block h-100">
                 <div class="panel-title-row"><h4 class="panel-title">Coach Summary</h4></div>
-                <p class="mb-2"><strong>Coach Composition:</strong> ${escapeHtml(train.coachSummary.join(' · '))}</p>
-                <p class="mb-2"><strong>Number of Coaches:</strong> ${escapeHtml(String(train.coachSummary.length))}</p>
-                <p class="mb-2"><strong>End-on Generator:</strong> ${escapeHtml(train.eog || train.endOnGenerator || 'As per rake')}</p>
-                <p class="mb-2"><strong>Reserved Coaches:</strong> ${escapeHtml(train.coachSummary.filter(coach => coach !== 'GEN').join(', ') || '—')}</p>
-                <p class="mb-0"><strong>General Coaches:</strong> ${escapeHtml(train.coachSummary.filter(coach => coach === 'GEN').join(', ') || '—')}</p>
+                <p class="mb-2"><strong>Coach Composition:</strong> ${escapeHtml(coachSummary.join(' · '))}</p>
+                <p class="mb-2"><strong>Number of Coaches:</strong> ${escapeHtml(String(coachSummary.length))}</p>
+                <p class="mb-2"><strong>End-on Generator:</strong> ${escapeHtml(eog)}</p>
+                <p class="mb-2"><strong>Reserved Coaches:</strong> ${escapeHtml(coachSummary.filter(coach => coach !== 'GEN').join(', ') || '—')}</p>
+                <p class="mb-0"><strong>General Coaches:</strong> ${escapeHtml(coachSummary.filter(coach => coach === 'GEN').join(', ') || '—')}</p>
               </div>
             </div>
             <div class="col-12 col-lg-6">
               <div class="panel-block h-100">
                 <div class="panel-title-row"><h4 class="panel-title">Loco Information</h4></div>
-                <p class="mb-2"><strong>Loco Type:</strong> ${escapeHtml(train.loco)}</p>
-                <p class="mb-2"><strong>Loco Shed:</strong> ${escapeHtml(train.locoShed || train.zone)}</p>
-                <p class="mb-2"><strong>Traction Type:</strong> ${escapeHtml(train.tractionType || 'Electric')}</p>
-                <p class="mb-0"><strong>Loco Change:</strong> ${escapeHtml(train.locoChange || 'Not applicable')}</p>
+                <p class="mb-2"><strong>Loco Type:</strong> ${escapeHtml(loco)}</p>
+                <p class="mb-2"><strong>Loco Shed:</strong> ${escapeHtml(locoShed)}</p>
+                <p class="mb-2"><strong>Traction Type:</strong> ${escapeHtml(tractionType)}</p>
+                <p class="mb-0"><strong>Loco Change:</strong> ${escapeHtml(locoChange)}</p>
               </div>
             </div>
           </div>
@@ -390,7 +408,14 @@ function readFilters() {
   };
 }
 
+let activeSearchTimeout = null;
+
 function runSearch() {
+  if (activeSearchTimeout) {
+    clearTimeout(activeSearchTimeout);
+    activeSearchTimeout = null;
+  }
+
   const filters = readFilters();
   state.filters = filters;
   
@@ -414,15 +439,89 @@ function runSearch() {
   
   state.loading = true;
   showLoading();
+  updateSearchButtonState();
+
+  // Diagnostic Logs
+  console.log('[MRRTS SEARCH] Selected From Station:', filters.from);
+  console.log('[MRRTS SEARCH] Selected To Station:', filters.to);
+  console.log('[MRRTS SEARCH] Generated search query filters:', filters);
+
+  // Set 10-second timeout protection
+  activeSearchTimeout = setTimeout(() => {
+    if (state.loading) {
+      state.loading = false;
+      updateSearchButtonState();
+      
+      const countEl = document.getElementById('resultsCount');
+      if (countEl) countEl.textContent = 'Search request timed out';
+      const metaEl = document.getElementById('resultsMeta');
+      if (metaEl) metaEl.textContent = 'Please try again.';
+      
+      const tableBody = document.getElementById('resultsTableBody');
+      if (tableBody) {
+        tableBody.innerHTML = `
+          <tr>
+            <td colspan="10" class="text-center text-danger py-5">
+              <div class="fs-1 mb-2">⚠️</div>
+              <h4 class="mb-2">Search request timed out.</h4>
+              <p class="small text-muted">Please try again.</p>
+            </td>
+          </tr>
+        `;
+      }
+      console.error('[MRRTS SEARCH] Search query timed out after 10 seconds.');
+    }
+  }, 10000);
+
   setTimeout(() => {
-    const matches = sortResults(filterTrains(filters), filters.sortBy, filters.sortDirection);
-    state.results = matches;
-    state.filtered = matches;
-    state.page = 1;
-    state.loading = false;
-    state.from = filters.from;
-    state.to = filters.to;
-    renderResults(matches);
+    try {
+      if (!state.loading) return; // query was already aborted/timed out
+      
+      const matches = sortResults(filterTrains(filters), filters.sortBy, filters.sortDirection);
+      
+      if (activeSearchTimeout) {
+        clearTimeout(activeSearchTimeout);
+        activeSearchTimeout = null;
+      }
+      
+      state.results = matches;
+      state.filtered = matches;
+      state.page = 1;
+      state.loading = false;
+      state.from = filters.from;
+      state.to = filters.to;
+
+      console.log('[MRRTS SEARCH] Search query succeeded. Number of trains found:', matches.length);
+      renderResults(matches);
+    } catch (error) {
+      console.error('[MRRTS SEARCH] Search query encountered an error:', error);
+      
+      if (activeSearchTimeout) {
+        clearTimeout(activeSearchTimeout);
+        activeSearchTimeout = null;
+      }
+      
+      state.loading = false;
+      updateSearchButtonState();
+
+      const countEl = document.getElementById('resultsCount');
+      if (countEl) countEl.textContent = 'Unable to retrieve train information';
+      const metaEl = document.getElementById('resultsMeta');
+      if (metaEl) metaEl.textContent = 'Please try again later.';
+
+      const tableBody = document.getElementById('resultsTableBody');
+      if (tableBody) {
+        tableBody.innerHTML = `
+          <tr>
+            <td colspan="10" class="text-center text-danger py-5">
+              <div class="fs-1 mb-2">⚠️</div>
+              <h4 class="mb-2">Unable to retrieve train information.</h4>
+              <p class="small text-muted">Please try again later.</p>
+            </td>
+          </tr>
+        `;
+      }
+    }
   }, 100);
 }
 

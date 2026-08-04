@@ -66,7 +66,6 @@ export function initCoachCompositionPage() {
 
   // Populate Header Banner details
   document.getElementById('bannerCategory').textContent = train.type;
-  document.getElementById('bannerZone').textContent = train.zone;
   document.getElementById('bannerTitle').textContent = `${train.trainNo} · ${train.trainName}`;
   document.getElementById('bannerRoute').textContent = `${train.origin} (${train.originCode}) → ${train.destination} (${train.destinationCode})`;
 
@@ -121,7 +120,8 @@ export function initCoachCompositionPage() {
     relatedStack.innerHTML = `
       <a class="tool-card text-start py-2" href="search.html">Search Trains Dashboard</a>
       <a class="tool-card text-start py-2" href="trains-between.html">Trains Between Stations</a>
-      <a class="tool-card text-start py-2" href="timetable.html?train=${train.trainNo}">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="timetable.html?train=${train.trainNo}" style="display:none;">Complete Timetable Schedule</a>
+      <a class="tool-card text-start py-2" href="station-details.html?station=${train.stops[0]?.code}">Station Info</a>
       <a class="tool-card text-start py-2" href="train-details.html?train=${train.trainNo}">Train Core Details</a>
     `;
   }

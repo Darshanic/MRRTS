@@ -146,9 +146,6 @@
         <div class="d-flex flex-wrap gap-1 mb-3">
           <button class="btn btn-sm btn-outline-primary active" id="tabTrainsBtn" type="button">Trains Query</button>
           <button class="btn btn-sm btn-outline-primary" id="tabStationsBtn" type="button">Stations Query</button>
-          <button class="btn btn-sm btn-outline-primary" id="tabRoutesBtn" type="button">Routes Query</button>
-          <button class="btn btn-sm btn-outline-primary" id="tabCoachesBtn" type="button">Coaches Query</button>
-          <button class="btn btn-sm btn-outline-primary" id="tabMovementsBtn" type="button">Operations Query</button>
         </div>
 
         <form id="advSearchForm" novalidate>
@@ -221,103 +218,8 @@
                       <input class="form-control portal-input" id="stationStateFilter" />
                     </div>
                     <div class="col-12 col-md-3">
-                      <label class="form-label portal-label">Railway Zone</label>
+                      <label class="form-label portal-label">Railway Division</label>
                       <input class="form-control portal-input" id="stationZoneFilter" />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Route Filters -->
-            <div class="accordion-item border-0 mb-2 d-none" id="accordionRoutesGroup">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseRouteFilters">
-                  Route Corridor Filters
-                </button>
-              </h3>
-              <div id="collapseRouteFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
-                <div class="accordion-body p-2 border-top">
-                  <div class="row g-2">
-                    <div class="col-12 col-md-4">
-                      <label class="form-label portal-label">Route Origin</label>
-                      <input class="form-control portal-input" id="routeOriginFilter" />
-                    </div>
-                    <div class="col-12 col-md-4">
-                      <label class="form-label portal-label">Route Destination</label>
-                      <input class="form-control portal-input" id="routeDestFilter" />
-                    </div>
-                    <div class="col-12 col-md-4">
-                      <label class="form-label portal-label">Passing Intermediate station</label>
-                      <input class="form-control portal-input" id="routeIntermediateFilter" />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Coach Filters -->
-            <div class="accordion-item border-0 mb-2 d-none" id="accordionCoachesGroup">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoachFilters">
-                  Coach Specification Filters
-                </button>
-              </h3>
-              <div id="collapseCoachFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
-                <div class="accordion-body p-2 border-top">
-                  <div class="row g-2">
-                    <div class="col-12 col-md-6">
-                      <label class="form-label portal-label">Coach Type Code</label>
-                      <select class="form-select portal-input" id="coachTypeFilter">
-                        <option value="all">All Coach Types</option>
-                      </select>
-                    </div>
-                    <div class="col-12 col-md-6">
-                      <label class="form-label portal-label mb-1">Coach Characteristics</label>
-                      <div class="d-flex flex-wrap gap-2 mt-1">
-                        <div class="form-check form-check-inline m-0">
-                          <input class="form-check-input filter-coach-attr" type="checkbox" id="chk-coach-ac" value="AC">
-                          <label class="form-check-label small" for="chk-coach-ac">Air Conditioned</label>
-                        </div>
-                        <div class="form-check form-check-inline m-0">
-                          <input class="form-check-input filter-coach-attr" type="checkbox" id="chk-coach-hybrid" value="Yes">
-                          <label class="form-check-label small" for="chk-coach-hybrid">Hybrid Layout</label>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Operational Movements Filters -->
-            <div class="accordion-item border-0 mb-2 d-none" id="accordionMovementsGroup">
-              <h3 class="accordion-header">
-                <button class="accordion-button collapsed filter-accordion-header fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMovementFilters">
-                  Operational Movements Filters
-                </button>
-              </h3>
-              <div id="collapseMovementFilters" class="accordion-collapse collapse" data-bs-parent="#filtersAccordion">
-                <div class="accordion-body p-2 border-top">
-                  <div class="row g-2">
-                    <div class="col-12 col-md-4">
-                      <label class="form-label portal-label">Movement Type</label>
-                      <select class="form-select portal-input" id="movementTypeSelect">
-                        <option value="all">All Movements</option>
-                        <option value="Passing">Passing Trains</option>
-                        <option value="Originating">Originating Trains</option>
-                        <option value="Terminating">Terminating Trains</option>
-                        <option value="Crossing">Crossings (X)</option>
-                        <option value="Overtake">Overtakes (O)</option>
-                      </select>
-                    </div>
-                    <div class="col-12 col-md-4">
-                      <label class="form-label portal-label">Platform</label>
-                      <input class="form-control portal-input" type="number" id="movementPlatformFilter" />
-                    </div>
-                    <div class="col-12 col-md-4">
-                      <label class="form-label portal-label">Movement Status</label>
-                      <input class="form-control portal-input" id="movementStatusFilter" />
                     </div>
                   </div>
                 </div>
